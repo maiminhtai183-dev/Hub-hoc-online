@@ -1,0 +1,45 @@
+{
+  "version": "2026.12.23-1",
+  "subjects": {
+    "it": {
+      "name": "Tin học",
+      "modules": [
+        {
+          "id": "it-hk1-review",
+          "title": "Ôn kiểm tra cuối kì 1",
+          "lessons": [1, 3, 4, 5, 6, 9, 10, 11, 12, 13],
+          "mcq": [
+            {
+              "lesson": 1,
+              "q": "Hệ điều hành có vai trò chính nào sau đây?",
+              "options": [
+                "Quản lý tài nguyên và làm trung gian giữa phần cứng với phần mềm",
+                "Chỉ dùng để soạn thảo văn bản",
+                "Thay thế hoàn toàn trình duyệt web",
+                "Tăng dung lượng ổ cứng vật lý"
+              ],
+              "answer": 0
+            }
+          ],
+          "tf": [
+            {
+              "lesson": 3,
+              "q": "Lưu trữ đám mây giúp truy cập tài liệu từ nhiều thiết bị qua mạng.",
+              "answer": true
+            }
+          ],
+          "essay": [
+            {
+              "lesson": 10,
+              "q": "Nêu lợi ích của việc lưu trữ dữ liệu tập trung cho nhóm học tập.",
+              "guide": "Trình bày khả năng chia sẻ, đồng bộ phiên bản, giảm trùng lặp và sao lưu."
+            }
+          ]
+        }
+      ]
+    },
+    "his": { "name": "Lịch sử", "modules": [] },
+    "phy": { "name": "Vật lí", "modules": [] },
+    "bio": { "name": "Sinh học", "modules": [] }
+  }
+}
