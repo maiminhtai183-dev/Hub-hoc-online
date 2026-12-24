@@ -224,10 +224,56 @@
           if (syncSource === 'default') { const cached = safeReadJson(CACHE_DATA_KEY, null); if (isValidQuestionsPayload(cached)) { sharedBaseData = cloneData(cached); lastSeenVersion = String(cached.version || ''); syncSource = 'cache'; rebuildActiveHubData(); renderAll(); } }
         } finally { isSyncing = false; }
       }
+      async function syncRepoSubjectFiles(grade) {
+        grade = grade || '11';
+        if (typeof SUBJECT_META === 'undefined' || typeof window.getRepoPathForSubject !== 'function') return;
+        const ov = loadLocalOverrides();
+        let changed = false;
+
+        for (let i = 0; i < SUBJECT_META.length; i++) {
+          const meta = SUBJECT_META[i];
+          const path = window.getRepoPathForSubject(meta.id, grade);
+          try {
+            const res = await fetch(path + '?t=' + Date.now(), { cache: 'no-store' });
+            if (!res.ok) continue;
+            const data = await res.json();
+            const srcSubjects = data && data.subjects ? data.subjects : data;
+            if (!srcSubjects || typeof srcSubjects !== 'object') continue;
+
+            Object.keys(srcSubjects).forEach(function (subKey) {
+              const subVal = srcSubjects[subKey];
+              if (!subVal) return;
+              const target = ensureOverrideSubject(ov, subKey);
+              if (Array.isArray(subVal.modules) && subVal.modules.length) {
+                const seen = new Set(target.modules.map(function (m) { return m.id; }));
+                subVal.modules.forEach(function (m) {
+                  if (!seen.has(m.id)) {
+                    target.modules.push(m);
+                    changed = true;
+                  }
+                });
+              }
+              if (subVal.editedModules && typeof subVal.editedModules === 'object') {
+                target.editedModules = Object.assign({}, subVal.editedModules, target.editedModules);
+                changed = true;
+              }
+            });
+          } catch (_) {}
+        }
+
+        if (changed) {
+          saveLocalOverrides(ov);
+          rebuildActiveHubData();
+          renderAll();
+        }
+      }
+      
       function startBackgroundAutoSync() {
         const cached = safeReadJson(CACHE_DATA_KEY, null);
         if (isValidQuestionsPayload(cached)) { sharedBaseData = cloneData(cached); lastSeenVersion = String(cached.version || ''); syncSource = 'cache'; rebuildActiveHubData(); renderAll(); }
         silentSyncQuestions({ forceRender: true, notifyOnChange: false });
+        syncRepoSubjectFiles('11');
+
         document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') silentSyncQuestions({ forceRender: true, notifyOnChange: true }); });
         window.addEventListener('online', function () { silentSyncQuestions({ forceRender: true, notifyOnChange: true }); });
         setInterval(function () { if (document.visibilityState === 'visible' && navigator.onLine) silentSyncQuestions({ forceRender: true, notifyOnChange: true }); }, AUTO_SYNC_MS);
