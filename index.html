@@ -350,9 +350,9 @@
           osc.stop(ctx.currentTime + (delay || 0) + (duration || 0.09) + 0.02);
         } catch (e) {}
       }
-      function playClickSound() { playTone(520, 0.055, 'triangle', 0.06, 0); }
-      function playCorrectSound() { playTone(659.25, 0.1, 'sine', 0.09, 0); playTone(880, 0.18, 'sine', 0.09, 0.08); }
-      function playWrongSound() { playTone(260, 0.14, 'sawtooth', 0.05, 0); playTone(196, 0.22, 'sawtooth', 0.05, 0.1); }
+      function playClickSound() { playTone(520, 0.055, 'triangle', 0.2, 0); }
+      function playCorrectSound() { playTone(659.25, 0.1, 'sine', 0.25, 0); playTone(880, 0.18, 'sine', 0.09, 0.08); }
+      function playWrongSound() { playTone(260, 0.14, 'sawtooth', 0.16, 0); playTone(196, 0.22, 'sawtooth', 0.05, 0.1); }
 
       function openConfirm(title, msg, onOk, onCancel) {
         confirmCallback = onOk;
@@ -481,7 +481,9 @@
         const scoped = getScopedLessonData(lesson), lastScore = loadScoresMap()[lesson.id];
         const mcCount = activeMCList.length, tfItemCount = activeTFGroups.reduce(function (s, g) { return s + (g.items ? g.items.length : 0); }, 0);
         const essays = scoped.essays || [], essayCount = essays.length, totalItems = getTotalObjectiveItems(scoped);
-        const answered = Object.keys(mcAnswers).length + Object.keys(tfAnswers).length, pct = totalItems > 0 ? Math.round((answered / totalItems) * 100) : 0;
+        const answeredMC = activeMCList.filter(function (q) { return mcAnswers[q.id] !== undefined; }).length;
+        const answeredTF = activeTFGroups.reduce(function (s, g) { return s + (g.items || []).filter(function (it) { return tfAnswers[it.key] !== undefined; }).length; }, 0);
+        const answered = answeredMC + answeredTF, pct = totalItems > 0 ? Math.round((answered / totalItems) * 100) : 0;
 
         const filterBar = '<div class="pt-2.5 border-t border-slate-100 space-y-1.5"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-bold text-slate-600 wrap-safe">Lọc theo bài:</span><span class="text-[11px] text-slate-400">Đang xem: ' + (selectedLessonFilter === 'ALL' ? 'Tất cả' : selectedLessonFilter) + '</span></div><div class="flex flex-wrap gap-1.5"><button type="button" data-action="filter-lesson" data-lesson-code="ALL" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border cursor-pointer ' + (selectedLessonFilter === 'ALL' ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-300 hover:bg-slate-50') + '">Tất cả</button>' + LESSON_FILTER_CODES.map(function (c) { return '<button type="button" data-action="filter-lesson" data-lesson-code="' + c + '" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border cursor-pointer ' + (selectedLessonFilter === c ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-300 hover:bg-slate-50') + '">' + c + '</button>'; }).join('') + '</div></div>';
         const mcHtml = mcCount === 0 ? '<section class="space-y-2"><h3 class="text-base sm:text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">Phần I. Trắc nghiệm nhiều lựa chọn (0)</h3><p class="text-sm text-slate-500 bg-white rounded-2xl border border-slate-200 p-4">Không có câu trắc nghiệm trong bộ lọc này.</p></section>' : '<section class="space-y-3"><h3 class="text-base sm:text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">Phần I. Trắc nghiệm nhiều lựa chọn (' + mcCount + ')</h3>' + activeMCList.map(function (q, idx) {
@@ -616,7 +618,7 @@
               expandedSubjects[importSubjectId] = true; editorState.open = false; renderAll(); break;
             }
               
-            case 'filter-lesson': { const f = findLessonById(activeLessonId); if (!f) return; selectedLessonFilter = el.getAttribute('data-lesson-code'); mcAnswers = {}; tfAnswers = {}; essayDrafts = {}; essayGuideOpen = {}; isSubmitted = false; wrongTargets = []; wrongIndex = 0; wrongDismissed = false; buildActiveQuiz(getScopedLessonData(f.lesson)); renderApp(); showToast('Chế độ: ' + (selectedLessonFilter === 'ALL' ? 'Tất cả' : selectedLessonFilter)); break; }
+            case 'filter-lesson': { const f = findLessonById(activeLessonId); if (!f) return; selectedLessonFilter = el.getAttribute('data-lesson-code'); isSubmitted = false; wrongTargets = []; wrongIndex = 0; wrongDismissed = false; buildActiveQuiz(getScopedLessonData(f.lesson)); renderApp(); showToast('Chế độ: ' + (selectedLessonFilter === 'ALL' ? 'Tất cả' : selectedLessonFilter)); break; }
             case 'tf-select': {
               const tkey = el.getAttribute('data-tf-key');
               const tval = el.getAttribute('data-tf-val') === 'true';
