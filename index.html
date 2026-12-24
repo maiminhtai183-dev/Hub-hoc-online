@@ -184,7 +184,7 @@
           const sl = localOv.subjects[k]; if (!sl || typeof sl !== 'object') return;
           if (!base.subjects[k]) base.subjects[k] = { name: sl.name || k, modules: [] };
           const hid = new Set(Array.isArray(sl.hiddenModuleIds) ? sl.hiddenModuleIds : []), edMap = (sl.editedModules && typeof sl.editedModules === 'object') ? sl.editedModules : {};
-          const cust = (Array.isArray(sl.modules) ? sl.modules : []).filter(function (m) { return m && m.isCustom; }).map(normalizeModule).filter(Boolean);
+          const cust = (Array.isArray(sl.modules) ? sl.modules : []).filter(function (m) { return m && m.isCustom && !hid.has(m.id); }).map(normalizeModule).filter(Boolean);
           const merged = (base.subjects[k].modules || []).filter(function (m) { return m && !hid.has(m.id); }).map(function (m) { const ed = edMap[m.id]; return ed ? normalizeModule(Object.assign({}, m, ed, { id: m.id })) : m; });
           base.subjects[k].modules = merged.concat(cust);
         });
@@ -249,6 +249,9 @@
             if (Array.isArray(subVal.modules)) {
               const byId = new Map(target.modules.map(function (m, idx) { return [m.id, idx]; }));
               subVal.modules.forEach(function (m) {
+                if (!m || !m.id) return;
+                if (target.hiddenModuleIds.indexOf(m.id) !== -1 || (Array.isArray(subVal.hiddenModuleIds) && subVal.hiddenModuleIds.indexOf(m.id) !== -1)) return;
+                const mod = Object.assign({}, m, { isCustom: true });
                 if (!m || !m.id) return;
                 const mod = Object.assign({}, m, { isCustom: true });
                 if (byId.has(m.id)) {
@@ -496,8 +499,12 @@
               const id = el.getAttribute('data-module-id'), target = getLessonsBySubject(importSubjectId).find(function (m) { return m.id === id; }), label = target ? target.title : 'mục này';
               openConfirm('Xoá "' + label + '"?', 'Mục sẽ bị xoá cả ở đây lẫn ngoài thanh bên.', function () {
                 const ov = loadLocalOverrides(), sub = ensureOverrideSubject(ov, importSubjectId), idx = sub.modules.findIndex(function (m) { return m.id === id; });
-                if (idx !== -1) sub.modules.splice(idx, 1);
-                else if (sub.hiddenModuleIds.indexOf(id) === -1) sub.hiddenModuleIds.push(id);
+                if (idx !== -1) {
+                  sub.modules.splice(idx, 1);
+                  if (sub.hiddenModuleIds.indexOf(id) === -1) sub.hiddenModuleIds.push(id);
+                } else if (sub.hiddenModuleIds.indexOf(id) === -1) {
+                  sub.hiddenModuleIds.push(id);
+                }
                 saveLocalOverrides(ov);
                 rebuildActiveHubData();
                 const targetPath = typeof window.getRepoPathForSubject === 'function'
