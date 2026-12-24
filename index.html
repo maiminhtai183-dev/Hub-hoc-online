@@ -783,24 +783,78 @@
       'button:not(:disabled)',
       '[data-action]',
       'label.option-card',
-      'label[for]',
-      'a[href]',
-      '[role="button"]'
-    ].join(',');
+      (function setupSpringAudioAndTween() {
+    const SOUND_PREF_KEY = 'hub_ui_sound_enabled_v1';
+    let soundEnabled = true;
+    try { soundEnabled = localStorage.getItem(SOUND_PREF_KEY) !== '0'; } catch (_) {}
 
-    function tagInteractiveElements(root) {
-      const scope = root && root.querySelectorAll ? root : document;
-      scope.querySelectorAll(INTERACTIVE_SELECTOR).forEach(function (el) {
-        el.classList.add('ui-interactive');
-      });
+    const soundBtn = document.getElementById('sound-toggle-btn');
+    let audioCtx = null;
+
+    function syncSoundButton() {
+      if (!soundBtn) return;
+      soundBtn.textContent = soundEnabled ? '🔊' : '🔇';
+      soundBtn.setAttribute('aria-pressed', String(soundEnabled));
     }
 
+    function ensureAudio() {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return null;
+      if (!audioCtx) audioCtx = new Ctx();
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(function () {});
+      }
+      return audioCtx;
+    }
+
+    function playUiSound(kind) {
+      if (!soundEnabled) return;
+      setTimeout(function () {
+        try {
+          const ctx = ensureAudio();
+          if (!ctx) return;
+          const now = ctx.currentTime;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+
+          if (kind === 'danger') {
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(280, now);
+            osc.frequency.exponentialRampToValueAtTime(125, now + 0.16);
+            gain.gain.setValueAtTime(0.26, now);
+            gain.gain.exponentialRampToValueAtTime(0.005, now + 0.18);
+            osc.connect(gain); gain.connect(ctx.destination);
+            osc.start(now); osc.stop(now + 0.19);
+          } else if (kind === 'success') {
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(540, now);
+            osc.frequency.exponentialRampToValueAtTime(860, now + 0.14);
+            gain.gain.setValueAtTime(0.24, now);
+            gain.gain.exponentialRampToValueAtTime(0.005, now + 0.16);
+            osc.connect(gain); gain.connect(ctx.destination);
+            osc.start(now); osc.stop(now + 0.17);
+          } else {
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(440, now);
+            osc.frequency.exponentialRampToValueAtTime(660, now + 0.07);
+            gain.gain.setValueAtTime(0.2, now);
+            gain.gain.exponentialRampToValueAtTime(0.005, now + 0.1);
+            osc.connect(gain); gain.connect(ctx.destination);
+            osc.start(now); osc.stop(now + 0.11);
+          }
+        } catch (_) {}
+      }, 0);
+    }
+
+    const SPRING_SELECTOR = 'button:not(:disabled), [data-action], a[href], [role="button"]';
+    const SOUND_SELECTOR = SPRING_SELECTOR + ', label.option-card, label[for]';
+
     function triggerSpring(el) {
-      if (!el) return;
-      el.classList.add('ui-interactive');
+      if (!el || el.classList.contains('option-card')) return;
       el.classList.remove('ui-spring-active');
-      void el.offsetWidth;
-      el.classList.add('ui-spring-active');
+      requestAnimationFrame(function () {
+        el.classList.add('ui-spring-active');
+      });
     }
 
     function classifySound(el) {
@@ -822,36 +876,27 @@
     }
 
     document.addEventListener('pointerdown', function (e) {
-      const target = e.target && e.target.closest ? e.target.closest(INTERACTIVE_SELECTOR) : null;
-      if (!target) return;
-      triggerSpring(target);
-      playUiSound(classifySound(target));
+      const t = e.target && e.target.closest ? e.target.closest(SOUND_SELECTOR) : null;
+      if (!t) return;
+      const springTarget = t.closest ? t.closest(SPRING_SELECTOR) : null;
+      if (springTarget) triggerSpring(springTarget);
+      playUiSound(classifySound(t));
     }, { passive: true });
-
-    if (typeof renderAll === 'function') {
-      const origRenderAll = renderAll;
-      renderAll = function () {
-        origRenderAll.apply(this, arguments);
-        tagInteractiveElements(document);
-      };
-    }
 
     ['password-modal', 'confirm-modal'].forEach(function (id) {
       const modal = document.getElementById(id);
       if (!modal || !modal.firstElementChild) return;
       const card = modal.firstElementChild;
-      card.classList.add('ui-interactive');
       const obs = new MutationObserver(function () {
         const isOpen = !modal.classList.contains('hidden');
-        card.style.transition = 'transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 200ms ease';
-        card.style.transform = isOpen ? 'scale(1)' : 'scale(0.94)';
+        card.style.transition = 'transform 200ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 160ms ease';
+        card.style.transform = isOpen ? 'scale(1)' : 'scale(0.96)';
         card.style.opacity = isOpen ? '1' : '0';
       });
       obs.observe(modal, { attributes: true, attributeFilter: ['class'] });
     });
-
-    tagInteractiveElements(document);
       })();
+
         
     })();
   </script>
