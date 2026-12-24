@@ -1,7 +1,1377 @@
 {
   "subjects": {
     "history": {
-      "modules": [],
+      "modules": [
+        {
+          "id": "custom-history-1798091463635",
+          "title": "Ôn TN và ĐS cuối kì 1",
+          "subtitle": "Ôn tập Kiểm tra cuối kì 1 Lịch sử 11 (Bài 1–4 - Trắc nghiệm & Đúng/Sai)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": 1,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Tiền đề kinh tế dẫn đến bùng nổ các cuộc cách mạng tư sản thời cận đại là sự ra đời và phát triển của",
+              "options": [
+                "kinh tế tự cung tự cấp.",
+                "kinh tế tư bản chủ nghĩa.",
+                "kinh tế kế hoạch hóa tập trung.",
+                "kinh tế chiếm hữu nô lệ."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 2,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Trước khi cách mạng tư sản bùng nổ, nhà nước phong kiến hoặc thực dân thường thi hành chính sách nào đối với kinh tế tư bản chủ nghĩa?",
+              "options": [
+                "Khuyến khích tự do thương mại.",
+                "Kìm hãm, ràng buộc sự phát triển.",
+                "Miễn giảm toàn bộ thuế khóa.",
+                "Xóa bỏ mọi đặc quyền phong kiến."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 3,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Trong xã hội phong kiến trước cách mạng tư sản, giai cấp nào nắm giữ mọi đặc quyền về chính trị, kinh tế?",
+              "options": [
+                "Quý tộc và tăng lữ.",
+                "Tư sản và vô sản.",
+                "Nông dân và thợ thủ công.",
+                "Trí thức và tiểu tư sản."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 4,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Lực lượng mới xuất hiện cùng sự phát triển của kinh tế tư bản chủ nghĩa nhưng không có quyền lực chính trị tương xứng là",
+              "options": [
+                "địa chủ phong kiến.",
+                "giai cấp tư sản.",
+                "tăng lữ giáo hội.",
+                "nông nô lãnh địa."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 5,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Trào lưu tư tưởng nào đã dọn đường về mặt lí luận cho cách mạng tư sản Pháp bùng nổ?",
+              "options": [
+                "Chủ nghĩa xã hội khoa học.",
+                "Triết học Ánh sáng.",
+                "Chủ nghĩa hiện sinh.",
+                "Thuyết thần quyền phong kiến."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 6,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Mục tiêu chung của các cuộc cách mạng tư sản thời cận đại là gì?",
+              "options": [
+                "Xóa bỏ hoàn toàn chế độ tư hữu.",
+                "Lật đổ chế độ phong kiến, thực dân, mở đường cho chủ nghĩa tư bản phát triển.",
+                "Thiết lập chế độ chuyên chính vô sản.",
+                "Duy trì đặc quyền của đẳng cấp thứ nhất."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 7,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Nhiệm vụ dân tộc của các cuộc cách mạng tư sản nhằm mục đích nào sau đây?",
+              "options": [
+                "Đem lại quyền tự do dân chủ cho công dân.",
+                "Xóa bỏ tình trạng cát cứ phong kiến hoặc giải phóng dân tộc khỏi ách thực dân.",
+                "Chia đều ruộng đất cho toàn thể nông dân.",
+                "Quốc hữu hóa toàn bộ tư liệu sản xuất."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 8,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Nhiệm vụ dân chủ của các cuộc cách mạng tư sản hướng tới việc",
+              "options": [
+                "củng cố chế độ quân chủ chuyên chế.",
+                "xóa bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản.",
+                "thành lập các tổ chức công đoàn của công nhân.",
+                "khôi phục trật tự đẳng cấp thời trung đại."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 9,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Giai cấp nào giữ vai trò lãnh đạo trong các cuộc cách mạng tư sản thời cận đại?",
+              "options": [
+                "Giai cấp công nhân.",
+                "Giai cấp tư sản và các tầng lớp đại diện cho phương thức sản xuất tư bản chủ nghĩa.",
+                "Giai cấp nông dân và thợ thủ công.",
+                "Tầng lớp tăng lữ trong giáo hội."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 10,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Động lực của các cuộc cách mạng tư sản bao gồm những lực lượng nào?",
+              "options": [
+                "Chỉ có giai cấp tư sản và quý tộc mới.",
+                "Giai cấp lãnh đạo và quần chúng nhân dân",
+                "Chỉ có tầng lớp tăng lữ và địa chủ phong kiến.",
+                "Các thế lực ngoại bang can thiệp từ bên ngoài."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 11,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Lực lượng quyết định thắng lợi và thúc đẩy cách mạng tư sản phát triển đến đỉnh cao là",
+              "options": [
+                "quý tộc phong kiến tiến bộ.",
+                "quần chúng nhân dân.",
+                "giai cấp tư sản",
+                "thương nhân ngoại quốc."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 12,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Kết quả trực tiếp sau thắng lợi của các cuộc cách mạng tư sản là sự xác lập của",
+              "options": [
+                "chế độ quân chủ chuyên chế.",
+                "chế độ tư bản chủ nghĩa.",
+                "chế độ xã hội chủ nghĩa.",
+                "chế độ chiếm hữu nô lệ."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 13,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Thể chế nhà nước được thiết lập phổ biến sau các cuộc cách mạng tư sản là",
+              "options": [
+                "quân chủ chuyên chế hoặc chuyên chính vô sản.",
+                "quân chủ lập hiến hoặc cộng hòa tư sản.",
+                "chuyên chính vô sản hoặc dân chủ nhân dân.",
+                "thần quyền giáo hội hoặc quân chủ chuyên chế."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 14,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Một trong những hạn chế cơ bản của các cuộc cách mạng tư sản thời cận đại là",
+              "options": [
+                "không xóa bỏ được chế độ quân chủ chuyên chế.",
+                "chưa xóa bỏ được triệt để chế độ bóc lột và chưa đáp ứng đầy đủ quyền lợi của nhân dân lao động.",
+                "không thúc đẩy được sự phát triển của lực lượng sản xuất.",
+                "làm suy yếu hoàn toàn vị thế của giai cấp tư sản."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 15,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Vì sao kinh tế tư bản chủ nghĩa ra đời lại mâu thuẫn gay gắt với chế độ phong kiến?",
+              "options": [
+                "Vì chế độ phong kiến cấm hoàn toàn hoạt động buôn bán.",
+                "Vì quan hệ sản xuất phong kiến lỗi thời kìm hãm sự phát triển của lực lượng sản xuất tư bản chủ nghĩa.",
+                "Vì giai cấp tư sản muốn khôi phục lại chế độ lãnh địa tự cấp tự túc.",
+                "Vì nhà nước phong kiến tịch thu toàn bộ ruộng đất của quý tộc mới."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 16,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Điểm tương đồng về tiền đề xã hội của các cuộc cách mạng tư sản thời cận đại là gì?",
+              "options": [
+                "Giai cấp công nhân đã trưởng thành và nắm quyền lãnh đạo.",
+                "Mâu thuẫn sâu sắc giữa các giai cấp, tầng lớp mới với chế độ phong kiến hoặc thực dân thống trị.",
+                "Đẳng cấp thứ ba nắm giữ toàn bộ quyền lực trong bộ máy nhà nước.",
+                "Không còn sự phân hóa giàu nghèo trong đời sống xã hội."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 17,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Triết học Ánh sáng có vai trò như thế nào đối với sự bùng nổ của cách mạng tư sản?",
+              "options": [
+                "Trực tiếp tổ chức các đội quân khởi nghĩa vũ trang.",
+                "Tấn công vào hệ tư tưởng phong kiến, thức tỉnh và cổ vũ quần chúng đứng lên đấu tranh.",
+                "Xây dựng cương lĩnh kinh tế cho các công trường thủ công.",
+                "Thỏa hiệp với nhà thờ để duy trì trật tự xã hội cũ."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 18,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Sự tham gia của tầng lớp quý tộc mới vào hàng ngũ lãnh đạo cách mạng tư sản phản ánh điều gì?",
+              "options": [
+                "Sự thỏa hiệp hoàn toàn của giai cấp tư sản với phong kiến.",
+                "Một bộ phận quý tộc phong kiến đã tư sản hóa, có quyền lợi gắn liền với phương thức sản xuất tư bản chủ nghĩa.",
+                "Quý tộc phong kiến muốn lợi dụng cách mạng để khôi phục chế độ chuyên chế.",
+                "Giai cấp tư sản không đủ năng lực để tự lãnh đạo cuộc cách mạng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 19,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Vì sao quần chúng nhân dân hăng hái tham gia vào các cuộc cách mạng tư sản?",
+              "options": [
+                "Vì họ muốn trở thành giai cấp thống trị mới trong xã hội.",
+                "Vì họ muốn thoát khỏi áp bức, bóc lột phong kiến, thực dân và giành quyền lợi về ruộng đất, tự do.",
+                "Vì họ được giai cấp tư sản chia đều toàn bộ tư liệu sản xuất.",
+                "Vì họ muốn duy trì các đặc quyền của nhà thờ và quý tộc."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 20,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Nửa sau thế kỉ XIX, chủ nghĩa tư bản được xác lập ở phạm vi nào?",
+              "options": [
+                "Chỉ giới hạn ở một vài quốc gia Tây Âu.",
+                "ở châu Âu và Bắc Mỹ.",
+                "Chỉ ở các quốc gia khu vực châu Á.",
+                "Chỉ ở các thuộc địa tại châu Phi."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 21,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Nhân tố kinh tế thúc đẩy chủ nghĩa tư bản được xác lập vững chắc trong thế kỉ XIX là",
+              "options": [
+                "sự phục hồi của kinh tế lãnh địa phong kiến.",
+                "cuộc Cách mạng công nghiệp.",
+                "chính sách đóng cửa, bế quan tỏa cảng.",
+                "sự suy tàn của thương mại hàng hải."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 22,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Giai đoạn chuyển biến của chủ nghĩa tư bản từ cuối thế kỉ XIX đến đầu thế kỉ XX là chuyển từ",
+              "options": [
+                "tự do cạnh tranh sang kinh tế kế hoạch hóa.",
+                "tự do cạnh tranh sang chủ nghĩa tư bản độc quyền",
+                "chủ nghĩa đế quốc sang chủ nghĩa phong kiến.",
+                "độc quyền nhà nước sang tự do cạnh tranh."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 23,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Một trong những đặc trưng cơ bản của chủ nghĩa đế quốc là sự ra đời của các",
+              "options": [
+                "phường hội thủ công nghiệp.",
+                "tổ chức độc quyền",
+                "công xã nông thôn tự quản.",
+                "trang trại thái ấp phong kiến."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 24,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Nguồn gốc hình thành tư bản tài chính trong giai đoạn chủ nghĩa đế quốc là sự dung hợp giữa",
+              "options": [
+                "tư bản nông nghiệp và tư bản thương nghiệp.",
+                "tư bản ngân hàng và tư bản công nghiệp.",
+                "tư bản cho vay nặng lãi và địa chủ phong kiến.",
+                "tiểu thương và thợ thủ công nghiệp."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 25,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Hoạt động kinh tế nổi bật của các nước đế quốc ở bên ngoài lãnh thổ vào cuối thế kỉ XIX – đầu thế kỉ XX là",
+              "options": [
+                "viện trợ không hoàn lại cho các nước nghèo.",
+                "xuất khẩu tư bản.",
+                "xóa bỏ toàn bộ hệ thống thuộc địa.",
+                "ngừng đầu tư vào các thị trường nước ngoài."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 26,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Hệ thống thuộc địa của các nước đế quốc đóng vai trò là nơi cung cấp",
+              "options": [
+                "công nghệ cao và vốn đầu tư.",
+                "nguyên liệu, nhân công rẻ mạt và thị trường tiêu thụ hàng hóa.",
+                "lực lượng quản lí cấp cao cho chính quốc.",
+                "các phát minh khoa học – kĩ thuật hiện đại."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 27,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Chủ nghĩa tư bản hiện đại dùng để chỉ giai đoạn phát triển của chủ nghĩa tư bản từ",
+              "options": [
+                "sau cách mạng tư sản thời cận đại đến thế kỉ XIX.",
+                "sau Chiến tranh thế giới thứ hai đến nay.",
+                "đầu thế kỉ XX đến trước Chiến tranh thế giới thứ nhất.",
+                "cuộc Cách mạng công nghiệp lần thứ nhất đến thứ hai."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 28,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Một trong những đặc điểm của chủ nghĩa tư bản hiện đại là",
+              "options": [
+                "loại bỏ hoàn toàn sự can thiệp của nhà nước vào kinh tế.",
+                "chủ nghĩa tư bản độc quyền nhà nước và cao hơn là độc quyền xuyên quốc gia.",
+                "chỉ dựa vào lao động thủ công giản đơn.",
+                "thu hẹp quy mô sản xuất về phạm vi từng quốc gia."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 29,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Lực lượng sản xuất của chủ nghĩa tư bản hiện đại có bước phát triển nhảy vọt nhờ gắn liền với",
+              "options": [
+                "kinh tế nông nghiệp truyền thống.",
+                "cuộc cách mạng khoa học – công nghệ hiện đại.",
+                "sự mở rộng của chế độ nô lệ đồn điền.",
+                "việc khai thác sức kéo của gia súc."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 30,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Một trong những tiềm năng nổi bật của chủ nghĩa tư bản hiện đại là",
+              "options": [
+                "khả năng tự xóa bỏ hoàn toàn các cuộc khủng hoảng kinh tế.",
+                "trình độ sản xuất phát triển cao, có kinh nghiệm quản lí và khả năng tự điều chỉnh để thích nghi.",
+                "giải quyết triệt để mọi bất công xã hội.",
+                "không bao giờ xảy ra xung đột lợi ích giữa các tập đoàn."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 31,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Thách thức lớn về mặt xã hội mà chủ nghĩa tư bản hiện đại đang phải đối mặt là",
+              "options": [
+                "tình trạng thiếu hụt hoàn toàn hàng hóa tiêu dùng.",
+                "sự bất bình đẳng, phân hóa giàu nghèo ngày càng sâu sắc và các vấn đề an sinh xã hội.",
+                "sự sụp đổ hoàn toàn của hệ thống tài chính toàn cầu.",
+                "dân số tăng quá nhanh ở tất cả các nước phát triển."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 32,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Một thách thức mang tính toàn cầu xuất phát từ quá trình phát triển của chủ nghĩa tư bản hiện đại là",
+              "options": [
+                "sự cạn kiệt hoàn toàn nguồn lao động trí óc.",
+                "ô nhiễm môi trường, biến đổi khí hậu và cạn kiệt tài nguyên thiên nhiên.",
+                "sự chấm dứt của quá trình toàn cầu hóa kinh tế.",
+                "việc quay trở lại chế độ tự cung tự cấp."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 33,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Vì sao cuộc Cách mạng công nghiệp lại quyết định sự thắng lợi của chủ nghĩa tư bản đối với chế độ phong kiến?",
+              "options": [
+                "Vì đã giúp giai cấp phong kiến tăng cường quân đội.",
+                "Vì đã tạo ra cơ sở vật chất – kĩ thuật hiện đại, nâng cao năng suất lao động vượt trội so với sản xuất phong kiến.",
+                "Vì đã xóa bỏ hoàn toàn sự tồn tại của giai cấp tư sản.",
+                "Vì đã giúp các nước thuộc địa giành lại độc lập."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 34,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Hệ quả trực tiếp của việc các nước đế quốc đẩy mạnh xâm lược và phân chia thuộc địa vào cuối thế kỉ XIX – đầu thế kỉ XX là gì?",
+              "options": [
+                "Hình thành trật tự thế giới hòa bình, hợp tác bình đẳng.",
+                "Làm gay gắt mâu thuẫn giữa các nước đế quốc và mâu thuẫn giữa các dân tộc thuộc địa với chủ nghĩa đế quốc.",
+                "Xóa bỏ hoàn toàn sự chênh lệch phát triển giữa các châu lục.",
+                "Dẫn đến sự sụp đổ ngay lập tức của chủ nghĩa tư bản."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 35,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Vì sao chủ nghĩa tư bản hiện đại phải tăng cường sự điều tiết của nhà nước đối với nền kinh tế?",
+              "options": [
+                "Để chuyển sang nền kinh tế xã hội chủ nghĩa.",
+                "Để khắc phục những khuyết tật của thị trường tự do, hạn chế khủng hoảng và giữ ổn định xã hội.",
+                "Để xóa bỏ quyền sở hữu của các tập đoàn tư nhân.",
+                "Để ngăn cản sự phát triển của khoa học – công nghệ."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 36,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Sự ra đời của các công ty xuyên quốc gia trong chủ nghĩa tư bản hiện đại chứng tỏ điều gì?",
+              "options": [
+                "Vai trò của kinh tế tư bản chỉ còn bó hẹp trong biên giới quốc gia.",
+                "Quá trình quốc tế hóa sản xuất và lưu thông tư bản diễn ra mạnh mẽ trên phạm vi toàn cầu.",
+                "Các nước đang phát triển đã nắm quyền kiểm soát kinh tế thế giới.",
+                "Sự cạnh tranh giữa các tập đoàn tư bản đã hoàn toàn chấm dứt."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 37,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Nhiệm vụ hàng đầu của chính quyền Xô viết sau thắng lợi của Cách mạng tháng Mười là gì?",
+              "options": [
+                "Đập tan bộ máy nhà nước cũ, xây dựng nhà nước mới của những người lao động.",
+                "Tiến hành công nghiệp hóa xã hội chủ nghĩa trên toàn quốc.",
+                "Thực hiện tập thể hóa nông nghiệp quy mô lớn.",
+                "Ký kết hiệp ước hòa bình với tất cả các nước đế quốc."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 38,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Trước khi Liên bang Cộng hòa xã hội chủ nghĩa Xô viết ra đời, các nước cộng hòa Xô viết có đặc điểm gì về sự phát triển?",
+              "options": [
+                "Không đồng đều về kinh tế, văn hóa và chính trị.",
+                "Đồng đều tuyệt đối về trình độ khoa học – kĩ thuật.",
+                "Hoàn toàn phụ thuộc vào nguồn viện trợ từ bên ngoài.",
+                "Chỉ tập trung phát triển công nghiệp nặng và quân sự."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 39,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Trong cuộc chiến đấu chống thù trong, giặc ngoài bảo vệ thành quả cách mạng, các nước cộng hòa Xô viết đã liên minh với nhau trên lĩnh vực nào trước tiên?",
+              "options": [
+                "Quân sự và kinh tế.",
+                "Văn hóa và giáo dục.",
+                "Khoa học và công nghệ.",
+                "Y tế và an sinh xã hội."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 40,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Một trong những yêu cầu khách quan dẫn đến sự thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết là gì?",
+              "options": [
+                "Sự cần thiết phải hợp tác, giúp đỡ lẫn nhau để cùng phát triển.",
+                "Mong muốn mở rộng lãnh thổ sang khu vực Tây Âu.",
+                "Áp lực từ các tổ chức tài chính quốc tế đương thời.",
+                "Nhu cầu giải thể hoàn toàn bộ máy chính quyền ở các địa phương."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 41,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Nguyên tắc cơ bản trong việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết là gì?",
+              "options": [
+                "Tự nguyện và bình đẳng.",
+                "Cưỡng chế và tập trung.",
+                "Thỏa hiệp và phân chia quyền lực.",
+                "Độc lập và tách biệt hoàn toàn."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 42,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Hiến pháp đầu tiên của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết được thông qua đã hoàn thành quá trình gì?",
+              "options": [
+                "Thành lập Nhà nước Liên bang Cộng hòa xã hội chủ nghĩa Xô viết.",
+                "Xóa bỏ hoàn toàn các thành phần kinh tế tư nhân.",
+                "Đưa đất nước trở thành cường quốc công nghiệp đứng đầu thế giới.",
+                "Kết thúc thời kì quá độ lên chủ nghĩa xã hội."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 43,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Nhà nước Liên bang Cộng hòa xã hội chủ nghĩa Xô viết là nhà nước của giai cấp nào?",
+              "options": [
+                "Công nhân, nông dân và tầng lớp trí thức.",
+                "Tư sản dân tộc và địa chủ phong kiến.",
+                "Quý tộc mới và tầng lớp tăng lữ.",
+                "Tiểu tư sản và thương nhân thành thị."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 44,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Ý nghĩa đối nội quan trọng của việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết là gì?",
+              "options": [
+                "Củng cố và tăng cường sức mạnh của Nhà nước Xô viết.",
+                "Xóa bỏ hoàn toàn sự khác biệt về ngôn ngữ giữa các dân tộc.",
+                "Chấm dứt mọi hoạt động giao thương với thế giới bên ngoài.",
+                "Đưa tất cả các ngành kinh tế chuyển sang sản xuất hàng tiêu dùng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 45,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Đối với các dân tộc trên lãnh thổ nước Nga cũ, sự ra đời của Liên Xô có ý nghĩa như thế nào?",
+              "options": [
+                "Mở ra con đường giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng.",
+                "Buộc các dân tộc thiểu số phải từ bỏ bản sắc văn hóa truyền thống.",
+                "Chia cắt các dân tộc thành những khu vực hành chính biệt lập.",
+                "Duy trì đặc quyền kinh tế cho một số dân tộc có dân số đông."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 46,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Đối với phong trào cách mạng thế giới, sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết đã trở thành gì?",
+              "options": [
+                "Chỗ dựa vững chắc cho phong trào cách mạng thế giới.",
+                "Trung tâm điều hành trực tiếp mọi cuộc khởi nghĩa vũ trang.",
+                "Nguồn cung cấp vũ khí duy nhất cho các nước thuộc địa.",
+                "Tổ chức liên minh quân sự lớn nhất của các nước tư bản."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 47,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Sự ra đời của Liên Xô đã cổ vũ mạnh mẽ phong trào nào trên thế giới?",
+              "options": [
+                "Phong trào giải phóng dân tộc của nhân dân các nước thuộc địa.",
+                "Phong trào cải cách tôn giáo ở các nước phương Tây.",
+                "Phong trào tự do hóa thương mại toàn cầu.",
+                "Phong trào bảo vệ quyền lợi của giới chủ tư bản."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 48,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Sắc lệnh Hòa bình và Sắc lệnh Ruộng đất được ban hành ngay sau khi chính quyền Xô viết thành lập nhằm mục đích gì?",
+              "options": [
+                "Đem lại quyền lợi thiết thực cho nhân dân lao động.",
+                "Kêu gọi các nước đế quốc đầu tư vốn vào công nghiệp.",
+                "Mở rộng biên giới quốc gia sang các nước láng giềng.",
+                "Thành lập các đồn điền quy mô lớn thuộc sở hữu tư nhân."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 49,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Một trong những thách thức lớn nhất mà chính quyền Xô viết phải đối mặt ngay sau khi thành lập là gì?",
+              "options": [
+                "Sự chống phá của các thế lực thù địch trong và ngoài nước.",
+                "Tình trạng dư thừa hàng hóa công nghiệp không tiêu thụ được.",
+                "Sự cạnh tranh gay gắt giữa các tập đoàn tài chính nội địa.",
+                "Cuộc khủng hoảng thừa trong sản xuất nông nghiệp."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 50,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Vì sao sau khi chiến thắng thù trong, giặc ngoài, các nước cộng hòa Xô viết vẫn cần phải hợp nhất thành một nhà nước liên bang?",
+              "options": [
+                "Để tập trung sức mạnh tổng hợp nhằm khôi phục kinh tế, xây dựng chủ nghĩa xã hội và bảo vệ đất nước.",
+                "Vì từng nước cộng hòa không có bộ máy hành chính và lực lượng vũ trang riêng.",
+                "Nhằm mục đích dễ dàng vay vốn từ các nước tư bản phương Tây để tái thiết.",
+                "Để xóa bỏ hoàn toàn ranh giới hành chính và tên gọi của các nước cộng hòa."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 51,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Điểm khác biệt căn bản về bản chất giữa Liên bang Cộng hòa xã hội chủ nghĩa Xô viết với các nhà nước tư sản đương thời là gì?",
+              "options": [
+                "Quyền lực nhà nước thuộc về nhân dân lao động, thực hiện bình đẳng giữa các dân tộc.",
+                "Thực hiện chế độ đa nguyên chính trị và đa đảng đối lập trong quản lý xã hội.",
+                "Duy trì chế độ tư hữu về tư liệu sản xuất là nền tảng của nền kinh tế quốc dân.",
+                "Tập trung toàn bộ quyền lực lập pháp và hành pháp vào tay một cá nhân đứng đầu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 52,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết trên cơ sở tự nguyện có ý nghĩa như thế nào?",
+              "options": [
+                "Tạo nên sự đoàn kết gắn bó, phát huy được sức mạnh nội lực của từng dân tộc.",
+                "Làm suy yếu vai trò quản lý tập trung của chính quyền trung ương đối với địa phương.",
+                "Cho phép các nước cộng hòa tự do ký kết liên minh quân sự với các nước đế quốc.",
+                "Khiến quá trình thống nhất tiền tệ và thị trường chung diễn ra chậm chạp hơn."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 53,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Nội dung nào phản ánh đúng mối quan hệ giữa sự ra đời của Liên Xô với cục diện chính trị thế giới?",
+              "options": [
+                "Phá vỡ thế độc tôn của chủ nghĩa tư bản, tạo ra một chế độ xã hội mới đối lập.",
+                "Chấm dứt hoàn toàn các cuộc chiến tranh xâm lược của chủ nghĩa đế quốc.",
+                "Thiết lập trật tự thế giới mới do các nước xã hội chủ nghĩa hoàn toàn chi phối.",
+                "Đưa chủ nghĩa xã hội trở thành hệ thống duy nhất tồn tại trên toàn cầu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 54,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Vì sao sự ra đời của Liên Xô lại để lại nhiều bài học kinh nghiệm quý báu cho sự lựa chọn con đường cứu nước của nhiều dân tộc trên thế giới?",
+              "options": [
+                "Chứng minh tính hiện thực của con đường giải phóng dân tộc gắn liền với giải phóng giai cấp.",
+                "Cung cấp một mô hình phát triển kinh tế thị trường tự do đạt hiệu quả cao nhất.",
+                "Khẳng định chỉ có đấu tranh nghị trường mới giành được độc lập dân tộc triệt để.",
+                "Cho thấy sự cần thiết phải dựa vào viện trợ bên ngoài để giành chính quyền."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 55,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Sau Chiến tranh thế giới thứ hai, chủ nghĩa xã hội đã phát triển như thế nào về phạm vi không gian?",
+              "options": [
+                "Vượt ra khỏi phạm vi một nước, trở thành một hệ thống thế giới.",
+                "Chỉ tồn tại duy nhất ở quốc gia khởi nguồn của cách mạng vô sản.",
+                "Thu hẹp lại trong phạm vi một số vùng lãnh thổ nhỏ ở Tây Âu.",
+                "Tan rã hoàn toàn do sự tàn phá nặng nề của cuộc chiến tranh."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 56,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Sau Chiến tranh thế giới thứ hai, các nước dân chủ nhân dân ở khu vực nào đã ra đời và đi theo con đường xã hội chủ nghĩa?",
+              "options": [
+                "Đông Âu.",
+                "Tây Âu.",
+                "Bắc Mỹ.",
+                "Châu Đại Dương."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 57,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Sự thắng lợi của cách mạng ở quốc gia nào đã nối liền chủ nghĩa xã hội từ châu Âu sang châu Á?",
+              "options": [
+                "Trung Quốc.",
+                "Ấn Độ.",
+                "Nhật Bản.",
+                "Hàn Quốc."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 58,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Quốc gia nào ở khu vực Mỹ La-tinh đã tiến hành cách mạng thắng lợi và đi theo con đường xây dựng chủ nghĩa xã hội?",
+              "options": [
+                "Cu-ba.",
+                "Bra-xin.",
+                "Ác-hen-ti-na.",
+                "Mê-hi-cô."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 59,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Một trong những nguyên nhân chủ quan dẫn đến sự sụp đổ của mô hình chủ nghĩa xã hội ở Đông Âu và Liên Xô là gì?",
+              "options": [
+                "Đường lối lãnh đạo mang tính chủ quan, duy ý chí, chậm đổi mới.",
+                "Không có nguồn tài nguyên thiên nhiên để phát triển công nghiệp.",
+                "Thiếu sự ủng hộ của giai cấp công nhân ngay từ khi mới thành lập.",
+                "Áp dụng quá sớm mô hình kinh tế thị trường tự do kiểu phương Tây."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 60,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Trong công cuộc xây dựng chủ nghĩa xã hội ở Đông Âu và Liên Xô, cơ chế quản lý kinh tế nào đã bộc lộ nhiều hạn chế, thiếu năng động?",
+              "options": [
+                "Cơ chế tập trung, quan liêu, bao cấp.",
+                "Cơ chế thị trường có sự điều tiết của nhà nước.",
+                "Cơ chế tự do cạnh tranh không kiểm soát.",
+                "Cơ chế kinh tế mở cửa hoàn toàn với bên ngoài."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 61,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Sự sụp đổ của chủ nghĩa xã hội ở Đông Âu và Liên Xô là sự sụp đổ của yếu tố nào?",
+              "options": [
+                "Một mô hình của chủ nghĩa xã hội chưa khoa học, chưa nhân văn.",
+                "Toàn bộ lý luận khoa học và cách mạng của chủ nghĩa Mác – Lê-nin.",
+                "Tất cả các quốc gia đi theo con đường xã hội chủ nghĩa trên thế giới.",
+                "Khát vọng về tự do, bình đẳng và công bằng xã hội của nhân loại."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 62,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Từ nửa sau những năm 70 của thế kỉ XX, quốc gia nào ở châu Á đã tiến hành công cuộc cải cách, mở cửa và đạt được nhiều thành tựu to lớn?",
+              "options": [
+                "Trung Quốc.",
+                "Mông Cổ.",
+                "Triều Tiên.",
+                "Cam-pu-chia."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 63,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Trong công cuộc cải cách, mở cửa, Trung Quốc xác định lấy nhiệm vụ nào làm trung tâm?",
+              "options": [
+                "Phát triển kinh tế.",
+                "Mở rộng lãnh thổ.",
+                "Chạy đua vũ trang.",
+                "Xuất khẩu văn hóa."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 64,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Mục tiêu tổng quát của công cuộc cải cách, mở cửa ở Trung Quốc là xây dựng chủ nghĩa xã hội như thế nào?",
+              "options": [
+                "Mang đặc sắc Trung Quốc.",
+                "Giống hệt mô hình của Liên Xô cũ.",
+                "Theo mô hình tư bản chủ nghĩa phương Tây.",
+                "Dựa hoàn toàn vào kinh tế nông nghiệp truyền thống."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 65,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Trong công cuộc đổi mới đất nước, Việt Nam kiên định mục tiêu nào?",
+              "options": [
+                "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+                "Phát triển kinh tế tư bản chủ nghĩa thuần túy.",
+                "Đóng cửa, tự cung tự cấp về mọi mặt kinh tế.",
+                "Xóa bỏ hoàn toàn vai trò quản lý của Nhà nước."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 66,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Nền kinh tế mà Việt Nam xây dựng trong thời kì đổi mới là nền kinh tế nào?",
+              "options": [
+                "Kinh tế thị trường định hướng xã hội chủ nghĩa.",
+                "Kinh tế kế hoạch hóa tập trung, bao cấp.",
+                "Kinh tế tư bản nhà nước độc quyền hoàn toàn.",
+                "Kinh tế tự nhiên, sản xuất nhỏ lẻ là chủ yếu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 67,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Quốc gia nào ở khu vực Đông Nam Á tiến hành đường lối đổi mới toàn diện từ nửa sau thập niên 80 của thế kỉ XX và đạt nhiều thành tựu quan trọng?",
+              "options": [
+                "Lào.",
+                "Thái Lan.",
+                "Phi-líp-pin.",
+                "Xin-ga-po."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 68,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Trong bối cảnh bị bao vây, cấm vận kéo dài, quốc gia xã hội chủ nghĩa nào ở Mỹ La-tinh vẫn kiên cường bảo vệ thành quả cách mạng và tiến hành cập nhật mô hình kinh tế?",
+              "options": [
+                "Cu-ba.",
+                "Chi-lê.",
+                "Pê-ru.",
+                "Cô-lôm-bi-a."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 69,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Một trong những thành tựu nổi bật của Cu-ba trong quá trình xây dựng chủ nghĩa xã hội là gì?",
+              "options": [
+                "Hệ thống giáo dục và y tế phát triển đạt trình độ cao.",
+                "Trở thành trung tâm tài chính lớn nhất châu Mỹ.",
+                "Đứng đầu thế giới về xuất khẩu thiết bị điện tử.",
+                "Có sản lượng khai thác dầu mỏ lớn nhất toàn cầu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 70,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Sự hình thành hệ thống xã hội chủ nghĩa sau Chiến tranh thế giới thứ hai đã làm thay đổi cục diện thế giới như thế nào?",
+              "options": [
+                "Tạo thành một đối trọng mạnh mẽ với hệ thống tư bản chủ nghĩa, thúc đẩy phong trào giải phóng dân tộc.",
+                "Chấm dứt hoàn toàn tình trạng đối đầu và chạy đua vũ trang giữa các cường quốc.",
+                "Đưa các nước tư bản chủ nghĩa rơi vào tình trạng khủng hoảng và tan rã hoàn toàn.",
+                "Xóa bỏ mọi mâu thuẫn về lợi ích kinh tế và chính trị giữa các quốc gia trên thế giới."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 71,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Vì sao việc chậm sửa chữa những sai lầm trong cơ chế quản lý kinh tế tập trung, quan liêu, bao cấp lại dẫn đến khủng hoảng ở Liên Xô và Đông Âu?",
+              "options": [
+                "Kìm hãm động lực sáng tạo, làm giảm năng suất lao động và khiến đời sống nhân dân sa sút.",
+                "Khiến các nước này sản xuất ra quá nhiều hàng hóa tiêu dùng vượt quá nhu cầu xã hội.",
+                "Làm cho các doanh nghiệp tư nhân phát triển quá mạnh, lấn át kinh tế nhà nước.",
+                "Dẫn đến tình trạng phụ thuộc hoàn toàn vào nguồn vốn đầu tư từ các nước đang phát triển."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 72,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Yếu tố \"diễn biến hòa bình\" của các thế lực thù địch bên ngoài đã tác động như thế nào đến sự sụp đổ của chủ nghĩa xã hội ở Đông Âu và Liên Xô?",
+              "options": [
+                "Lợi dụng những khó khăn, sai lầm nội tại để kích động, chống phá từ bên trong, đẩy nhanh sự sụp đổ.",
+                "Là nguyên nhân duy nhất và quyết định trực tiếp đến sự tan rã của các nước xã hội chủ nghĩa.",
+                "Giúp các nước Đông Âu và Liên Xô cải cách thành công nền kinh tế theo hướng hiện đại.",
+                "Thúc đẩy sự đoàn kết nội bộ giữa các đảng cầm quyền ở các nước xã hội chủ nghĩa."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 73,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Điểm tương đồng trong đường lối cải cách ở Trung Quốc và đường lối đổi mới ở Việt Nam là gì?",
+              "options": [
+                "Lấy phát triển kinh tế làm trọng tâm, chuyển sang nền kinh tế thị trường dưới sự quản lý của Nhà nước xã hội chủ nghĩa.",
+                "Xóa bỏ hoàn toàn vai trò lãnh đạo của Đảng Cộng sản để thực hiện chế độ đa đảng.",
+                "Tư nhân hóa toàn bộ các ngành kinh tế then chốt và tài nguyên thiên nhiên quốc gia.",
+                "Chỉ tập trung phát triển công nghiệp nặng mà bỏ qua nông nghiệp và dịch vụ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 74,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Thành tựu của công cuộc cải cách, mở cửa ở Trung Quốc và đổi mới ở Việt Nam, Lào đã chứng minh điều gì?",
+              "options": [
+                "Sức sống và khả năng tự đổi mới, phát triển của chủ nghĩa xã hội khi có đường lối đúng đắn.",
+                "Chủ nghĩa xã hội chỉ có thể tồn tại khi sao chép nguyên xi mô hình của các nước phương Tây.",
+                "Việc phát triển kinh tế thị trường đồng nghĩa với việc từ bỏ mục tiêu chủ nghĩa xã hội.",
+                "Các nước xã hội chủ nghĩa không cần hợp tác quốc tế vẫn có thể đạt tốc độ tăng trưởng cao."
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [
+            {
+              "id": 1,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 1",
+              "context": "Đọc đoạn tư liệu sau đây: \"Tất cả mọi người đều sinh ra có quyền bình đẳng. Tạo hóa cho họ những quyền không ai có thể xâm phạm được; trong những quyền ấy, có quyền được sống, quyền tự do và quyền mưu cầu hạnh phúc. Để bảo đảm những quyền ấy, các chính phủ được lập ra trong nhân dân và có được những quyền chính đáng trên cơ sở sự đồng ý của nhân dân.\"(Nguồn: Tuyên ngôn Độc lập của Hợp chúng quốc Mỹ, năm 1776 – SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 10)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 1.",
+              "items": [
+                {
+                  "key": "1a",
+                  "label": "a",
+                  "text": "Đoạn tư liệu khẳng định quyền sống, quyền tự do và quyền mưu cầu hạnh phúc là những quyền tự nhiên, bất khả xâm phạm của con người.",
+                  "answer": true
+                },
+                {
+                  "key": "1b",
+                  "label": "b",
+                  "text": "Theo đoạn tư liệu, quyền lực của chính phủ bắt nguồn từ sự ban phát của nhà vua và quý tộc phong kiến.",
+                  "answer": false
+                },
+                {
+                  "key": "1c",
+                  "label": "c",
+                  "text": "Tư tưởng trong đoạn tư liệu thể hiện nhiệm vụ dân chủ của cuộc cách mạng tư sản, đề cao nguyên tắc chủ quyền thuộc về nhân dân.",
+                  "answer": true
+                },
+                {
+                  "key": "1d",
+                  "label": "d",
+                  "text": "Trên thực tế sau cách mạng, những quyền bình đẳng nêu trong bản Tuyên ngôn đã được áp dụng đầy đủ cho cả phụ nữ, người da đen và người da đỏ.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 1",
+              "context": "Đọc đoạn tư liệu sau đây: \"Điều 1. Mọi người sinh ra đều có quyền sống tự do và bình đẳng. Những sự phân biệt xã hội chỉ có thể dựa trên lợi ích chung.Điều 2. Mục đích của tất cả mọi tổ chức chính trị là bảo toàn những quyền tự nhiên và không thể tước đoạt của con người. Những quyền ấy là quyền tự do, quyền sở hữu, quyền được an toàn và quyền chống lại sự áp bức.\"(Nguồn: Tuyên ngôn Nhân quyền và Dân quyền của nước Pháp, năm 1789 – SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, tr. 10)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 1.",
+              "items": [
+                {
+                  "key": "1a",
+                  "label": "a",
+                  "text": "Đoạn tư liệu trích từ bản Tuyên ngôn ra đời trong cuộc Cách mạng tư sản Pháp cuối thế kỉ XVIII.",
+                  "answer": true
+                },
+                {
+                  "key": "1b",
+                  "label": "b",
+                  "text": "Bản Tuyên ngôn coi quyền sở hữu tư nhân là một trong những quyền tự nhiên, không thể tước đoạt của con người.",
+                  "answer": true
+                },
+                {
+                  "key": "1c",
+                  "label": "c",
+                  "text": "Nội dung của bản Tuyên ngôn là đòn tấn công trực diện vào chế độ đẳng cấp và đặc quyền của chế độ phong kiến chuyên chế.",
+                  "answer": true
+                },
+                {
+                  "key": "1d",
+                  "label": "d",
+                  "text": "Việc ghi nhận quyền sở hữu là thiêng liêng chứng tỏ bản Tuyên ngôn hoàn toàn bảo vệ quyền lợi kinh tế cho giai cấp vô sản và nông dân nghèo.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 1",
+              "context": "Đọc đoạn tư liệu sau đây: \"Các cuộc cách mạng tư sản thời cận đại diễn ra dưới nhiều hình thức khác nhau như nội chiến, chiến tranh giải phóng dân tộc hoặc cải cách. Dù diễn ra dưới hình thức nào, động lực chính của cách mạng vẫn là giai cấp lãnh đạo và đông đảo quần chúng nhân dân. Quần chúng nhân dân là lực lượng quyết định thắng lợi và thúc đẩy cách mạng phát triển.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, Bài 1, tr. 8 – 9)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 1.",
+              "items": [
+                {
+                  "key": "1a",
+                  "label": "a",
+                  "text": "Các cuộc cách mạng tư sản thời cận đại chỉ diễn ra duy nhất dưới hình thức nội chiến cách mạng.",
+                  "answer": false
+                },
+                {
+                  "key": "1b",
+                  "label": "b",
+                  "text": "Động lực của cách mạng tư sản bao gồm giai cấp lãnh đạo và quần chúng nhân dân.",
+                  "answer": true
+                },
+                {
+                  "key": "1c",
+                  "label": "c",
+                  "text": "Mức độ tham gia của quần chúng nhân dân có ảnh hưởng trực tiếp đến kết quả và tính chất triệt để của cách mạng tư sản.",
+                  "answer": true
+                },
+                {
+                  "key": "1d",
+                  "label": "d",
+                  "text": "Trong các cuộc cách mạng tư sản, quần chúng nhân dân vừa là lực lượng trực tiếp đấu tranh, vừa là giai cấp nắm giữ chính quyền sau khi cách mạng thắng lợi.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 2",
+              "context": "Đọc đoạn tư liệu sau đây: \"Chủ nghĩa tư bản hiện đại là thuật ngữ dùng để chỉ một giai đoạn phát triển của chủ nghĩa tư bản từ sau Chiến tranh thế giới thứ hai đến nay với những biểu hiện mới, tiêu biểu là sự kết hợp giữa sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư sản (chủ nghĩa tư bản độc quyền nhà nước) và cao hơn là độc quyền xuyên quốc gia.\"(Nguồn: SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, Bài 2, tr. 16)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 2.",
+              "items": [
+                {
+                  "key": "2a",
+                  "label": "a",
+                  "text": "Chủ nghĩa tư bản hiện đại bắt đầu hình thành từ sau khi Chiến tranh thế giới thứ hai kết thúc.",
+                  "answer": true
+                },
+                {
+                  "key": "2b",
+                  "label": "b",
+                  "text": "Trong chủ nghĩa tư bản hiện đại, nhà nước tư sản hoàn toàn đứng ngoài và không can thiệp vào hoạt động kinh tế.",
+                  "answer": false
+                },
+                {
+                  "key": "2c",
+                  "label": "c",
+                  "text": "Sự ra đời của các tổ chức độc quyền xuyên quốc gia thể hiện trình độ tập trung tư bản và quốc tế hóa sản xuất rất cao.",
+                  "answer": true
+                },
+                {
+                  "key": "2d",
+                  "label": "d",
+                  "text": "Chủ nghĩa tư bản độc quyền nhà nước đã làm thay đổi hoàn toàn bản chất bóc lột của chế độ tư bản chủ nghĩa.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 5,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 2",
+              "context": "Đọc đoạn tư liệu sau đây: \"Từ cuối thế kỉ XIX, cùng với sự phát triển của khoa học – kĩ thuật và quá trình tích tụ, tập trung tư bản, các tổ chức độc quyền ra đời và giữ vai trò chi phối đời sống kinh tế – chính trị ở các nước tư bản. Chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa gắn liền với việc đẩy mạnh xuất khẩu tư bản và tranh giành, phân chia thuộc địa trên thế giới.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, Bài 2, tr. 14 – 15)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 2.",
+              "items": [
+                {
+                  "key": "2a",
+                  "label": "a",
+                  "text": "Các tổ chức độc quyền ra đời trên cơ sở sự phát triển của khoa học – kĩ thuật và tích tụ, tập trung tư bản.",
+                  "answer": true
+                },
+                {
+                  "key": "2b",
+                  "label": "b",
+                  "text": "Hoạt động kinh tế đặc trưng của giai đoạn đế quốc chủ nghĩa là xuất khẩu hàng hóa thay thế hoàn toàn xuất khẩu tư bản.",
+                  "answer": false
+                },
+                {
+                  "key": "2c",
+                  "label": "c",
+                  "text": "Việc tranh giành thuộc địa của các nước đế quốc làm nảy sinh mâu thuẫn sâu sắc dẫn đến các cuộc chiến tranh thế giới.",
+                  "answer": true
+                },
+                {
+                  "key": "2d",
+                  "label": "d",
+                  "text": "Hệ thống thuộc địa được thiết lập nhằm mục đích giúp các dân tộc bị áp bức phát triển nền công nghiệp hiện đại.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 6,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 2",
+              "context": "Đọc đoạn tư liệu sau đây: \"Mặc dù đạt được nhiều thành tựu to lớn về kinh tế và khoa học – công nghệ, chủ nghĩa tư bản hiện đại vẫn phải đối mặt với nhiều thách thức nan giải: những cuộc khủng hoảng kinh tế – tài chính mang tính chu kì, tình trạng bất bình đẳng xã hội ngày càng gia tăng, sự cạn kiệt tài nguyên và biến đổi khí hậu toàn cầu.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, Bài 2, tr. 17 – 18)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 2.",
+              "items": [
+                {
+                  "key": "2a",
+                  "label": "a",
+                  "text": "Chủ nghĩa tư bản hiện đại đã đạt được trình độ phát triển cao về kinh tế và khoa học – công nghệ.",
+                  "answer": true
+                },
+                {
+                  "key": "2b",
+                  "label": "b",
+                  "text": "Nhờ khả năng tự điều chỉnh, chủ nghĩa tư bản hiện đại đã xóa bỏ hoàn toàn các cuộc khủng hoảng kinh tế.",
+                  "answer": false
+                },
+                {
+                  "key": "2c",
+                  "label": "c",
+                  "text": "Sự phân hóa giàu nghèo sâu sắc là một trong những biểu hiện của bất bình đẳng xã hội trong lòng chủ nghĩa tư bản hiện đại.",
+                  "answer": true
+                },
+                {
+                  "key": "2d",
+                  "label": "d",
+                  "text": "Những thách thức về môi trường và biến đổi khí hậu chỉ tác động đến các nước tư bản mà không ảnh hưởng đến các quốc gia khác.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 7,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 3",
+              "context": "Đọc đoạn tư liệu sau đây: \"Nước Cộng hòa Xô viết Nga và tất cả các nước cộng hòa Xô viết khác thành lập trên lãnh thổ đế quốc Nga cũ đều đứng trước yêu cầu phải hợp tác chặt chẽ với nhau về kinh tế, chính trị và quân sự. Trước hết, để bảo vệ thành quả cách mạng trước sự bao vây, chống phá của chủ nghĩa đế quốc, các nước cộng hòa đã liên minh với nhau đánh bại kẻ thù chung. Sau khi chiến tranh kết thúc, nhiệm vụ khôi phục kinh tế, xây dựng chủ nghĩa xã hội đòi hỏi sự thống nhất lực lượng và nguồn lực của tất cả các dân tộc trên cơ sở bình đẳng, tự nguyện.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 3.",
+              "items": [
+                {
+                  "key": "3a",
+                  "label": "a",
+                  "text": "Sự liên minh giữa các nước cộng hòa Xô viết ban đầu xuất phát từ yêu cầu tự vệ, chống lại sự bao vây và chống phá của các thế lực thù địch.",
+                  "answer": true
+                },
+                {
+                  "key": "3b",
+                  "label": "b",
+                  "text": "Sau khi chiến tranh kết thúc, các nước cộng hòa Xô viết đã giải thể hoàn toàn mối liên kết để phát triển kinh tế độc lập.",
+                  "answer": false
+                },
+                {
+                  "key": "3c",
+                  "label": "c",
+                  "text": "Yêu cầu khách quan của việc khôi phục kinh tế và xây dựng chủ nghĩa xã hội là động lực trực tiếp thúc đẩy sự hợp nhất thành nhà nước liên bang.",
+                  "answer": true
+                },
+                {
+                  "key": "3d",
+                  "label": "d",
+                  "text": "Thực tiễn hình thành Liên Xô cho thấy sự đoàn kết, hợp tác trên cơ sở bình đẳng là nhân tố quyết định để vượt qua khó khăn và phát triển.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 8,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 3",
+              "context": "Đọc đoạn tư liệu sau đây: \"Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết là một sự kiện có ý nghĩa lịch sử trọng đại. Nó không chỉ đánh dấu sự sụp đổ hoàn toàn của chế độ đế quốc Nga, xác lập chế độ xã hội mới trên một vùng lãnh thổ rộng lớn, mà còn mở ra con đường giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng và giúp đỡ lẫn nhau giữa các dân tộc. Đối với thế giới, Liên Xô trở thành biểu tượng của niềm tin, chỗ dựa vững chắc cho phong trào cách mạng và phong trào giải phóng dân tộc.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 3.",
+              "items": [
+                {
+                  "key": "3a",
+                  "label": "a",
+                  "text": "Sự thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết đã chấm dứt hoàn toàn sự tồn tại của chế độ đế quốc Nga cũ.",
+                  "answer": true
+                },
+                {
+                  "key": "3b",
+                  "label": "b",
+                  "text": "Việc giải quyết vấn đề dân tộc ở Liên Xô được thực hiện dựa trên sự ưu tiên đặc quyền cho những dân tộc có trình độ kinh tế phát triển.",
+                  "answer": false
+                },
+                {
+                  "key": "3c",
+                  "label": "c",
+                  "text": "Sự ra đời của Liên Xô đã phá vỡ thế độc tôn của chủ nghĩa tư bản và tạo động lực mạnh mẽ cho phong trào giải phóng dân tộc trên thế giới.",
+                  "answer": true
+                },
+                {
+                  "key": "3d",
+                  "label": "d",
+                  "text": "Ý nghĩa của sự ra đời Liên Xô chỉ giới hạn trong phạm vi lãnh thổ của các nước cộng hòa thành viên, không tác động đến cục diện thế giới.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 9,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 3",
+              "context": "Đọc đoạn tư liệu sau đây: \"Trên cơ sở những thắng lợi bước đầu của công cuộc khôi phục kinh tế và sự thống nhất ý chí của nhân dân các dân tộc, Đại hội Xô viết toàn Liên bang lần thứ nhất đã tuyên bố thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết. Hiến pháp đầu tiên của Liên Xô được thông qua sau đó đã khẳng định quyền làm chủ của nhân dân lao động, quy định rõ quyền hạn của chính quyền liên bang và quyền tự quyết của các nước cộng hòa thành viên, tạo nền tảng pháp lý vững chắc cho sự phát triển của đất nước.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 3.",
+              "items": [
+                {
+                  "key": "3a",
+                  "label": "a",
+                  "text": "Đại hội Xô viết toàn Liên bang lần thứ nhất là sự kiện tuyên bố chính thức sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết.",
+                  "answer": true
+                },
+                {
+                  "key": "3b",
+                  "label": "b",
+                  "text": "Hiến pháp đầu tiên của Liên Xô đã xác lập cơ sở pháp lý bảo đảm quyền làm chủ của nhân dân lao động.",
+                  "answer": true
+                },
+                {
+                  "key": "3c",
+                  "label": "c",
+                  "text": "Hiến pháp đầu tiên của Liên Xô đã xóa bỏ hoàn toàn quyền tự quyết của các nước cộng hòa thành viên để tập trung mọi quyền lực về trung ương.",
+                  "answer": false
+                },
+                {
+                  "key": "3d",
+                  "label": "d",
+                  "text": "Việc kết hợp hài hòa giữa quyền lực chung của liên bang với quyền tự quyết của các thành viên là cơ sở tạo nên sức mạnh bền vững của nhà nước.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 10,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 4",
+              "context": "Đọc đoạn tư liệu sau đây: \"Sau Chiến tranh thế giới thứ hai, chủ nghĩa xã hội đã vượt ra khỏi phạm vi một nước, trở thành một hệ thống thế giới. Sự ra đời của các nước dân chủ nhân dân ở Đông Âu, thắng lợi của cách mạng ở một số nước châu Á và khu vực Mỹ La-tinh đã tạo nên một hệ thống xã hội chủ nghĩa hùng mạnh. Trong nhiều thập niên, hệ thống này đã đạt được những thành tựu to lớn về kinh tế, khoa học – kĩ thuật, nâng cao đời sống nhân dân và trở thành chỗ dựa vững chắc cho phong trào cách mạng thế giới.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 4.",
+              "items": [
+                {
+                  "key": "4a",
+                  "label": "a",
+                  "text": "Sau Chiến tranh thế giới thứ hai, chủ nghĩa xã hội đã phát triển thành một hệ thống trải dài trên nhiều châu lục.",
+                  "answer": true
+                },
+                {
+                  "key": "4b",
+                  "label": "b",
+                  "text": "Trong suốt thời kì tồn tại, hệ thống xã hội chủ nghĩa không đạt được thành tựu đáng kể nào về khoa học – kĩ thuật.",
+                  "answer": false
+                },
+                {
+                  "key": "4c",
+                  "label": "c",
+                  "text": "Sự lớn mạnh của hệ thống xã hội chủ nghĩa đã tác động sâu sắc đến quan hệ quốc tế và cổ vũ phong trào giải phóng dân tộc.",
+                  "answer": true
+                },
+                {
+                  "key": "4d",
+                  "label": "d",
+                  "text": "Hệ thống xã hội chủ nghĩa sau Chiến tranh thế giới thứ hai chỉ bao gồm các quốc gia nằm ở khu vực Đông Âu.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 11,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 4",
+              "context": "Đọc đoạn tư liệu sau đây: \"Sự sụp đổ của chủ nghĩa xã hội ở Đông Âu và Liên Xô bắt nguồn từ nhiều nguyên nhân sâu xa và trực tiếp. Đó là đường lối lãnh đạo mang tính chủ quan, duy ý chí; cơ chế quản lý kinh tế tập trung, quan liêu, bao cấp kéo dài làm triệt tiêu động lực phát triển; không bắt kịp bước phát triển của cuộc cách mạng khoa học – kĩ thuật hiện đại. Khi tiến hành cải tổ lại phạm phải sai lầm nghiêm trọng về đường lối chính trị, kết hợp với sự chống phá quyết liệt của các thế lực thù địch bên ngoài.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 4.",
+              "items": [
+                {
+                  "key": "4a",
+                  "label": "a",
+                  "text": "Cơ chế quản lý kinh tế tập trung, quan liêu, bao cấp kéo dài là một trong những nguyên nhân dẫn đến sự trì trệ, khủng hoảng.",
+                  "answer": true
+                },
+                {
+                  "key": "4b",
+                  "label": "b",
+                  "text": "Sự chống phá của các thế lực thù địch bên ngoài đã lợi dụng những khó khăn nội tại để thúc đẩy sự sụp đổ nhanh hơn.",
+                  "answer": true
+                },
+                {
+                  "key": "4c",
+                  "label": "c",
+                  "text": "Nguyên nhân chủ yếu dẫn đến sự sụp đổ ở Liên Xô và Đông Âu là do các nước này tiến hành đổi mới kinh tế quá sớm.",
+                  "answer": false
+                },
+                {
+                  "key": "4d",
+                  "label": "d",
+                  "text": "Từ sự sụp đổ này cho thấy việc tôn trọng quy luật khách quan và kịp thời đổi mới tư duy quản lý là yêu cầu sống còn đối với sự phát triển.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 12,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 4",
+              "context": "Đọc đoạn tư liệu sau đây: \"Từ nửa sau những năm 70 và thập niên 80 của thế kỉ XX, một số nước xã hội chủ nghĩa đã tiến hành công cuộc cải cách, đổi mới sâu sắc. Với việc lấy phát triển kinh tế làm trung tâm, từng bước chuyển đổi sang nền kinh tế thị trường phù hợp với đặc điểm của từng quốc gia, giữ vững vai trò lãnh đạo của Đảng Cộng sản và mở rộng hội nhập quốc tế, công cuộc cải cách, đổi mới ở Trung Quốc, Việt Nam, Lào đã đạt được những thành tựu to lớn, có ý nghĩa lịch sử.\"(Nguồn: Tổng hợp từ SGK Lịch sử 11, Bộ Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam)",
+              "explanation": "Theo SGK Lịch sử 11 (KNTT) — Bài 4.",
+              "items": [
+                {
+                  "key": "4a",
+                  "label": "a",
+                  "text": "Việc chuyển đổi sang nền kinh tế thị trường dưới sự quản lý của Nhà nước là bước đột phá quan trọng trong công cuộc đổi mới, cải cách.",
+                  "answer": true
+                },
+                {
+                  "key": "4b",
+                  "label": "b",
+                  "text": "Công cuộc cải cách, đổi mới thành công ở các nước này dựa trên việc xóa bỏ hoàn toàn vai trò lãnh đạo của Đảng Cộng sản.",
+                  "answer": false
+                },
+                {
+                  "key": "4c",
+                  "label": "c",
+                  "text": "Thành tựu của Trung Quốc, Việt Nam và Lào đã chứng minh sức sống mãnh liệt và khả năng tự đổi mới của chủ nghĩa xã hội trong thời đại mới.",
+                  "answer": true
+                },
+                {
+                  "key": "4d",
+                  "label": "d",
+                  "text": "Kết hợp hài hòa giữa kiên định mục tiêu lý tưởng với sự linh hoạt, sáng tạo trong bước đi là bài học chung từ thành công của các nước này.",
+                  "answer": true
+                }
+              ]
+            }
+          ],
+          "essays": []
+        }
+      ],
       "hiddenModuleIds": [
         "custom-history-1798074085993",
         "custom-history-1798081590900",
