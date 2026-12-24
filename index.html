@@ -146,7 +146,7 @@
       const IMPORT_PASSWORD = 'M@!M!π#T@!', SHARED_DATA_URL = './questions.json';
       const CACHE_DATA_KEY = 'hub_shared_questions_v1', SESSION_UNLOCK_KEY = 'hub_gemini_import_unlocked_v1';
       const STORAGE_LOCAL_OVERRIDES = 'hub_gemini_local_overrides_v1', STORAGE_SCORES = 'hub_gemini_scores_v1';
-      const AUTO_SYNC_MS = 30 * 1000, LETTERS = ['A', 'B', 'C', 'D'];
+      const AUTO_SYNC_MS = 5 * 1000, LETTERS = ['A', 'B', 'C', 'D'];
       const LESSON_FILTER_CODES = ['Bài 1', 'Bài 2', 'Bài 3', 'Bài 4', 'Bài 5', 'Bài 6', 'Bài 9', 'Bài 10', 'Bài 11', 'Bài 12', 'Bài 13'];
       const SUBJECT_META = [
         { id: 'history', name: 'Lịch sử', short: 'LS' }, { id: 'informatics', name: 'Tin học', short: 'TH' },
@@ -615,6 +615,7 @@
           }
           saveLocalOverrides(ov);
           rebuildActiveHubData();
+          showToast('Đã đồng bộ dữ liệu mới cho môn ' + subjectId + '.');
           if (isQuizInProgress()) { pendingSharedData = cloneData(sharedBaseData); renderSyncBadge(); }
           else renderAll();
         } finally {
@@ -625,17 +626,26 @@
       function startSignalListener() {
         try {
           const es = new EventSource(SYNC_SIGNAL_URL);
-          es.addEventListener('put', function (ev) {
+          const handleSignal = function (ev) {
             let parsed = null;
             try { parsed = JSON.parse(ev.data); } catch (_) { return; }
-            const sig = parsed && parsed.data;
-            if (!sig || !sig.updatedAt || sig.updatedAt <= lastSignalAt) return;
-            lastSignalAt = sig.updatedAt;
+            const sig = parsed && parsed.data ? parsed.data : parsed;
+            if (!sig || typeof sig !== 'object') return;
+            const ts = Number(sig.updatedAt || 0);
+            if (!ts || ts <= lastSignalAt) return;
+            lastSignalAt = ts;
+
+            showToast('Có cập nhật môn ' + (sig.subjectId || '') + ' (' + (sig.action || 'sync') + ') — đang tải...');
             clearTimeout(signalTimer);
-            signalTimer = setTimeout(function () { syncOneSubject(sig.subjectId, '11'); }, 1500);
-          });
+            signalTimer = setTimeout(function () {
+              syncOneSubject(sig.subjectId, '11');
+            }, 1500);
+          };
+          es.addEventListener('put', handleSignal);
+          es.addEventListener('patch', handleSignal);
         } catch (_) {}
       }
+
       
 
       async function pushJsonToRepo(password, path, payload) {
