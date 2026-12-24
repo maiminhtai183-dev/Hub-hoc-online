@@ -19,6 +19,32 @@
     .wrap-safe { overflow-wrap: anywhere; word-break: break-word; }
     #sidebar-backdrop.is-hidden { display: none; pointer-events: none; }
     #sidebar-backdrop.is-open { display: block; pointer-events: auto; }
+        @keyframes springTap {
+      0%   { transform: scale(1); }
+      35%  { transform: scale(0.92); }
+      65%  { transform: scale(1.06); }
+      85%  { transform: scale(0.985); }
+      100% { transform: scale(1); }
+    }
+    .ui-spring-active {
+      animation: springTap 340ms cubic-bezier(0.34, 1.56, 0.64, 1);
+      will-change: transform;
+    }
+    .ui-interactive {
+      transition: transform 240ms cubic-bezier(0.34, 1.56, 0.64, 1),
+                  box-shadow 200ms ease,
+                  background-color 180ms ease,
+                  border-color 180ms ease,
+                  opacity 180ms ease;
+    }
+    @keyframes uiPanelIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.985); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    #view-slot > * {
+      animation: uiPanelIn 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    
   </style>
 </head>
 <body class="bg-[#f0f4f9] text-slate-800 min-h-screen overflow-x-hidden">
@@ -66,6 +92,7 @@
               <line x1="4" y1="15" x2="20" y2="15"></line>
             </svg>
           </button>
+          <button type="button" id="sound-toggle-btn" class="p-2.5 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-slate-800 shadow-2xs cursor-pointer transition flex items-center justify-center shrink-0 mt-0.5 ui-interactive" aria-label="Bật hoặc tắt âm thanh" title="Bật / tắt âm thanh">🔊</button>
           <div class="min-w-0 flex-1">
             <div id="topbar-subtitle" class="text-[11px] font-semibold uppercase tracking-wider text-indigo-600 leading-snug wrap-safe">Ôn TN/ĐS/TL các môn</div>
             <div id="topbar-title" class="text-sm sm:text-base font-bold text-slate-900 leading-snug wrap-safe">Bấm mục môn để học</div>
@@ -690,7 +717,139 @@
         };
         reader.readAsText(file, 'utf-8');
     });
-          
+      (function setupSpringAudioAndTween() {
+    const SOUND_PREF_KEY = 'hub_ui_sound_enabled_v1';
+    let soundEnabled = true;
+    try { soundEnabled = localStorage.getItem(SOUND_PREF_KEY) !== '0'; } catch (_) {}
+
+    const soundBtn = document.getElementById('sound-toggle-btn');
+    let audioCtx = null;
+
+    function syncSoundButton() {
+      if (!soundBtn) return;
+      soundBtn.textContent = soundEnabled ? '🔊' : '🔇';
+      soundBtn.setAttribute('aria-pressed', String(soundEnabled));
+    }
+
+    function ensureAudio() {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return null;
+      if (!audioCtx) audioCtx = new Ctx();
+      if (audioCtx.state === 'suspended') audioCtx.resume().catch(function () {});
+      return audioCtx;
+    }
+
+    function playUiSound(kind) {
+      if (!soundEnabled) return;
+      try {
+        const ctx = ensureAudio();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+
+        if (kind === 'danger') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(260, now);
+          osc.frequency.exponentialRampToValueAtTime(135, now + 0.14);
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(now); osc.stop(now + 0.16);
+        } else if (kind === 'success') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, now);
+          osc.frequency.exponentialRampToValueAtTime(780, now + 0.12);
+          gain.gain.setValueAtTime(0.07, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(now); osc.stop(now + 0.15);
+        } else {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(410, now);
+          osc.frequency.exponentialRampToValueAtTime(620, now + 0.055);
+          gain.gain.setValueAtTime(0.065, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.085);
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(now); osc.stop(now + 0.09);
+        }
+      } catch (_) {}
+    }
+
+    const INTERACTIVE_SELECTOR = [
+      'button:not(:disabled)',
+      '[data-action]',
+      'label.option-card',
+      'label[for]',
+      'a[href]',
+      '[role="button"]'
+    ].join(',');
+
+    function tagInteractiveElements(root) {
+      const scope = root && root.querySelectorAll ? root : document;
+      scope.querySelectorAll(INTERACTIVE_SELECTOR).forEach(function (el) {
+        el.classList.add('ui-interactive');
+      });
+    }
+
+    function triggerSpring(el) {
+      if (!el) return;
+      el.classList.add('ui-interactive');
+      el.classList.remove('ui-spring-active');
+      void el.offsetWidth;
+      el.classList.add('ui-spring-active');
+    }
+
+    function classifySound(el) {
+      const act = (el.getAttribute && el.getAttribute('data-action')) || '';
+      if (act.includes('delete') || act.includes('lock') || act.includes('close') || act.includes('reset')) return 'danger';
+      if (act.includes('submit') || act.includes('confirm') || act.includes('restore')) return 'success';
+      return 'tap';
+    }
+
+    if (soundBtn) {
+      syncSoundButton();
+      soundBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        soundEnabled = !soundEnabled;
+        try { localStorage.setItem(SOUND_PREF_KEY, soundEnabled ? '1' : '0'); } catch (_) {}
+        syncSoundButton();
+        if (soundEnabled) playUiSound('success');
+      });
+    }
+
+    document.addEventListener('pointerdown', function (e) {
+      const target = e.target && e.target.closest ? e.target.closest(INTERACTIVE_SELECTOR) : null;
+      if (!target) return;
+      triggerSpring(target);
+      playUiSound(classifySound(target));
+    }, { passive: true });
+
+    if (typeof renderAll === 'function') {
+      const origRenderAll = renderAll;
+      renderAll = function () {
+        origRenderAll.apply(this, arguments);
+        tagInteractiveElements(document);
+      };
+    }
+
+    ['password-modal', 'confirm-modal'].forEach(function (id) {
+      const modal = document.getElementById(id);
+      if (!modal || !modal.firstElementChild) return;
+      const card = modal.firstElementChild;
+      card.classList.add('ui-interactive');
+      const obs = new MutationObserver(function () {
+        const isOpen = !modal.classList.contains('hidden');
+        card.style.transition = 'transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 200ms ease';
+        card.style.transform = isOpen ? 'scale(1)' : 'scale(0.94)';
+        card.style.opacity = isOpen ? '1' : '0';
+      });
+      obs.observe(modal, { attributes: true, attributeFilter: ['class'] });
+    });
+
+    tagInteractiveElements(document);
+      })();
+        
     })();
   </script>
 </body>
