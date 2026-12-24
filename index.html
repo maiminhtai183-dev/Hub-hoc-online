@@ -226,38 +226,58 @@
       }
       async function syncRepoSubjectFiles(grade) {
         grade = grade || '11';
-        if (typeof SUBJECT_META === 'undefined' || typeof window.getRepoPathForSubject !== 'function') return;
         const ov = loadLocalOverrides();
         let changed = false;
 
         for (let i = 0; i < SUBJECT_META.length; i++) {
           const meta = SUBJECT_META[i];
-          const path = window.getRepoPathForSubject(meta.id, grade);
+          const path = typeof window.getRepoPathForSubject === 'function'
+            ? window.getRepoPathForSubject(meta.id, grade)
+            : ('data/' + meta.id + '-' + grade + '.json');
           try {
             const res = await fetch(path + '?t=' + Date.now(), { cache: 'no-store' });
             if (!res.ok) continue;
             const data = await res.json();
-            const srcSubjects = data && data.subjects ? data.subjects : data;
+            const srcSubjects = data && data.subjects ? data.subjects : null;
             if (!srcSubjects || typeof srcSubjects !== 'object') continue;
 
-            Object.keys(srcSubjects).forEach(function (subKey) {
-              const subVal = srcSubjects[subKey];
-              if (!subVal) return;
-              const target = ensureOverrideSubject(ov, subKey);
-              if (Array.isArray(subVal.modules) && subVal.modules.length) {
-                const seen = new Set(target.modules.map(function (m) { return m.id; }));
-                subVal.modules.forEach(function (m) {
-                  if (!seen.has(m.id)) {
-                    target.modules.push(m);
+            const subVal = srcSubjects[meta.id] || Object.values(srcSubjects)[0];
+            if (!subVal) continue;
+
+            const target = ensureOverrideSubject(ov, meta.id);
+
+            if (Array.isArray(subVal.modules)) {
+              const byId = new Map(target.modules.map(function (m, idx) { return [m.id, idx]; }));
+              subVal.modules.forEach(function (m) {
+                if (!m || !m.id) return;
+                const mod = Object.assign({}, m, { isCustom: true });
+                if (byId.has(m.id)) {
+                  if (JSON.stringify(target.modules[byId.get(m.id)]) !== JSON.stringify(mod)) {
+                    target.modules[byId.get(m.id)] = mod;
                     changed = true;
                   }
-                });
-              }
-              if (subVal.editedModules && typeof subVal.editedModules === 'object') {
-                target.editedModules = Object.assign({}, subVal.editedModules, target.editedModules);
+                } else {
+                  target.modules.push(mod);
+                  changed = true;
+                }
+              });
+            }
+
+            if (subVal.editedModules && typeof subVal.editedModules === 'object') {
+              const mergedEd = Object.assign({}, subVal.editedModules, target.editedModules);
+              if (JSON.stringify(mergedEd) !== JSON.stringify(target.editedModules)) {
+                target.editedModules = mergedEd;
                 changed = true;
               }
-            });
+            }
+
+            if (Array.isArray(subVal.hiddenModuleIds) && subVal.hiddenModuleIds.length) {
+              const mergedHid = Array.from(new Set(target.hiddenModuleIds.concat(subVal.hiddenModuleIds)));
+              if (mergedHid.length !== target.hiddenModuleIds.length) {
+                target.hiddenModuleIds = mergedHid;
+                changed = true;
+              }
+            }
           } catch (_) {}
         }
 
@@ -267,6 +287,7 @@
           renderAll();
         }
       }
+      
       
       function startBackgroundAutoSync() {
         const cached = safeReadJson(CACHE_DATA_KEY, null);
@@ -494,6 +515,31 @@
       document.addEventListener('input', function (e) { const ta = e.target.closest('textarea[data-essay-id]'); if (ta) essayDrafts[ta.getAttribute('data-essay-id')] = ta.value; });
       document.addEventListener('keydown', function (e) { if (e.target && e.target.id === 'pw-input' && e.key === 'Enter') { const b = document.getElementById('pw-submit-btn'); if (b) b.click(); } });
       window.addEventListener('resize', applySidebarState);
+      const QUIZ_WORKER_URL = "https://quiz-importer.maiminhtai183.workers.dev";
+
+      async function pushJsonToRepo(password, path, payload) {
+        const res = await fetch(QUIZ_WORKER_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ password, path, payload }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "Đẩy file lên repo thất bại");
+        return data;
+      }
+      window.pushJsonToRepo = pushJsonToRepo;
+      function getRepoPathForSubject(subjectId, grade = '11') {
+        const map = {
+          history: `data/lich-su-${grade}.json`,
+          physics: `data/vat-li-${grade}.json`,
+          chemistry: `data/hoa-hoc-${grade}.json`,
+          biology: `data/sinh-hoc-${grade}.json`,
+          math: `data/toan-${grade}.json`,
+        };
+        return map[subjectId] || `data/${subjectId || 'general'}-${grade}.json`;
+      };
+      window.getRepoPathForSubject = getRepoPathForSubject;
+      
       rebuildActiveHubData(); renderAll(); startBackgroundAutoSync();
      
       document.addEventListener('change', (e) => {
@@ -513,31 +559,7 @@
         };
         reader.readAsText(file, 'utf-8');
     });
-    const QUIZ_WORKER_URL = "https://quiz-importer.maiminhtai183.workers.dev";
-
-    async function pushJsonToRepo(password, path, payload) {
-      const res = await fetch(QUIZ_WORKER_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ password, path, payload }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Đẩy file lên repo thất bại");
-      return data;
-    }
-    window.pushJsonToRepo = pushJsonToRepo;
-    function getRepoPathForSubject(subjectId, grade = '11') {
-      const map = {
-        history: `data/lich-su-${grade}.json`,
-        physics: `data/vat-li-${grade}.json`,
-        chemistry: `data/hoa-hoc-${grade}.json`,
-        biology: `data/sinh-hoc-${grade}.json`,
-        math: `data/toan-${grade}.json`,
-      };
-      return map[subjectId] || `data/${subjectId || 'general'}-${grade}.json`;
-    };
-    window.getRepoPathForSubject = getRepoPathForSubject;
-      
+          
     })();
   </script>
 </body>
