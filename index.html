@@ -150,8 +150,8 @@
       </div>
     </div>
   </div>
-
-  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-[2px] p-4">
+  
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4">
     <div id="confirm-card" class="bg-white rounded-3xl border border-slate-200 shadow-2xl max-w-md w-full p-6 space-y-4">
       <h3 id="confirm-title" class="text-base font-bold text-slate-900">Xác nhận</h3>
       <p id="confirm-message" class="text-sm text-slate-600 leading-relaxed wrap-safe"></p>
@@ -162,7 +162,7 @@
     </div>
   </div>
 
-  <div id="toast-stack" class="fixed bottom-20 right-5 z-70 flex flex-col-reverse items-end gap-2.5 pointer-events-none max-w-sm w-[calc(100vw-2.5rem)]"></div>
+  <div id="toast-stack" class="fixed bottom-20 right-5 z-[70] flex flex-col-reverse items-end gap-2.5 pointer-events-none max-w-sm w-[calc(100vw-2.5rem)]" style="transform: translateZ(0); will-change: transform;"></div>
   <script>
     (function () {
       'use strict';
