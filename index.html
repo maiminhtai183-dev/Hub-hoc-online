@@ -16,8 +16,26 @@
     button:not(:disabled):active { transform: scale(0.94); }
     .btn-pop { animation: btnPop 0.22s ease-out; }
     @keyframes btnPop { 0% { transform: scale(0.92); } 50% { transform: scale(1.03); } 100% { transform: scale(1); } }
-    .toast-enter { animation: toastIn 0.2s ease-out forwards; }
-    @keyframes toastIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .toast-enter { animation: toastIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .toast-exit { animation: toastOut 0.26s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.72); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes toastOut {
+      from { opacity: 1; transform: translateY(0) scale(1); }
+      to { opacity: 0; transform: translateY(-6px) scale(0.72); }
+    }
+    .modal-zoom-in { animation: modalZoomIn 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .modal-zoom-out { animation: modalZoomOut 0.2s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
+    @keyframes modalZoomIn {
+      from { opacity: 0; transform: scale(0.72); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes modalZoomOut {
+      from { opacity: 1; transform: scale(1); }
+      to { opacity: 0; transform: scale(0.72); }
+    }
     .gemini-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
     .gemini-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
     .wrong-focus-ring { box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.35), 0 12px 24px -10px rgba(15, 23, 42, 0.22); }
@@ -134,6 +152,7 @@
   </div>
 
   <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-[2px] p-4">
+    <div id="confirm-card" class="bg-white rounded-3xl border border-slate-200 shadow-2xl max-w-md w-full p-6 space-y-4">
     <div class="bg-white rounded-3xl border border-slate-200 shadow-2xl max-w-md w-full p-6 space-y-4">
       <h3 id="confirm-title" class="text-base font-bold text-slate-900">Xác nhận</h3>
       <p id="confirm-message" class="text-sm text-slate-600 leading-relaxed wrap-safe"></p>
@@ -144,7 +163,7 @@
     </div>
   </div>
 
-  <div id="toast" class="fixed bottom-20 right-5 z-50 hidden max-w-sm bg-slate-900 text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-2xl shadow-lg wrap-safe"></div>
+  <div id="toast-stack" class="fixed bottom-20 right-5 z-50 flex flex-col-reverse items-end gap-2.5 pointer-events-none max-w-sm w-[calc(100vw-2.5rem)]"></div>
   <script>
     (function () {
       'use strict';
@@ -198,7 +217,7 @@
       let sharedBaseData = cloneData(DEFAULT_DATA), activeHubData = cloneData(DEFAULT_DATA), pendingSharedData = null, syncSource = 'default', lastSeenVersion = String(DEFAULT_DATA.version || ''), isSyncing = false;
       let currentView = 'home', activeLessonId = null, importSubjectId = 'informatics', selectedLessonFilter = 'ALL', sidebarCollapsedDesktop = false, mobileSidebarOpen = false, expandedSubjects = { informatics: true };
       let editorState = { open: false, mode: 'create', editingId: null, title: '', code: '' }, mcAnswers = {}, tfAnswers = {}, essayDrafts = {}, essayGuideOpen = {};
-      let isSubmitted = false, shuffleQuestionsEnabled = true, shuffleAnswersEnabled = true, activeMCList = [], activeTFGroups = [], wrongTargets = [], wrongIndex = 0, wrongDismissed = false, confirmCallback = null, toastTimer = null;
+      let isSubmitted = false, shuffleQuestionsEnabled = true, shuffleAnswersEnabled = true, activeMCList = [], activeTFGroups = [], wrongTargets = [], wrongIndex = 0, wrongDismissed = false, confirmCallback = null, toastSeq = 0;
       function showErrorBanner(msg) { const b = document.getElementById('error-banner'), t = document.getElementById('error-banner-text'); if (b && t) { t.textContent = msg; b.classList.remove('hidden'); } }
       function dismissErrorBanner() { const b = document.getElementById('error-banner'); if (b) b.classList.add('hidden'); }
       function isQuizInProgress() { return currentView === 'quiz' && !isSubmitted && (Object.keys(mcAnswers).length > 0 || Object.keys(tfAnswers).length > 0 || Object.keys(essayDrafts).some(function (k) { return String(essayDrafts[k] || '').trim().length > 0; })); }
@@ -348,7 +367,25 @@
         return { mcQuestions: mcF, tfGroups: tfF, essays: esF, missingLessonMessage: (mcF.length + tfF.length + esF.length === 0) ? 'Chưa có câu hỏi cho ' + selectedLessonFilter + '.' : '' };
       }
       function escapeHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
-      function showToast(msg) { const t = document.getElementById('toast'); if (!t) return; t.textContent = msg; t.classList.remove('hidden'); t.classList.remove('toast-enter'); void t.offsetWidth; t.classList.add('toast-enter'); clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.add('hidden'); }, 2600); }
+      function showToast(msg) {
+        const stack = document.getElementById('toast-stack');
+        if (!stack) return;
+
+        const item = document.createElement('div');
+        item.setAttribute('data-toast-id', String(++toastSeq));
+        item.className = 'pointer-events-auto max-w-sm bg-slate-900/95 text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-2xl shadow-lg border border-slate-700/80 wrap-safe toast-enter';
+        item.textContent = msg;
+        stack.appendChild(item);
+
+        setTimeout(function () {
+          if (!item.isConnected) return;
+          item.classList.remove('toast-enter');
+          item.classList.add('toast-exit');
+          setTimeout(function () {
+            if (item.isConnected) item.remove();
+          }, 250);
+        }, 5000);
+      }
       let instantModeEnabled = false;
       let soundEnabled = true;
       let confirmCancelCallback = null;
@@ -386,24 +423,60 @@
       function playCorrectSound() { playTone(659.25, 0.1, 'sine', 0.5, 0); playTone(880, 0.18, 'sine', 0.09, 0.08); }
       function playWrongSound() { playTone(260, 0.14, 'sawtooth', 0.45, 0); playTone(196, 0.22, 'sawtooth', 0.05, 0.1); }
 
+      let isClosingConfirm = false;
+
       function openConfirm(title, msg, onOk, onCancel) {
         confirmCallback = onOk;
         confirmCancelCallback = onCancel || null;
+        isClosingConfirm = false;
+
         document.getElementById('confirm-title').textContent = title;
         document.getElementById('confirm-message').textContent = msg;
+
         const m = document.getElementById('confirm-modal');
+        const card = document.getElementById('confirm-card');
         m.classList.remove('hidden');
         m.classList.add('flex');
+
+        if (card) {
+          card.classList.remove('modal-zoom-out', 'modal-zoom-in');
+          void card.offsetWidth;
+          card.classList.add('modal-zoom-in');
+        }
       }
-      function closeConfirm(runCancel) {
+
+      function closeConfirm(runCancel, onAfterClose) {
         const cbCancel = confirmCancelCallback;
         confirmCallback = null;
         confirmCancelCallback = null;
+
         const m = document.getElementById('confirm-modal');
-        m.classList.add('hidden');
-        m.classList.remove('flex');
-        if (runCancel && typeof cbCancel === 'function') cbCancel();
+        const card = document.getElementById('confirm-card');
+
+        if (!m || m.classList.contains('hidden')) {
+          if (runCancel && typeof cbCancel === 'function') cbCancel();
+          if (typeof onAfterClose === 'function') onAfterClose();
+          return;
+        }
+
+        if (isClosingConfirm) return;
+        isClosingConfirm = true;
+
+        if (card) {
+          card.classList.remove('modal-zoom-in');
+          card.classList.add('modal-zoom-out');
+        }
+
+        setTimeout(function () {
+          m.classList.add('hidden');
+          m.classList.remove('flex');
+          if (card) card.classList.remove('modal-zoom-out');
+          isClosingConfirm = false;
+          if (runCancel && typeof cbCancel === 'function') cbCancel();
+          if (typeof onAfterClose === 'function') onAfterClose();
+        }, 190);
       }
+
       function openPasswordModal() { const m = document.getElementById('password-modal'), i = document.getElementById('pw-input'), e = document.getElementById('pw-error'); i.value = ''; e.classList.add('hidden'); e.textContent = ''; m.classList.remove('hidden'); m.classList.add('flex'); setTimeout(function () { i.focus(); }, 40); }
       function closePasswordModal() { const m = document.getElementById('password-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
       const SAMPLE_CODE_TEMPLATE = JSON.stringify({ subtitle: 'Ôn tập chương mới (thang 100 điểm)', mcQuestions: [{ id: 1, points: 10, lessonCode: 'Bài 1', question: 'Câu hỏi trắc nghiệm mẫu?', options: ['A', 'B', 'C', 'D'], answer: 0 }], tfGroups: [{ id: 2, pointsPerItem: 10, lessonCode: 'Bài 1', context: 'Ngữ cảnh Đúng/Sai.', explanation: 'Giải thích.', items: [{ key: '2a', label: 'a', text: 'Nhận định đúng.', answer: true }, { key: '2b', label: 'b', text: 'Nhận định sai.', answer: false }] }], essays: [{ id: 'e1', lessonCode: 'Bài 1', prompt: 'Câu hỏi tự luận mẫu?', guide: 'Gợi ý đáp án.' }] }, null, 2);
@@ -609,7 +682,13 @@
             case 'pw-close': closePasswordModal(); break;
             case 'pw-submit': { const v = document.getElementById('pw-input').value, err = document.getElementById('pw-error'); if (v === IMPORT_PASSWORD) { setImportUnlocked(true); closePasswordModal(); currentView = 'import'; editorState.open = false; closeMobileSidebar(); renderAll(); showToast('Đã mở khoá khu Nhập thêm đề/tài liệu.'); } else { err.textContent = 'Mật khẩu không chính xác.'; err.classList.remove('hidden'); } break; }
             case 'confirm-cancel': closeConfirm(true); break;
-            case 'confirm-ok': { const cb = confirmCallback; closeConfirm(false); if (typeof cb === 'function') cb(); break; }
+            case 'confirm-ok': {
+              const cb = confirmCallback;
+              closeConfirm(false, function () {
+                if (typeof cb === 'function') cb();
+              });
+              break;
+            }
             case 'wrong-prev': focusWrongAt(wrongIndex - 1); break;
             case 'wrong-next': focusWrongAt(wrongIndex + 1); break;
             case 'wrong-close': wrongDismissed = true; syncWrongNavBar(); break;
