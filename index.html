@@ -391,16 +391,19 @@
           const deltaY = oldTop - newTop;
           if (Math.abs(deltaY) < 0.5) return;
 
-          el.classList.remove('toast-move');
-          el.style.transition = 'none';
-          el.style.transform = 'translateY(' + deltaY + 'px)';
-          void el.offsetHeight;
-
-          requestAnimationFrame(function () {
-            el.classList.add('toast-move');
-            el.style.transition = '';
-            el.style.transform = 'translateY(0)';
-          });
+          if (typeof el.animate === 'function') {
+            el.animate(
+              [
+                { transform: 'translateY(' + deltaY + 'px)' },
+                { transform: 'translateY(0px)' }
+              ],
+              {
+                duration: 280,
+                easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+                fill: 'both'
+              }
+            );
+          }
         });
       }
 
