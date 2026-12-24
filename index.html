@@ -146,7 +146,7 @@
       const IMPORT_PASSWORD = 'M@!M!π#T@!', SHARED_DATA_URL = './questions.json';
       const CACHE_DATA_KEY = 'hub_shared_questions_v1', SESSION_UNLOCK_KEY = 'hub_gemini_import_unlocked_v1';
       const STORAGE_LOCAL_OVERRIDES = 'hub_gemini_local_overrides_v1', STORAGE_SCORES = 'hub_gemini_scores_v1';
-      const AUTO_SYNC_MS = 5 * 1000, LETTERS = ['A', 'B', 'C', 'D'];
+      const AUTO_SYNC_MS = 30 * 1000, LETTERS = ['A', 'B', 'C', 'D'];
       const LESSON_FILTER_CODES = ['Bài 1', 'Bài 2', 'Bài 3', 'Bài 4', 'Bài 5', 'Bài 6', 'Bài 9', 'Bài 10', 'Bài 11', 'Bài 12', 'Bài 13'];
       const SUBJECT_META = [
         { id: 'history', name: 'Lịch sử', short: 'LS' }, { id: 'informatics', name: 'Tin học', short: 'TH' },
@@ -295,6 +295,7 @@
         if (isValidQuestionsPayload(cached)) { sharedBaseData = cloneData(cached); lastSeenVersion = String(cached.version || ''); syncSource = 'cache'; rebuildActiveHubData(); renderAll(); }
         silentSyncQuestions({ forceRender: true, notifyOnChange: false });
         syncRepoSubjectFiles('11');
+        startSignalListener();
 
         document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') silentSyncQuestions({ forceRender: true, notifyOnChange: true }); });
         window.addEventListener('online', function () { silentSyncQuestions({ forceRender: true, notifyOnChange: true }); });
@@ -511,7 +512,7 @@
                   : ('data/' + (importSubjectId || 'general') + '-11.json');
                 if (typeof window.pushJsonToRepo === 'function') {
                   window.pushJsonToRepo(IMPORT_PASSWORD, targetPath, { subjects: { [importSubjectId]: ov.subjects[importSubjectId] } })
-                    .then(function () { showToast('Đã đồng bộ lên GitHub.'); })
+                    .then(function () { showToast('Đã đồng bộ lên GitHub.'); emitSyncSignal(importSubjectId, 'delete'); })
                     .catch(function (err) { console.error(err); showToast('Lưu máy xong, đẩy GitHub lỗi: ' + (err && err.message ? err.message : 'không rõ')); });
                 }
                 if (activeLessonId === id) { activeLessonId = null; currentView = 'import'; }
@@ -526,7 +527,34 @@
             case 'editor-close': editorState.open = false; renderApp(); break;
             case 'editor-copy-sample': { const ta = document.getElementById('editor-code'); if (ta) { ta.value = SAMPLE_CODE_TEMPLATE; let ok = false; try { ta.focus(); ta.select(); ok = document.execCommand('copy'); } catch (_) {} showToast(ok ? 'Đã chép mẫu mã.' : 'Đã điền mẫu mã.'); } break; }
             case 'editor-validate': { const st = document.getElementById('editor-status'), res = parseLessonCode(document.getElementById('editor-code').value); if (!res.ok) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Lỗi: ' + res.error; } else { const tfC = res.data.tfGroups.reduce(function (s, g) { return s + g.items.length; }, 0); st.className = 'text-xs font-semibold text-emerald-700 wrap-safe'; st.textContent = 'Hợp lệ: ' + res.data.mcQuestions.length + ' TN, ' + tfC + ' Đúng/Sai, ' + res.data.essays.length + ' Tự luận.'; } break; }
-            case 'editor-confirm': { const title = (document.getElementById('editor-title').value || '').trim(), code = document.getElementById('editor-code').value, st = document.getElementById('editor-status'); if (!title) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Vui lòng nhập Tên mục.'; return; } const res = parseLessonCode(code); if (!res.ok) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Lỗi: ' + res.error; return; } const ov = loadLocalOverrides(), sub = ensureOverrideSubject(ov, importSubjectId), meta = SUBJECT_META.find(function (s) { return s.id === importSubjectId; }); if (editorState.mode === 'edit' && editorState.editingId) { const tid = editorState.editingId, ci = sub.modules.findIndex(function (m) { return m.id === tid; }); const patch = { title: title, subtitle: res.data.subtitle, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, essays: res.data.essays }; if (ci !== -1) sub.modules[ci] = Object.assign({}, sub.modules[ci], patch); else sub.editedModules[tid] = patch; saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã cập nhật "' + title + '".'); } else { sub.modules.push({ id: 'custom-' + importSubjectId + '-' + Date.now(), title: title, subtitle: res.data.subtitle, isCustom: true, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, essays: res.data.essays }); saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã thêm "' + title + '" vào ' + (meta ? meta.name : 'môn học') + '.'); } const targetPath = typeof window.getRepoPathForSubject === 'function' ? window.getRepoPathForSubject(importSubjectId, '11') : ('data/' + (importSubjectId || 'general') + '-11.json'); const payload = { subjects: { [importSubjectId]: (ov && ov.subjects && ov.subjects[importSubjectId]) ? ov.subjects[importSubjectId] : sub } }; if (typeof window.pushJsonToRepo === 'function') { window.pushJsonToRepo(IMPORT_PASSWORD, targetPath, payload).then(function () { showToast('Đã đồng bộ lên GitHub.'); }).catch(function (err) { console.error(err); showToast('Lưu máy xong, đẩy GitHub lỗi: ' + (err && err.message ? err.message : 'không rõ')); }); } expandedSubjects[importSubjectId] = true; editorState.open = false; renderAll(); break; }
+            case 'editor-confirm': {
+              const title = (document.getElementById('editor-title').value || '').trim(), code = document.getElementById('editor-code').value, st = document.getElementById('editor-status');
+              if (!title) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Vui lòng nhập Tên mục.'; return; }
+              const res = parseLessonCode(code);
+              if (!res.ok) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Lỗi: ' + res.error; return; }
+              const ov = loadLocalOverrides(), sub = ensureOverrideSubject(ov, importSubjectId), meta = SUBJECT_META.find(function (s) { return s.id === importSubjectId; });
+              if (editorState.mode === 'edit' && editorState.editingId) {
+                const tid = editorState.editingId, ci = sub.modules.findIndex(function (m) { return m.id === tid; });
+                const patch = { title: title, subtitle: res.data.subtitle, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, essays: res.data.essays };
+                if (ci !== -1) sub.modules[ci] = Object.assign({}, sub.modules[ci], patch); else sub.editedModules[tid] = patch;
+                saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã cập nhật "' + title + '".');
+              } else {
+                sub.modules.push({ id: 'custom-' + importSubjectId + '-' + Date.now(), title: title, subtitle: res.data.subtitle, isCustom: true, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, essays: res.data.essays });
+                saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã thêm "' + title + '" vào ' + (meta ? meta.name : 'môn học') + '.');
+              }
+              const targetPath = typeof window.getRepoPathForSubject === 'function' ? window.getRepoPathForSubject(importSubjectId, '11') : ('data/' + (importSubjectId || 'general') + '-11.json');
+              const payload = { subjects: { [importSubjectId]: (ov && ov.subjects && ov.subjects[importSubjectId]) ? ov.subjects[importSubjectId] : sub } };
+              if (typeof window.pushJsonToRepo === 'function') {
+                window.pushJsonToRepo(IMPORT_PASSWORD, targetPath, payload)
+                  .then(function () {
+                    showToast('Đã đồng bộ lên GitHub.');
+                    emitSyncSignal(importSubjectId, 'upsert');
+                  })
+                  .catch(function (err) { console.error(err); showToast('Lưu máy xong, đẩy GitHub lỗi: ' + (err && err.message ? err.message : 'không rõ')); });
+              }
+              expandedSubjects[importSubjectId] = true; editorState.open = false; renderAll(); break;
+            }
+              
             case 'filter-lesson': { const f = findLessonById(activeLessonId); if (!f) return; selectedLessonFilter = el.getAttribute('data-lesson-code'); mcAnswers = {}; tfAnswers = {}; essayDrafts = {}; essayGuideOpen = {}; isSubmitted = false; wrongTargets = []; wrongIndex = 0; wrongDismissed = false; buildActiveQuiz(getScopedLessonData(f.lesson)); renderApp(); showToast('Chế độ: ' + (selectedLessonFilter === 'ALL' ? 'Tất cả' : selectedLessonFilter)); break; }
             case 'tf-select': if (!isSubmitted) { tfAnswers[el.getAttribute('data-tf-key')] = el.getAttribute('data-tf-val') === 'true'; renderApp(); } break;
             case 'toggle-guide': { const eid = el.getAttribute('data-essay-id'); essayGuideOpen[eid] = !essayGuideOpen[eid]; renderApp(); break; }
@@ -544,6 +572,71 @@
       document.addEventListener('keydown', function (e) { if (e.target && e.target.id === 'pw-input' && e.key === 'Enter') { const b = document.getElementById('pw-submit-btn'); if (b) b.click(); } });
       window.addEventListener('resize', applySidebarState);
       const QUIZ_WORKER_URL = "https://quiz-importer.maiminhtai183.workers.dev";
+      const SYNC_SIGNAL_URL = 'https://chuong-bao-default-rtdb.firebaseio.com/syncSignals.json';
+      let isSyncingRepo = false, lastSignalAt = 0, signalTimer = null;
+
+      async function emitSyncSignal(subjectId, action) {
+        try {
+          await fetch(SYNC_SIGNAL_URL, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ subjectId: subjectId || 'informatics', action: action || 'update', updatedAt: Date.now() })
+          });
+        } catch (_) {}
+      }
+
+      async function syncOneSubject(subjectId, grade) {
+        grade = grade || '11';
+        if (!subjectId || isSyncingRepo) return;
+        isSyncingRepo = true;
+        try {
+          const path = getRepoPathForSubject(subjectId, grade);
+          const res = await fetch(path + '?t=' + Date.now(), { cache: 'no-store' });
+          if (!res.ok) return;
+          const data = await res.json();
+          const subVal = data && data.subjects && (data.subjects[subjectId] || Object.values(data.subjects)[0]);
+          if (!subVal) return;
+
+          const ov = loadLocalOverrides();
+          const target = ensureOverrideSubject(ov, subjectId);
+          if (Array.isArray(subVal.hiddenModuleIds)) {
+            target.hiddenModuleIds = Array.from(new Set(target.hiddenModuleIds.concat(subVal.hiddenModuleIds)));
+          }
+          if (subVal.editedModules && typeof subVal.editedModules === 'object') {
+            target.editedModules = Object.assign({}, target.editedModules, subVal.editedModules);
+          }
+          if (Array.isArray(subVal.modules)) {
+            const hiddenSet = new Set(target.hiddenModuleIds);
+            const byId = new Map(target.modules.filter(function (m) { return m && m.id && !hiddenSet.has(m.id); }).map(function (m) { return [m.id, Object.assign({}, m, { isCustom: true })]; }));
+            subVal.modules.forEach(function (m) {
+              if (m && m.id && !hiddenSet.has(m.id)) byId.set(m.id, Object.assign({}, m, { isCustom: true }));
+            });
+            target.modules = Array.from(byId.values());
+          }
+          saveLocalOverrides(ov);
+          rebuildActiveHubData();
+          if (isQuizInProgress()) { pendingSharedData = cloneData(sharedBaseData); renderSyncBadge(); }
+          else renderAll();
+        } finally {
+          isSyncingRepo = false;
+        }
+      }
+
+      function startSignalListener() {
+        try {
+          const es = new EventSource(SYNC_SIGNAL_URL);
+          es.addEventListener('put', function (ev) {
+            let parsed = null;
+            try { parsed = JSON.parse(ev.data); } catch (_) { return; }
+            const sig = parsed && parsed.data;
+            if (!sig || !sig.updatedAt || sig.updatedAt <= lastSignalAt) return;
+            lastSignalAt = sig.updatedAt;
+            clearTimeout(signalTimer);
+            signalTimer = setTimeout(function () { syncOneSubject(sig.subjectId, '11'); }, 1500);
+          });
+        } catch (_) {}
+      }
+      
 
       async function pushJsonToRepo(password, path, payload) {
         const res = await fetch(QUIZ_WORKER_URL, {
