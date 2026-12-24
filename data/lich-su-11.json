@@ -2,7 +2,9 @@
   "subjects": {
     "history": {
       "modules": [],
-      "hiddenModuleIds": [],
+      "hiddenModuleIds": [
+        "custom-history-1798074085993"
+      ],
       "editedModules": {}
     }
   }
