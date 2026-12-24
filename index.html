@@ -431,7 +431,7 @@
             case 'editor-close': editorState.open = false; renderApp(); break;
             case 'editor-copy-sample': { const ta = document.getElementById('editor-code'); if (ta) { ta.value = SAMPLE_CODE_TEMPLATE; let ok = false; try { ta.focus(); ta.select(); ok = document.execCommand('copy'); } catch (_) {} showToast(ok ? 'Đã chép mẫu mã.' : 'Đã điền mẫu mã.'); } break; }
             case 'editor-validate': { const st = document.getElementById('editor-status'), res = parseLessonCode(document.getElementById('editor-code').value); if (!res.ok) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Lỗi: ' + res.error; } else { const tfC = res.data.tfGroups.reduce(function (s, g) { return s + g.items.length; }, 0); st.className = 'text-xs font-semibold text-emerald-700 wrap-safe'; st.textContent = 'Hợp lệ: ' + res.data.mcQuestions.length + ' TN, ' + tfC + ' Đúng/Sai, ' + res.data.essays.length + ' Tự luận.'; } break; }
-            case 'editor-confirm': { const title = (document.getElementById('editor-title').value || '').trim(), code = document.getElementById('editor-code').value, st = document.getElementById('editor-status'); if (!title) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Vui lòng nhập Tên mục.'; return; } const res = parseLessonCode(code); if (!res.ok) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Lỗi: ' + res.error; return; } const ov = loadLocalOverrides(), sub = ensureOverrideSubject(ov, importSubjectId), meta = SUBJECT_META.find(function (s) { return s.id === importSubjectId; }); if (editorState.mode === 'edit' && editorState.editingId) { const tid = editorState.editingId, ci = sub.modules.findIndex(function (m) { return m.id === tid; }); const patch = { title: title, subtitle: res.data.subtitle, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, essays: res.data.essays }; if (ci !== -1) sub.modules[ci] = Object.assign({}, sub.modules[ci], patch); else sub.editedModules[tid] = patch; saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã cập nhật "' + title + '".'); } else { sub.modules.push({ id: 'custom-' + importSubjectId + '-' + Date.now(), title: title, subtitle: res.data.subtitle, isCustom: true, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, essays: res.data.essays }); saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã thêm "' + title + '" vào ' + (meta ? meta.name : 'môn học') + '.'); } expandedSubjects[importSubjectId] = true; editorState.open = false; renderAll(); break; }
+            case 'editor-confirm': { const title = (document.getElementById('editor-title').value || '').trim(), code = document.getElementById('editor-code').value, st = document.getElementById('editor-status'); if (!title) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Vui lòng nhập Tên mục.'; return; } const res = parseLessonCode(code); if (!res.ok) { st.className = 'text-xs font-semibold text-rose-600 wrap-safe'; st.textContent = 'Lỗi: ' + res.error; return; } const ov = loadLocalOverrides(), sub = ensureOverrideSubject(ov, importSubjectId), meta = SUBJECT_META.find(function (s) { return s.id === importSubjectId; }); if (editorState.mode === 'edit' && editorState.editingId) { const tid = editorState.editingId, ci = sub.modules.findIndex(function (m) { return m.id === tid; }); const patch = { title: title, subtitle: res.data.subtitle, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, essays: res.data.essays }; if (ci !== -1) sub.modules[ci] = Object.assign({}, sub.modules[ci], patch); else sub.editedModules[tid] = patch; saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã cập nhật "' + title + '".'); } else { sub.modules.push({ id: 'custom-' + importSubjectId + '-' + Date.now(), title: title, subtitle: res.data.subtitle, isCustom: true, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, essays: res.data.essays }); saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã thêm "' + title + '" vào ' + (meta ? meta.name : 'môn học') + '.'); } const targetPath = typeof window.getRepoPathForSubject === 'function' ? window.getRepoPathForSubject(importSubjectId, '11') : ('data/' + (importSubjectId || 'general') + '-11.json'); if (typeof window.pushJsonToRepo === 'function') { window.pushJsonToRepo(IMPORT_PASSWORD, targetPath, ov).then(function () { showToast('Đã đồng bộ lên GitHub.'); }).catch(function (err) { console.error(err); showToast('Lưu máy xong, đẩy GitHub lỗi: ' + (err && err.message ? err.message : 'không rõ')); }); } expandedSubjects[importSubjectId] = true; editorState.open = false; renderAll(); break; }
             case 'filter-lesson': { const f = findLessonById(activeLessonId); if (!f) return; selectedLessonFilter = el.getAttribute('data-lesson-code'); mcAnswers = {}; tfAnswers = {}; essayDrafts = {}; essayGuideOpen = {}; isSubmitted = false; wrongTargets = []; wrongIndex = 0; wrongDismissed = false; buildActiveQuiz(getScopedLessonData(f.lesson)); renderApp(); showToast('Chế độ: ' + (selectedLessonFilter === 'ALL' ? 'Tất cả' : selectedLessonFilter)); break; }
             case 'tf-select': if (!isSubmitted) { tfAnswers[el.getAttribute('data-tf-key')] = el.getAttribute('data-tf-val') === 'true'; renderApp(); } break;
             case 'toggle-guide': { const eid = el.getAttribute('data-essay-id'); essayGuideOpen[eid] = !essayGuideOpen[eid]; renderApp(); break; }
@@ -467,7 +467,31 @@
         };
         reader.readAsText(file, 'utf-8');
     });
-    
+    const QUIZ_WORKER_URL = "https://quiz-importer.maiminhtai183.workers.dev";
+
+    async function pushJsonToRepo(password, path, payload) {
+      const res = await fetch(QUIZ_WORKER_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password, path, payload }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Đẩy file lên repo thất bại");
+      return data;
+    }
+    window.pushJsonToRepo = pushJsonToRepo;
+    function getRepoPathForSubject(subjectId, grade = '11') {
+      const map = {
+        history: `data/lich-su-${grade}.json`,
+        physics: `data/vat-li-${grade}.json`,
+        chemistry: `data/hoa-hoc-${grade}.json`,
+        biology: `data/sinh-hoc-${grade}.json`,
+        math: `data/toan-${grade}.json`,
+      };
+      return map[subjectId] || `data/${subjectId || 'general'}-${grade}.json`;
+    };
+    window.getRepoPathForSubject = getRepoPathForSubject;
+      
     })();
   </script>
 </body>
