@@ -904,7 +904,7 @@
         {
           "id": "custom-physics-1798106909878",
           "title": "Ôn kiểm tra bù",
-          "subtitle": "Ôn tập Vật lí 11 — Gộp Bài 8, 9, 11, 12 (Trắc nghiệm có đáp án)",
+          "subtitle": "Ôn tập Vật lí 11 — Gộp Bài 8, 9, 11, 12 (Trắc nghiệm, đã bỏ câu chứa ký hiệu)",
           "isCustom": true,
           "mcQuestions": [
             {
@@ -989,19 +989,6 @@
               "id": 7,
               "points": 0.25,
               "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
-              "question": "Khi nói về sự truyền sóng cơ trong một môi trường, phát biểu nào sau đây đúng?",
-              "options": [
-                "Những phần tử của môi trường trên cùng một hướng truyền sóng và cách nhau một số nguyên lần bước sóng thì dao động cùng pha.",
-                "Hai phần tử của môi trường cách nhau một nửa bước sóng thì dao động ngược pha.",
-                "Những phần từ của môi trường cách nhau một số nguyên lần bước sóng thì dao động cùng pha.",
-                "Hai phần tử của môi trường cách nhau một phần tư bước sóng thì dao động lệch pha nhau ."
-              ],
-              "answer": 0
-            },
-            {
-              "id": 8,
-              "points": 0.25,
-              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
               "question": "Bước sóng là khoảng cách giữa hai điểm",
               "options": [
                 "gần nhau nhất mà dao động tại hai điểm đó cùng pha.",
@@ -1012,7 +999,7 @@
               "answer": 3
             },
             {
-              "id": 9,
+              "id": 8,
               "points": 0.25,
               "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
               "question": "Phát biểu nào sau đây là sai khi nói về quá trình truyền sóng?",
@@ -1025,20 +1012,7 @@
               "answer": 3
             },
             {
-              "id": 10,
-              "points": 0.25,
-              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
-              "question": "Chọn câu sai. Bước sóng của sóng cơ học là",
-              "options": [
-                "quãng đường sóng truyền đi trong thời gian 1 chu kỳ sóng.",
-                "khoảng cách ngắn nhất giữa hai điểm dao động cùng pha trên phương truyền sóng.",
-                "quãng đường sóng truyền đi trong thời gian 1 giây.",
-                "hai lần khoảng cách ngắn nhất giữa hai điểm trên phương truyền sóng dao động ngược pha."
-              ],
-              "answer": 2
-            },
-            {
-              "id": 11,
+              "id": 9,
               "points": 0.25,
               "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
               "question": "Trong sóng cơ, tốc độ truyền sóng là",
@@ -1051,7 +1025,7 @@
               "answer": 0
             },
             {
-              "id": 12,
+              "id": 10,
               "points": 0.25,
               "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
               "question": "Phát biểu nào sau đây là đúng khi nói về sóng cơ?",
@@ -1064,7 +1038,7 @@
               "answer": 3
             },
             {
-              "id": 13,
+              "id": 11,
               "points": 0.25,
               "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
               "question": "Khi nói về bước sóng, phát biểu nào sau đây là sai?",
@@ -1077,20 +1051,7 @@
               "answer": 2
             },
             {
-              "id": 14,
-              "points": 0.25,
-              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
-              "question": "Một sóng cơ truyền dọc theo trục Ox với phương trình (mm). Biên độ của sóng này là",
-              "options": [
-                "2 mm.",
-                "4 mm.",
-                "mm.",
-                "40 mm."
-              ],
-              "answer": 0
-            },
-            {
-              "id": 15,
+              "id": 12,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Sóng dọc là sóng các phần tử.",
@@ -1103,7 +1064,7 @@
               "answer": 3
             },
             {
-              "id": 16,
+              "id": 13,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Sóng dọc là sóng",
@@ -1116,7 +1077,7 @@
               "answer": 2
             },
             {
-              "id": 17,
+              "id": 14,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Sóng ngang là loại sóng có phương dao động",
@@ -1129,7 +1090,7 @@
               "answer": 1
             },
             {
-              "id": 18,
+              "id": 15,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Một sóng âm truyền từ không khí vào nước thì",
@@ -1142,7 +1103,7 @@
               "answer": 1
             },
             {
-              "id": 19,
+              "id": 16,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Khi nói về sóng âm, phát biểu nào sau đây là sai?",
@@ -1155,7 +1116,7 @@
               "answer": 3
             },
             {
-              "id": 20,
+              "id": 17,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Phát biểu nào sau đây là sai khi nói về sóng âm?",
@@ -1168,7 +1129,7 @@
               "answer": 1
             },
             {
-              "id": 21,
+              "id": 18,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Chọn câu sai trong các câu sau. Sóng âm",
@@ -1181,7 +1142,7 @@
               "answer": 3
             },
             {
-              "id": 22,
+              "id": 19,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Phát biểu nào sau đây là đúng khi nói về sóng âm?",
@@ -1194,7 +1155,7 @@
               "answer": 2
             },
             {
-              "id": 23,
+              "id": 20,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Cường độ âm là năng lượng âm",
@@ -1207,7 +1168,7 @@
               "answer": 2
             },
             {
-              "id": 24,
+              "id": 21,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Khi nói về sóng âm, phát biểu nào sau đây là sai?",
@@ -1220,7 +1181,7 @@
               "answer": 3
             },
             {
-              "id": 25,
+              "id": 22,
               "points": 0.25,
               "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
               "question": "Khi nói về sự truyền âm, phát biểu nào sau đây đúng?",
@@ -1233,7 +1194,7 @@
               "answer": 3
             },
             {
-              "id": 26,
+              "id": 23,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Sóng điện từ",
@@ -1246,7 +1207,7 @@
               "answer": 1
             },
             {
-              "id": 27,
+              "id": 24,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Sóng điện từ và sóng cơ học không có chung tính chất nào dưới đây?",
@@ -1259,7 +1220,7 @@
               "answer": 1
             },
             {
-              "id": 28,
+              "id": 25,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Phát biểu nào sau đây là sai khi nói về sóng điện từ?",
@@ -1272,7 +1233,7 @@
               "answer": 2
             },
             {
-              "id": 29,
+              "id": 26,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Phát biểu nào sau đây về tính chất của sóng điện từ là không đúng?",
@@ -1285,7 +1246,7 @@
               "answer": 0
             },
             {
-              "id": 30,
+              "id": 27,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Phát biểu nào sau đây về tính chất của sóng điện từ là không đúng?",
@@ -1298,7 +1259,7 @@
               "answer": 3
             },
             {
-              "id": 31,
+              "id": 28,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Phát biểu nào sau đây về tính chất của sóng điện từ là không đúng?",
@@ -1311,7 +1272,7 @@
               "answer": 3
             },
             {
-              "id": 32,
+              "id": 29,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Phát biểu nào sau đây về tính chất của sóng điện từ là không đúng?",
@@ -1324,7 +1285,7 @@
               "answer": 3
             },
             {
-              "id": 33,
+              "id": 30,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Sóng điện từ là",
@@ -1337,7 +1298,7 @@
               "answer": 0
             },
             {
-              "id": 34,
+              "id": 31,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Phát biểu nào sau đây là đúng?",
@@ -1350,7 +1311,7 @@
               "answer": 3
             },
             {
-              "id": 35,
+              "id": 32,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Sóng siêu âm và sóng vô tuyến có đặc điểm chung là",
@@ -1363,7 +1324,7 @@
               "answer": 3
             },
             {
-              "id": 36,
+              "id": 33,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Sóng điện từ và sóng âm khi truyền từ không khí vào thủy tinh thì tần số",
@@ -1376,7 +1337,7 @@
               "answer": 2
             },
             {
-              "id": 37,
+              "id": 34,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Phát biểu nào sau đây là đúng khi nói về sóng điện từ?",
@@ -1389,7 +1350,7 @@
               "answer": 0
             },
             {
-              "id": 38,
+              "id": 35,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Tia hồng ngoại là",
@@ -1402,7 +1363,7 @@
               "answer": 2
             },
             {
-              "id": 39,
+              "id": 36,
               "points": 0.25,
               "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
               "question": "Tia hồng ngoại được phát ra",
@@ -1415,20 +1376,7 @@
               "answer": 2
             },
             {
-              "id": 40,
-              "points": 0.25,
-              "lessonCode": "BÀI GIAO THOA SÓNG",
-              "question": "Giao thoa ở mặt nước với hai nguồn sóng kết hợp đặt tại và dao động điều hòa cùng pha theo phương thẳng đứng. Sóng truyền ở mặt nước có bước sóng λ. Cực tiểu giao thoa nằm tại những điểm có hiệu đường đi của hai sóng từ hai nguồn tới đó bằng",
-              "options": [
-                "2kλ với",
-                "(2k +1)λ với",
-                "kλ với",
-                "(k+ 0,5)λ với"
-              ],
-              "answer": 3
-            },
-            {
-              "id": 41,
+              "id": 37,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Hai nguồn sóng kết hợp là hai nguồn dao động cùng phương, cùng",
@@ -1441,7 +1389,7 @@
               "answer": 2
             },
             {
-              "id": 42,
+              "id": 38,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Phát biểu nào sau đây là sai khi nói về giao thoa sóng?",
@@ -1454,7 +1402,7 @@
               "answer": 0
             },
             {
-              "id": 43,
+              "id": 39,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Điều kiện để hai sóng cơ khi gặp nhau, giao thoa được với nhau là hai sóng phải xuất phát từ hai nguồn dao động",
@@ -1467,7 +1415,7 @@
               "answer": 3
             },
             {
-              "id": 44,
+              "id": 40,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Điều kiện để hai sóng cơ khi gặp nhau, giao thoa được với nhau là hai sóng phải xuất phát từ hai nguồn dao động và",
@@ -1480,7 +1428,7 @@
               "answer": 3
             },
             {
-              "id": 45,
+              "id": 41,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Trong thí nghiệm giao thoa ánh sáng, khoảng vân sẽ",
@@ -1493,7 +1441,7 @@
               "answer": 2
             },
             {
-              "id": 46,
+              "id": 42,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Hiện tượng nào sau đây liên quan đến hiện tượng giao thoa ánh sáng?",
@@ -1506,7 +1454,7 @@
               "answer": 0
             },
             {
-              "id": 47,
+              "id": 43,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Phát biểu nào say đây là sai khi nói về khoảng vân?",
@@ -1519,7 +1467,7 @@
               "answer": 3
             },
             {
-              "id": 48,
+              "id": 44,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Trong thí nghiệm về giao thoa của hai sóng cơ, một điểm có biên độ cực tiểu khi",
@@ -1532,20 +1480,7 @@
               "answer": 2
             },
             {
-              "id": 49,
-              "points": 0.25,
-              "lessonCode": "BÀI GIAO THOA SÓNG",
-              "question": "Thực hiện thí nghiệm giao thoa trên mặt nước: A và B là hai nguồn kết hợp có phương trình sóng tại A, B là uA = uB = asinωt thì quỹ tích những điểm dao động với biên độ cực đại bằng 2a là",
-              "options": [
-                "họ các đường hyperbol có tiêu điểm AB.",
-                "họ các đường hyperbol nhận A, B làm tiêu điểm và bao gồm cả đường trung trực của AB.",
-                "họ các đường hyperbol nhận A, B làm tiêu điểm.",
-                "đường trung trực của AB."
-              ],
-              "answer": 1
-            },
-            {
-              "id": 50,
+              "id": 45,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Trong hiện tượng giao thoa sóng trên mặt nước, khoảng cách giữa hai cực tiểu liên tiếp nằm trên đường nối hai tâm sóng bằng",
@@ -1558,7 +1493,7 @@
               "answer": 2
             },
             {
-              "id": 51,
+              "id": 46,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Để khảo sát giao thoa sóng cơ, người ta bố trí trên mặt nước nằm ngang hai nguồn kết hợp S1 và S2. Hai nguồn này dao động điều hòa theo phương thẳng đứng, cùng pha. Xem biên độ sóng không thay đổi trong quá trình truyền sóng. Các điểm thuộc mặt nước và nằm trên đường trung trực của đoạn S1S2 sẽ",
@@ -1571,7 +1506,7 @@
               "answer": 0
             },
             {
-              "id": 52,
+              "id": 47,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Thực hiện giao thoa với ánh sáng trắng, trên màn quan sát thu được hình ảnh như thế nào sau đây?",
@@ -1584,7 +1519,7 @@
               "answer": 0
             },
             {
-              "id": 53,
+              "id": 48,
               "points": 0.25,
               "lessonCode": "BÀI GIAO THOA SÓNG",
               "question": "Hiện tượng giao thoa ánh sáng là bằng chứng thực nghiệm chứng tỏ ánh sáng",
@@ -1597,7 +1532,7 @@
               "answer": 3
             },
             {
-              "id": 54,
+              "id": 49,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Khi nói về sự phản xạ của sóng cơ trên vật cản cố định, phát biểu nào sau đây đúng?",
@@ -1610,7 +1545,7 @@
               "answer": 1
             },
             {
-              "id": 55,
+              "id": 50,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Khi nói về sự phản xạ của sóng cơ trên vật cản tự do, phát biểu nào sau đây đúng?",
@@ -1623,7 +1558,7 @@
               "answer": 3
             },
             {
-              "id": 56,
+              "id": 51,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Trong quá trình truyền sóng, khi gặp vật cản thì sóng bị phản xạ. Tại điểm phản xạ thì sóng tới và sóng phản xạ sẽ",
@@ -1636,7 +1571,7 @@
               "answer": 3
             },
             {
-              "id": 57,
+              "id": 52,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Trong hiện tượng sóng dừng trên dây. Khoảng cách giữa hai nút hay hai bụng sóng liên tiếp bằng",
@@ -1649,7 +1584,7 @@
               "answer": 2
             },
             {
-              "id": 58,
+              "id": 53,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Trên một sợi dây đàn hồi đang có sóng dừng. Khoảng cách từ một nút đến một bụng kề nó bằng",
@@ -1662,7 +1597,7 @@
               "answer": 1
             },
             {
-              "id": 59,
+              "id": 54,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Khi nói về sự phản xạ của sóng cơ trên vật cản cố định, phát biểu nào sau đây là đúng?",
@@ -1675,7 +1610,7 @@
               "answer": 0
             },
             {
-              "id": 60,
+              "id": 55,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Chọn câu sai khi nói về sự phản xạ của sóng?",
@@ -1688,7 +1623,7 @@
               "answer": 0
             },
             {
-              "id": 61,
+              "id": 56,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Khi nói về sóng dừng trên một sợi dây đàn hồi, phát biểu nào sau đây sai?",
@@ -1701,7 +1636,7 @@
               "answer": 2
             },
             {
-              "id": 62,
+              "id": 57,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Khi có sóng dừng trên sợi dây đàn hồi AB với đầu A là điểm nút và đầu B là điểm bụng thì",
@@ -1714,7 +1649,7 @@
               "answer": 3
             },
             {
-              "id": 63,
+              "id": 58,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Sóng dừng trên dây AB có chiều dài 32 cm với đầu A, B cố định. Tần số dao động của dây là 50 Hz, tốc độ truyền sóng trên dây là 4 m/s. Trên dây có",
@@ -1727,7 +1662,7 @@
               "answer": 3
             },
             {
-              "id": 64,
+              "id": 59,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Một sợi dây đàn hồi dài 130 cm, có đầu A cố định, đầu B tự do dao động với tần số 100 Hz, vận tốc truyền sóng trên dây là 40 m/s. Số nút và bụng sóng trên dây là",
@@ -1740,7 +1675,7 @@
               "answer": 2
             },
             {
-              "id": 65,
+              "id": 60,
               "points": 0.25,
               "lessonCode": "BÀI SÓNG DỪNG",
               "question": "Dây AB dài 30 cm căng ngang, 2 đầu cố định. Khi có sóng dừng thì tại N cách B khoảng 9 cm là nút thứ 3 [đếm từ đầu B và không kểB. Số nút trên dây AB (tính cả A vàB) là",
