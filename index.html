@@ -153,7 +153,7 @@
         { id: 'physics', name: 'Vật lí', short: 'VL' }, { id: 'biology', name: 'Sinh học', short: 'SH' }
       ];
       const DEFAULT_DATA = {
-        version: '2026.12.23',
+        version: '24.12.2026',
         subjects: { history: { name: 'Lịch sử', modules: [] }, informatics: { name: 'Tin học', modules: [] }, physics: { name: 'Vật lí', modules: [] }, biology: { name: 'Sinh học', modules: [] } }
       };
       function isValidQuestionsPayload(d) { return Boolean(d && typeof d === 'object' && !Array.isArray(d) && d.subjects && typeof d.subjects === 'object'); }
@@ -252,8 +252,7 @@
                 if (!m || !m.id) return;
                 if (target.hiddenModuleIds.indexOf(m.id) !== -1 || (Array.isArray(subVal.hiddenModuleIds) && subVal.hiddenModuleIds.indexOf(m.id) !== -1)) return;
                 const mod = Object.assign({}, m, { isCustom: true });
-                if (!m || !m.id) return;
-                const mod = Object.assign({}, m, { isCustom: true });
+
                 if (byId.has(m.id)) {
                   if (JSON.stringify(target.modules[byId.get(m.id)]) !== JSON.stringify(mod)) {
                     target.modules[byId.get(m.id)] = mod;
