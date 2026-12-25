@@ -2,7 +2,9 @@
   "subjects": {
     "informatics": {
       "modules": [],
-      "hiddenModuleIds": [],
+      "hiddenModuleIds": [
+        "it-hk1-review"
+      ],
       "editedModules": {
         "it-hk1-review": {
           "title": "Ôn kiểm tra cuối kì 1",
