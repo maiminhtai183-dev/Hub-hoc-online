@@ -1,7 +1,2569 @@
 {
   "subjects": {
     "informatics": {
-      "modules": [],
+      "modules": [
+        {
+          "id": "custom-informatics-1798192122327",
+          "title": "Ôn TN - ĐS cuối kì 1",
+          "subtitle": "Tin học 11 — Ôn tập Trắc nghiệm & Đúng/Sai (120 câu TN + 30 nhóm Đúng/Sai)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": 101,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Hệ điều hành nào do Microsoft phát triển cho máy tính cá nhân?",
+              "options": [
+                "Ubuntu",
+                "Windows",
+                "Android",
+                "iOS"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 102,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Dự án phát triển nhân Linux do ai khởi xướng năm 1991?",
+              "options": [
+                "Bill Gates",
+                "Steve Jobs",
+                "Linus Torvalds",
+                "Tim Berners-Lee"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 103,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Phần mềm nào sau đây là hệ điều hành dành cho thiết bị di động?",
+              "options": [
+                "Android",
+                "Chrome",
+                "PowerPoint",
+                "Google Drive"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 104,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Vì sao giao diện đồ họa giúp người mới sử dụng máy tính dễ thao tác hơn so với giao diện dòng lệnh?",
+              "options": [
+                "Mọi thao tác đều thực hiện được khi chưa có hệ điều hành.",
+                "Người dùng phải nhập chính xác tên lệnh cho từng thao tác.",
+                "Mỗi biểu tượng thay thế một linh kiện của máy tính.",
+                "Có thể chọn biểu tượng và thực đơn thay vì nhớ cú pháp lệnh."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 105,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Khi hai ứng dụng cùng hoạt động, hệ điều hành đảm nhiệm công việc nào?",
+              "options": [
+                "Phân phối thời gian sử dụng CPU cho các ứng dụng.",
+                "Soạn nội dung văn bản cho người dùng.",
+                "Chọn công thức tính điểm trong bảng tính.",
+                "Quyết định bố cục của từng trang trình chiếu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 106,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Vì sao điện thoại thường có bàn phím ảo và hỗ trợ thao tác vuốt?",
+              "options": [
+                "Để phù hợp với màn hình cảm ứng và kích thước nhỏ.",
+                "Để các ứng dụng tự quản lí toàn bộ bộ nhớ.",
+                "Để điện thoại chạy được mọi chương trình của Windows.",
+                "Để bỏ chức năng quản lí thiết bị của hệ điều hành."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 107,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Minh cần một hệ điều hành máy tính nguồn mở để học tập. Em nên chọn phương án nào?",
+              "options": [
+                "Windows 11",
+                "iOS",
+                "Windows 10",
+                "Ubuntu dựa trên Linux"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 108,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Khi Lan chọn In trong trình soạn thảo, thành phần nào tiếp nhận yêu cầu của ứng dụng và quản lí việc sử dụng máy in?",
+              "options": [
+                "Bộ gõ tiếng Việt",
+                "Màn hình",
+                "Hệ điều hành",
+                "Tệp văn bản"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 109,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "An cần chọn một cặp gồm hệ điều hành và ứng dụng chạy trên hệ điều hành đó. Cặp nào phù hợp?",
+              "options": [
+                "Linux và Windows",
+                "Windows và Word",
+                "Word và Excel",
+                "Android và iOS"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 110,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Phòng máy cần dùng phần mềm thi chỉ chạy trên Windows. Câu lạc bộ lại cần nghiên cứu mã nguồn Linux. Trường có hai nhóm máy đáp ứng cấu hình. Cách bố trí nào đáp ứng cả hai nhu cầu?",
+              "options": [
+                "Dùng Linux cho cả hai nhóm và đổi tên tệp phần mềm thi.",
+                "Dùng Windows cho phòng thi, Linux cho nhóm nghiên cứu.",
+                "Dùng Windows cho cả hai nhóm và xem mã nguồn của Word.",
+                "Dùng Android cho phòng thi, Windows cho nhóm nghiên cứu."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 111,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Hai ứng dụng đều in được trên máy A. Trên máy B, cả hai vẫn mở được tài liệu nhưng hệ điều hành chưa nhận máy in. Nên kiểm tra khâu nào trước?",
+              "options": [
+                "Định dạng đoạn văn trong từng tài liệu trên máy B.",
+                "Bố cục trang mặc định của hai ứng dụng trên máy A.",
+                "Kết nối và khả năng nhận máy in của hệ điều hành trên máy B.",
+                "Phông chữ dùng trong cả hai tài liệu trên máy A."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 112,
+              "points": 1,
+              "lessonCode": "Bài 1",
+              "question": "Một nhóm ghi “Windows có giao diện đồ họa từ năm 1985 nên mọi hệ điều hành có giao diện đồ họa đều ra đời sau Windows”. Biết Macintosh đã dùng giao diện đồ họa năm 1984. Nhận xét nào hợp lí?",
+              "options": [
+                "Hai mốc chứng tỏ Macintosh phát triển từ Windows.",
+                "Mốc 1985 chứng tỏ Linux ra đời trước Macintosh.",
+                "Cùng kiểu giao diện chứng tỏ hai hệ dùng chung mã nguồn.",
+                "Mốc 1984 bác bỏ kết luận về thứ tự xuất hiện."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 301,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Tài liệu nào quy định các quyền mà tác giả cho phép người dùng thực hiện đối với phần mềm?",
+              "options": [
+                "Giấy phép phần mềm",
+                "Bảng cấu hình máy",
+                "Hướng dẫn cài đặt",
+                "Danh sách phiên bản"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 302,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Tên viết tắt của Giấy phép Công cộng GNU là gì?",
+              "options": [
+                "HTML",
+                "GNU GPL",
+                "USB",
+                "CPU"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 303,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Bộ phần mềm văn phòng nào là phần mềm nguồn mở?",
+              "options": [
+                "Microsoft Office 2019",
+                "Microsoft Office 2021",
+                "Microsoft 365",
+                "LibreOffice"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 304,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Phần mềm X được tải miễn phí nhưng tác giả không cung cấp mã nguồn. Có thể kết luận điều gì?",
+              "options": [
+                "Miễn phí sử dụng chưa đủ để kết luận X là nguồn mở.",
+                "Người dùng được tự do sửa mã nguồn của X.",
+                "X không còn được bảo hộ bản quyền.",
+                "X mặc nhiên được phát hành theo GPL."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 305,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Điểm nào giúp cộng đồng có thể cải tiến phần mềm nguồn mở?",
+              "options": [
+                "Được phép bỏ mọi thông báo bản quyền.",
+                "Chỉ nhà sản xuất mới đọc được chương trình nguồn.",
+                "Mọi bản cập nhật đều phải thu phí.",
+                "Được tiếp cận và sửa mã nguồn theo giấy phép."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 306,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Vì sao nhóm có thể cùng sửa một báo cáo trực tuyến mà ít phải gửi tệp qua lại?",
+              "options": [
+                "Mỗi thành viên dùng một bản riêng lưu trên máy cá nhân.",
+                "Trình duyệt tự ghép mọi tệp trùng tên trên máy.",
+                "Các thành viên được cấp quyền sửa trên cùng tài liệu.",
+                "Các thành viên cùng dùng một loại bàn phím."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 307,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Lớp cần nhập số tiền thu từng tuần và tự tính tổng trên trình duyệt. Công cụ nào phù hợp nhất?",
+              "options": [
+                "Google Trang tính",
+                "Google Tài liệu",
+                "Google Trang trình bày",
+                "Trình xem PDF"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 308,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Nhóm muốn tạo bài thuyết trình trực tuyến gồm sáu trang chiếu. Sau khi vào Google Drive, nhóm nên tạo loại tệp nào?",
+              "options": [
+                "Google Trang tính",
+                "Google Trang trình bày",
+                "Google Tài liệu",
+                "Thư mục"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 309,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Một phần mềm cho dùng thử 30 ngày, sau đó yêu cầu mua giấy phép. Đã hết hạn và trường chưa mua. Cách nào phù hợp?",
+              "options": [
+                "Đổi ngày hệ thống để tiếp tục dùng thử.",
+                "Dùng mã kích hoạt rò rỉ trên diễn đàn.",
+                "Sao chép bản đã kích hoạt của người khác trái giấy phép.",
+                "Chuyển sang công cụ miễn phí có chức năng đáp ứng yêu cầu."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 310,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Nhóm sửa chương trình theo GNU GPL rồi phát hành bản đã sửa cho lớp khác. Phương án nào phù hợp với giấy phép này?",
+              "options": [
+                "Ghi tên nhóm thay tác giả gốc rồi công bố mã nguồn theo GPL.",
+                "Giữ thông báo bản quyền, nêu thay đổi, cung cấp mã nguồn theo GPL.",
+                "Chỉ gửi tệp chạy và cấm người nhận tiếp cận mã nguồn.",
+                "Gửi mã nguồn nhưng cấm người nhận phân phối lại bản đã sửa."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 311,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Trường cần công cụ được phép cài trên 40 máy, dùng ngoại tuyến và sửa mã nguồn. X cho cài miễn phí nhưng đóng nguồn. Y theo GPL và chạy ngoại tuyến. Z chỉ chạy trực tuyến. Nên chọn thế nào?",
+              "options": [
+                "Chọn X vì miễn phí đồng nghĩa với được sửa mã.",
+                "Chọn Z vì trình duyệt thay thế kết nối Internet.",
+                "Chọn Y và tuân thủ GPL khi sửa đổi, phân phối.",
+                "Chọn X rồi tự chuyển giấy phép của X sang GPL."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 312,
+              "points": 1,
+              "lessonCode": "Bài 3",
+              "question": "Nhóm cần một bảng tự tính tổng, một báo cáo có đoạn văn và một bài trình chiếu. Cả nhóm cùng biên tập qua mạng. Cách làm nào đáp ứng đủ yêu cầu?",
+              "options": [
+                "Dùng ảnh chụp bảng số liệu rồi nhập tổng bằng tay vào báo cáo.",
+                "Tạo ba tệp trực tuyến và chỉ cho các thành viên xem.",
+                "Tạo ba tệp trực tuyến đúng loại và cấp quyền sửa cho nhóm.",
+                "Gửi ba bản PDF để mỗi bạn tự sửa một bản trên máy."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 401,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Bộ phận nào thực hiện các lệnh của chương trình và điều khiển hoạt động của máy tính?",
+              "options": [
+                "RAM",
+                "SSD",
+                "CPU",
+                "ROM"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 402,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Đơn vị nào thường dùng để biểu thị tần số xung nhịp của CPU?",
+              "options": [
+                "GB",
+                "GHz",
+                "TB",
+                "dpi"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 403,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Cổng logic nào cho đầu ra 1 khi và chỉ khi cả hai đầu vào đều bằng 1?",
+              "options": [
+                "OR",
+                "NOT",
+                "XOR",
+                "AND"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 404,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Vì sao cần lưu bài đang soạn vào ổ đĩa trước khi tắt máy?",
+              "options": [
+                "RAM chỉ lưu dữ liệu sau khi máy đã tắt.",
+                "RAM mất dữ liệu khi mất điện, còn ổ đĩa giữ được tệp đã lưu.",
+                "CPU giữ bản sao lâu dài của mọi bài đang soạn.",
+                "Ổ đĩa chỉ lưu dữ liệu khi máy còn điện."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 405,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Hai CPU khác kiến trúc lần lượt ghi 3,0 GHz và 3,5 GHz. Kết luận nào có đủ căn cứ?",
+              "options": [
+                "CPU thứ hai có tần số xung nhịp ghi trên nhãn cao hơn.",
+                "CPU thứ hai chạy mọi chương trình nhanh hơn.",
+                "CPU thứ nhất có ít nhân xử lí hơn.",
+                "CPU thứ nhất cần ít RAM hơn."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 406,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Với hai đầu vào 0 và 1, vì sao OR cho kết quả khác AND?",
+              "options": [
+                "OR chỉ cần ít nhất một đầu vào 1, AND cần cả hai.",
+                "OR cần hai đầu vào 1, AND chỉ cần một.",
+                "OR đảo giá trị đầu vào thứ nhất, AND đảo đầu vào thứ hai.",
+                "OR và AND đều cho 0 khi có một đầu vào 0."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 407,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Máy có RAM 8 GB và SSD 512 GB. Muốn tăng gấp đôi dung lượng RAM mà giữ nguyên ổ đĩa, cần đạt cấu hình nào?",
+              "options": [
+                "RAM 8 GB, SSD 1 TB",
+                "RAM 16 GB, SSD 256 GB",
+                "RAM 4 GB, SSD 1 TB",
+                "RAM 16 GB, SSD 512 GB"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 408,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Cho A = 1 và B = 0. Cặp giá trị (NOT A, A OR B) là bao nhiêu?",
+              "options": [
+                "(1, 0)",
+                "(0, 0)",
+                "(0, 1)",
+                "(1, 1)"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 409,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Trong hệ nhị phân, kết quả của phép cộng 101 + 011 là số nào?",
+              "options": [
+                "1000",
+                "110",
+                "111",
+                "1001"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 410,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Phần mềm cần RAM từ 16 GB và ổ đĩa còn trống ít nhất 100 GB. Các máy đều đạt yêu cầu CPU. Máy nào đủ điều kiện với chi phí thấp nhất?",
+              "options": [
+                "Máy Q có RAM 8 GB, trống 200 GB, giá 10 triệu đồng.",
+                "Máy R có RAM 16 GB, trống 90 GB, giá 11 triệu đồng.",
+                "Máy S có RAM 32 GB, trống 150 GB, giá 14 triệu đồng.",
+                "Máy P có RAM 16 GB, trống 120 GB, giá 12 triệu đồng."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 411,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Đèn sáng khi A = 1 và B = 0, tắt trong ba trường hợp còn lại. Biểu thức nào mô tả đúng mạch điều khiển đèn?",
+              "options": [
+                "A OR (NOT B)",
+                "A AND (NOT B)",
+                "(NOT A) AND B",
+                "NOT (A AND B)"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 412,
+              "points": 1,
+              "lessonCode": "Bài 4",
+              "question": "Khi cộng hai bit A và B không có nhớ vào, bit tổng bằng 1 nếu hai bit khác nhau, bit nhớ bằng 1 nếu cả hai cùng bằng 1. Với A = B = 1, phương án nào đúng?",
+              "options": [
+                "Tổng 1, nhớ 0. Cổng AND tạo bit tổng.",
+                "Tổng 1, nhớ 1. Cổng OR tạo bit tổng.",
+                "Tổng 0, nhớ 1. Cổng AND tạo bit nhớ.",
+                "Tổng 0, nhớ 0. Cổng NOT tạo bit nhớ."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 501,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Thiết bị nào chủ yếu dùng để nhập kí tự vào máy tính?",
+              "options": [
+                "Bàn phím",
+                "Máy chiếu",
+                "Máy in",
+                "Loa"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 502,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Cổng nào thường truyền đồng thời hình ảnh và âm thanh số từ máy tính tới ti vi?",
+              "options": [
+                "HDMI",
+                "VGA",
+                "PS/2",
+                "Cổng âm thanh 3,5 mm"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 503,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Thông số 600 dpi của máy in cho biết đại lượng nào?",
+              "options": [
+                "Số trang in mỗi phút",
+                "Số màu mực",
+                "Mật độ điểm in trên một inch",
+                "Khổ giấy lớn nhất"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 504,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Màn hình có độ phân giải 1920 × 1080. Hai số này cho biết điều gì?",
+              "options": [
+                "Chiều rộng và chiều cao tính bằng milimét.",
+                "Số điểm ảnh theo chiều ngang và chiều dọc.",
+                "Tần số làm tươi và độ sáng của màn hình.",
+                "Số màu hiển thị theo hai chiều."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 505,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Hai màn hình có cùng kích thước và tỉ lệ khung hình. Vì sao màn hình có độ phân giải cao hơn thường thể hiện được chi tiết nhỏ hơn?",
+              "options": [
+                "Có đường chéo dài hơn.",
+                "Có nhiều cổng kết nối hơn.",
+                "Có tốc độ truyền âm thanh cao hơn.",
+                "Có nhiều điểm ảnh hơn trên cùng diện tích."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 506,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Vì sao màn hình cảm ứng vừa là thiết bị vào vừa là thiết bị ra?",
+              "options": [
+                "Vừa nhận thao tác chạm vừa hiển thị hình ảnh.",
+                "Vừa có cáp nguồn vừa có cáp tín hiệu.",
+                "Vừa hiển thị chữ vừa hiển thị hình ảnh.",
+                "Vừa thay đổi độ sáng vừa thay đổi màu sắc."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 507,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Chuột có đầu cắm USB Type-A. Máy có đủ các cổng dưới đây. Nên cắm trực tiếp vào cổng nào?",
+              "options": [
+                "HDMI",
+                "USB Type-A",
+                "VGA",
+                "RJ45"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 508,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Máy in đạt 20 trang/phút. Bỏ qua thời gian khởi động và giả sử tốc độ ổn định, in 60 trang mất bao lâu?",
+              "options": [
+                "2 phút",
+                "4 phút",
+                "6 phút",
+                "3 phút"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 509,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Điện thoại đã nối với máy tính bằng cáp có truyền dữ liệu nhưng đang ở chế độ “Chỉ sạc”. Để chép ảnh qua cáp, nên làm gì?",
+              "options": [
+                "Đổi độ phân giải màn hình điện thoại.",
+                "Bật chế độ máy bay trên máy tính.",
+                "Đổi tên thư mục ảnh trên máy tính.",
+                "Mở khóa điện thoại và chọn chế độ truyền tệp."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 510,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Máy tính chỉ có đầu ra HDMI. Máy chiếu chỉ có đầu vào VGA. Phòng học có sẵn cáp VGA tốt. Cần bổ sung thiết bị nào để chiếu hình?",
+              "options": [
+                "Bộ chuyển tín hiệu từ VGA sang HDMI.",
+                "Bộ chia một đầu HDMI ra hai đầu HDMI.",
+                "Bộ chuyển tín hiệu từ HDMI sang VGA.",
+                "Cáp nối dài VGA với hai đầu cùng chuẩn."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 511,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Máy tính nối với cổng HDMI 2 của ti vi. Ti vi đang chọn HDMI 1 và báo không có tín hiệu. Nên thực hiện thao tác nào trước rồi mới xem xét thay cáp?",
+              "options": [
+                "Giữ HDMI 1, tăng âm lượng rồi thử phát video.",
+                "Giữ HDMI 1, giảm độ sáng màn hình máy tính.",
+                "Chuyển nguồn vào sang HDMI 2 và kiểm tra hình ảnh.",
+                "Rút cáp HDMI 2 rồi đổi tên tệp trình chiếu."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 512,
+              "points": 1,
+              "lessonCode": "Bài 5",
+              "question": "Chuột X hoạt động trên máy khác. Chuột Y đang dùng tốt cũng không hoạt động khi cắm vào cổng số 1 của máy A. Cả X và Y đều chạy ở cổng số 2 của A. Kết luận nào có căn cứ nhất?",
+              "options": [
+                "Thay chuột X vì X hỏng trên mọi máy.",
+                "Ưu tiên kiểm tra cổng số 1 của A và tạm dùng cổng số 2.",
+                "Thay cả hai chuột vì chúng không tương thích với máy A.",
+                "Cả hai cổng của A đều không nhận thiết bị USB."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 601,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Thao tác đưa một tệp từ máy cá nhân lên ổ đĩa trực tuyến được gọi là gì?",
+              "options": [
+                "Tải xuống",
+                "Đổi tên",
+                "Tải lên",
+                "Di chuyển vào thùng rác"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 602,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Dịch vụ nào cung cấp không gian lưu trữ tệp trực tuyến?",
+              "options": [
+                "Paint",
+                "Notepad",
+                "Calculator",
+                "Google Drive"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 603,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Quyền nào cho phép đọc nội dung tài liệu nhưng không cho sửa hay thêm nhận xét?",
+              "options": [
+                "Người chỉnh sửa",
+                "Người xem",
+                "Người nhận xét",
+                "Chủ sở hữu"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 604,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Vì sao tạo thư mục theo môn học rồi theo học kì giúp tìm tệp nhanh hơn?",
+              "options": [
+                "Mọi tệp trong cùng thư mục tự đổi sang một định dạng.",
+                "Dung lượng mỗi tệp giảm khi có nhiều thư mục.",
+                "Tên tệp tự sắp xếp theo điểm của học sinh.",
+                "Có thể thu hẹp phạm vi tìm theo từng cấp thư mục."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 605,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Một tệp đặt ở chế độ hạn chế và chỉ chia sẻ cho An. Bình nhận được liên kết từ An nhưng không mở được. Vì sao?",
+              "options": [
+                "Liên kết chỉ mở được đúng một lần.",
+                "Bình phải đổi tên tệp trước khi xem.",
+                "Tài khoản của Bình chưa được cấp quyền truy cập.",
+                "Tệp tự bị xóa khi An chuyển tiếp liên kết."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 606,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Điểm khác biệt chính giữa quyền nhận xét và quyền chỉnh sửa trên tài liệu trực tuyến là gì?",
+              "options": [
+                "Người nhận xét góp ý nhưng không trực tiếp thay nội dung gốc.",
+                "Người nhận xét được xóa toàn bộ nội dung gốc.",
+                "Người chỉnh sửa chỉ đọc được phần góp ý.",
+                "Hai quyền đều chỉ cho phép đọc."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 607,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Mai có tệp BaoCao.docx trên máy. Mai đã mở đúng thư mục đích trên Drive. Cần chọn lệnh nào để đưa tệp vào đó?",
+              "options": [
+                "Mới → Thư mục mới",
+                "Mới → Tải tệp lên",
+                "Tải xuống",
+                "Tạo lối tắt"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 608,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Nam muốn đọc tài liệu trên máy khi không có mạng. Chủ tệp cho phép tải xuống. Nam nên làm gì trước khi rời trường?",
+              "options": [
+                "Tải tệp về và thử mở bản trên máy.",
+                "Chép liên kết vào một tờ giấy.",
+                "Đổi màu thư mục chứa tệp.",
+                "Đổi tên tài khoản đang sử dụng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 609,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Thầy muốn học sinh góp ý bên lề tài liệu mà vẫn giữ nguyên nội dung gốc. Quyền tối thiểu cần cấp là gì?",
+              "options": [
+                "Người xem",
+                "Người chỉnh sửa",
+                "Chủ sở hữu",
+                "Người nhận xét"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 610,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Thư mục nhóm đang cho cả lớp xem. Lan cần chia sẻ bảng số điện thoại riêng cho giáo viên và vẫn giữ tài liệu học tập cho lớp. Cách nào phù hợp?",
+              "options": [
+                "Đặt bảng trong thư mục lớp và đổi tên thành “Riêng tư”.",
+                "Đặt bảng ở thư mục riêng bị hạn chế, chỉ cấp quyền cho giáo viên.",
+                "Giữ bảng trong thư mục lớp rồi chỉ gửi liên kết cho giáo viên.",
+                "Đặt quyền xem cho bất cứ ai có liên kết đến bảng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 611,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Tệp đang cho bất cứ ai có liên kết chỉnh sửa. Chủ tệp muốn chỉ hai bạn được sửa và giáo viên được xem. Cần thay đổi thế nào?",
+              "options": [
+                "Chuyển sang hạn chế, cấp quyền sửa cho hai bạn và xem cho giáo viên.",
+                "Giữ liên kết cũ, cấp thêm quyền xem cho giáo viên.",
+                "Đổi tên tệp và gửi lại đường dẫn cho ba người.",
+                "Cho mọi người có liên kết xem và bỏ quyền riêng của hai bạn."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 612,
+              "points": 1,
+              "lessonCode": "Bài 6",
+              "question": "Một thành viên đã rời nhóm nhưng vẫn mở được tệp hạn chế dù đã bị xóa khỏi danh sách chia sẻ trực tiếp của tệp. Thư mục cha vẫn chia sẻ cho bạn ấy. Nên làm gì?",
+              "options": [
+                "Đổi tên tệp, giữ nguyên quyền thư mục cha.",
+                "Đăng xuất tài khoản của chủ tệp trên máy chủ tệp.",
+                "Rà soát và gỡ quyền từ thư mục cha rồi kiểm tra lại.",
+                "Đổi màu thư mục rồi tạo lối tắt mới."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 901,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Dấu hiệu nào thường gặp trong tin nhắn lừa đảo nhận thưởng?",
+              "options": [
+                "Công bố thể lệ trước khi tổ chức.",
+                "Công bố tiêu chí chấm giải.",
+                "Yêu cầu chuyển phí gấp để giữ giải.",
+                "Cho phép đối chiếu danh sách tại trường."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 902,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Theo ba nguyên tắc phòng tránh lừa đảo trong SGK, việc đầu tiên cần làm khi bị hối thúc là gì?",
+              "options": [
+                "Hãy chậm lại.",
+                "Chuyển trước một phần tiền.",
+                "Gửi ngay thông tin cá nhân.",
+                "Chuyển tiếp tin cho nhiều người."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 903,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Thông tin nào cần giữ bí mật khi người lạ tự xưng là nhân viên hỗ trợ tài khoản?",
+              "options": [
+                "Tên môn học",
+                "Mã xác thực một lần (OTP)",
+                "Tên một phần mềm phổ biến",
+                "Địa chỉ trang chủ của trường"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 904,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Vì sao ảnh đại diện và tên quen thuộc chưa đủ xác nhận người đang nhắn tin là bạn của em?",
+              "options": [
+                "Ảnh đại diện chỉ hiển thị trên thiết bị của chủ tài khoản.",
+                "Mọi tài khoản trùng tên đều thuộc một người.",
+                "Tài khoản có thể bị chiếm quyền hoặc bị giả mạo.",
+                "Tên hiển thị do nhà trường xác minh trong mọi trường hợp."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 905,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Vì sao kẻ lừa đảo thường đặt thời hạn rất ngắn để nạn nhân chuyển tiền?",
+              "options": [
+                "Để người nhận có thêm thời gian hỏi gia đình.",
+                "Để nạn nhân ít có thời gian kiểm chứng.",
+                "Để người nhận dễ so sánh nhiều nguồn tin.",
+                "Để bảo đảm giao dịch được nhà trường kiểm tra."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 906,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Khi phản biện trong nhóm lớp, vì sao nên trích đúng ý kiến cần trao đổi?",
+              "options": [
+                "Giúp công khai thêm thông tin riêng của người viết.",
+                "Giúp kết luận đúng sai dựa vào số lượt thích.",
+                "Giúp người đọc hiểu điểm bất đồng và tập trung vào nội dung.",
+                "Giúp thay thế việc đưa ra lí lẽ và dẫn chứng."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 907,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Bạn thân nhắn mượn tiền gấp và yêu cầu chuyển vào tài khoản lạ. Em nên kiểm chứng bằng cách nào?",
+              "options": [
+                "Gọi vào số điện thoại đã lưu từ trước của bạn.",
+                "Hỏi số mới do chính tài khoản đang nhắn cung cấp.",
+                "Xem lại ảnh đại diện rồi chuyển tiền.",
+                "Yêu cầu gửi thêm một tin nhắn từ chính tài khoản đó."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 908,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Một bạn đăng sai giờ sinh hoạt lớp. Em đã có thông báo chính thức. Nên phản hồi thế nào?",
+              "options": [
+                "“Bạn lúc nào cũng báo sai, từ nay đừng đăng nữa.”",
+                "“Theo thông báo của cô, lớp mình họp lúc 7 giờ. Bạn kiểm tra lại giúp nhé.”",
+                "“Mình đoán 8 giờ, mọi người cứ theo mình.”",
+                "“Ai tin giờ này thì tự chịu trách nhiệm.”"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 909,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Một tài khoản lạ liên tục gửi lời xúc phạm và đe dọa. Hành động nào phù hợp?",
+              "options": [
+                "Đăng số điện thoại nghi là của người gửi để trả đũa.",
+                "Rủ bạn bè cùng nhắn tin xúc phạm lại.",
+                "Hẹn gặp riêng người gửi để giải quyết.",
+                "Lưu bằng chứng, chặn, báo cáo và nhờ người lớn hỗ trợ."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 910,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Tin nhắn mang tên trường yêu cầu đóng phí qua mã QR trong 10 phút. Trang trường chưa có thông báo. Người gửi dặn không gọi giáo viên. Em nên làm gì?",
+              "options": [
+                "Quét mã chuyển một khoản nhỏ rồi chờ người gửi xác nhận.",
+                "Nhờ một bạn nộp trước để kiểm tra mã có dùng được không.",
+                "Chuyển mã vào nhóm lớp và đề nghị mọi người nộp cho kịp.",
+                "Dừng giao dịch, liên hệ giáo viên qua số đã biết và báo tin đáng ngờ."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 911,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Một bạn bị mạo danh để xin tiền. Em đã xác minh trực tiếp với bạn. Cách cảnh báo nào vừa hữu ích vừa bảo vệ riêng tư?",
+              "options": [
+                "Báo quản trị viên, cảnh báo thủ đoạn và che dữ liệu riêng trong ảnh minh họa.",
+                "Đăng toàn bộ lịch sử trò chuyện cùng số điện thoại gia đình bạn.",
+                "Công khai danh sách người đã chuyển tiền để cả lớp chất vấn.",
+                "Chuyển tiếp nguyên lời xin tiền kèm mã QR mà không giải thích."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 912,
+              "points": 1,
+              "lessonCode": "Bài 9",
+              "question": "Trong nhóm lớp xuất hiện ảnh cắt từ cuộc trò chuyện riêng kèm lời buộc tội một bạn. Chưa ai có đủ ngữ cảnh. Em nên xử lí thế nào?",
+              "options": [
+                "Đăng lại ảnh ở nhóm khác để tìm thêm người bình luận.",
+                "Tổ chức bình chọn công khai xem ai có lỗi.",
+                "Yêu cầu bạn bị nêu tên công khai toàn bộ tin nhắn cá nhân.",
+                "Đề nghị dừng chia sẻ, trao đổi riêng để xác minh và nhờ giáo viên hỗ trợ nếu cần."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1001,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Thao tác nào thuộc nhóm cập nhật dữ liệu?",
+              "options": [
+                "Tìm sách theo tên.",
+                "Đếm số sách đang mượn.",
+                "Xem danh sách độc giả.",
+                "Thêm một lượt mượn sách mới."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1002,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Thao tác tìm và lấy ra dữ liệu thỏa mãn điều kiện được gọi là gì?",
+              "options": [
+                "Truy xuất dữ liệu",
+                "Nhập dữ liệu",
+                "Xóa dữ liệu",
+                "Sửa dữ liệu"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1003,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Thiết bị nào giúp thu thập tự động mã hàng in dưới dạng mã vạch tại quầy thanh toán?",
+              "options": [
+                "Máy in hóa đơn",
+                "Máy chiếu",
+                "Loa",
+                "Máy quét mã vạch"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1004,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Vì sao phải ghi ngày trả thực tế bên cạnh hạn trả sách?",
+              "options": [
+                "Để xác định năm xuất bản của sách.",
+                "Để xác định tác giả của cuốn sách.",
+                "Để biết sách đã trả chưa và có trả muộn hay không.",
+                "Để suy ra địa chỉ của bạn đọc."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1005,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Điểm khác biệt giữa sửa một điểm nhập nhầm và tính điểm trung bình của lớp là gì?",
+              "options": [
+                "Sửa điểm làm thay đổi dữ liệu gốc, tính trung bình khai thác dữ liệu đã có.",
+                "Cả hai đều xóa điểm cũ của mọi học sinh.",
+                "Tính trung bình bắt buộc thay từng điểm bằng điểm trung bình.",
+                "Sửa điểm chỉ là xem lại dữ liệu đã có."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1006,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Vì sao thư viện cần ghi mã riêng cho từng bản sách cùng tên?",
+              "options": [
+                "Để các bản cùng tên có cùng người mượn.",
+                "Để không cần ghi nhận lượt mượn.",
+                "Để xác định đúng bản đang cho mượn hoặc đã trả.",
+                "Để suy ra số trang từ tên sách."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1007,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Tháng 9 có 18 lượt mượn, tháng 10 có 27 lượt. Trong hai tháng thư viện ghi nhận tổng cộng bao nhiêu lượt mượn?",
+              "options": [
+                "9",
+                "27",
+                "18",
+                "45"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1008,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Giáo viên cần danh sách học sinh lớp 11A có điểm dưới 5. Điều kiện nào chọn đúng đối tượng?",
+              "options": [
+                "Lớp là 11A hoặc điểm < 5.",
+                "Lớp là 11A và điểm ≤ 5.",
+                "Lớp là 11A và điểm < 5.",
+                "Lớp khác 11A và điểm < 5."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1009,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Câu lạc bộ muốn đếm số buổi từng thành viên tham dự. Mỗi lượt có mặt cần lưu cặp dữ liệu nào để phân biệt cả người lẫn buổi?",
+              "options": [
+                "Tên câu lạc bộ và tên trường.",
+                "Mã thành viên và mã buổi.",
+                "Mã buổi và địa điểm.",
+                "Mã thành viên và lớp."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1010,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Cuối ngày 12/12, thư viện cần tìm sách quá hạn còn chưa trả. P hạn 10/12 đã trả 11/12, Q hạn 11/12 chưa trả, R hạn 12/12 chưa trả, S hạn 13/12 chưa trả. Chọn kết quả đúng.",
+              "options": [
+                "Chỉ Q.",
+                "P và Q.",
+                "Q và R.",
+                "Q, R và S."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1011,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Nhật kí quét thẻ một buổi có các mã A01, A02, A01, A03, A02. Mỗi người dùng một mã và có thể quét nhiều lần. Báo cáo nào chính xác?",
+              "options": [
+                "Có 5 lượt quét và 5 người tham dự.",
+                "Có 5 lượt quét và 3 người tham dự.",
+                "Có 3 lượt quét và 5 người tham dự.",
+                "Có 3 lượt quét và 2 người tham dự."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1012,
+              "points": 1,
+              "lessonCode": "Bài 10",
+              "question": "Lớp 11A có 20 trong 40 học sinh mượn sách, lớp 11B có 18 trong 30 học sinh mượn sách. Nếu xét tỉ lệ tham gia, kết luận nào đúng?",
+              "options": [
+                "11A cao hơn vì có thêm 2 học sinh mượn.",
+                "11B cao hơn 11A 10 điểm phần trăm.",
+                "Hai lớp bằng nhau vì đều có dưới 25 người mượn.",
+                "11B thấp hơn 11A 10 điểm phần trăm."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1101,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Mô tả nào phù hợp nhất với khái niệm cơ sở dữ liệu (CSDL)?",
+              "options": [
+                "Tập hợp dữ liệu có liên quan, được lưu trữ có tổ chức trên hệ thống máy tính.",
+                "Chương trình dùng để soạn thảo một văn bản.",
+                "Thiết bị vật lí dùng để kết nối máy tính.",
+                "Bản in của một báo cáo thống kê."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1102,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Đặc điểm nào đòi hỏi dữ liệu phải thỏa mãn các điều kiện đã quy định?",
+              "options": [
+                "Tính độc lập dữ liệu",
+                "Tính toàn vẹn",
+                "Tính không dư thừa",
+                "Tính bảo mật"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1103,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Đặc điểm nào được thể hiện khi việc thay đổi cách lưu trữ vật lí không buộc phải viết lại các ứng dụng khai thác dữ liệu?",
+              "options": [
+                "Tính toàn vẹn",
+                "Tính nhất quán",
+                "Tính độc lập dữ liệu",
+                "Tính bảo mật"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1104,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Lưu số điện thoại của một học sinh ở nhiều danh sách riêng có thể gây ra vấn đề gì khi đổi số?",
+              "options": [
+                "Các danh sách tự động đồng nhất sau một lần sửa.",
+                "Mọi danh sách mất khả năng tìm kiếm theo tên.",
+                "Hệ thống tự loại bỏ mọi bản sao.",
+                "Một số danh sách vẫn giữ số cũ, dẫn đến mâu thuẫn."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1105,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Vì sao nên tách họ tên, lớp và ngày sinh thành các mục riêng thay vì ghi chung một đoạn văn?",
+              "options": [
+                "Mỗi học sinh bắt buộc phải có họ tên khác nhau.",
+                "Hệ thống có thể tự suy ra mọi ngày sinh còn thiếu.",
+                "Không còn cần kiểm tra dữ liệu khi nhập.",
+                "Có thể lọc theo lớp và sắp xếp theo ngày sinh thuận tiện hơn."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1106,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Từ danh sách điểm từng học sinh, giáo viên tính được tỉ lệ đạt của lớp. Nhận xét nào đúng?",
+              "options": [
+                "Điểm từng em là dữ liệu đầu vào, tỉ lệ đạt là thông tin rút ra.",
+                "Tỉ lệ đạt là điểm của học sinh đứng đầu lớp.",
+                "Tỉ lệ đạt luôn đủ để khôi phục điểm của từng em.",
+                "Danh sách điểm không liên quan đến tỉ lệ đạt."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1107,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Điểm kiểm tra phải nằm trong đoạn từ 0 đến 10. Giá trị nào cần được hệ thống từ chối?",
+              "options": [
+                "0",
+                "10,5",
+                "9,5",
+                "10"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1108,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Một học sinh chuyển từ 11A sang 11B. Hai danh sách cùng mô tả lớp hiện tại của em nhưng vẫn ghi hai lớp khác nhau. Đặc điểm nào bị vi phạm trực tiếp?",
+              "options": [
+                "Tính độc lập dữ liệu",
+                "Tính bảo mật",
+                "Tính nhất quán",
+                "Khả năng lưu trữ lâu dài"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1109,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Cần thường xuyên tìm sách theo tác giả và năm xuất bản. Cách tổ chức nào thuận tiện nhất?",
+              "options": [
+                "Chụp mỗi bìa sách rồi đặt tên ảnh ngẫu nhiên.",
+                "Gộp tất cả mô tả sách vào một đoạn văn.",
+                "Chỉ lưu tổng số sách của mỗi kệ.",
+                "Tách tên sách, tác giả và năm xuất bản thành ba mục."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1110,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Mỗi lượt mượn đều chép lại địa chỉ hiện tại của người mượn. Khi đổi địa chỉ, thủ thư phải sửa hàng chục dòng. Cách nào giảm lặp mà vẫn tra được địa chỉ hiện tại?",
+              "options": [
+                "Chỉ giữ lượt mượn mới nhất của mỗi người.",
+                "Lưu địa chỉ một lần theo mã bạn đọc, mỗi lượt mượn ghi mã đó.",
+                "Thay địa chỉ bằng họ tên trong mọi lượt rồi bỏ hồ sơ bạn đọc.",
+                "Ghi địa chỉ hai lần trong mỗi lượt để so sánh."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1111,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Một kho có 12 máy. Phiếu xuất hợp lệ ghi xuất 4 máy, không có phát sinh khác. Báo cáo tồn vẫn ghi 12. Cách xử lí nào bảo toàn lịch sử và khôi phục sự nhất quán?",
+              "options": [
+                "Giữ phiếu xuất, đối chiếu rồi cập nhật tồn thành 8.",
+                "Xóa phiếu xuất để tồn 12 khớp với số ban đầu.",
+                "Đổi số xuất trên phiếu thành 12 rồi giữ nguyên tồn.",
+                "Tạo thêm phiếu xuất 4 máy cho cùng giao dịch."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1112,
+              "points": 1,
+              "lessonCode": "Bài 11",
+              "question": "Nhà trường cần xem cả lớp hiện tại lẫn lớp của từng học sinh ở năm trước. Mỗi năm học sinh chỉ thuộc một lớp. Cách lưu nào đáp ứng đủ và hạn chế lặp?",
+              "options": [
+                "Ghi đè lớp cũ mỗi khi lên lớp và bỏ thông tin năm học.",
+                "Chỉ lưu tổng số học sinh từng lớp qua các năm.",
+                "Lưu hồ sơ cá nhân một lần, ghi lớp theo mã học sinh và năm học.",
+                "Mỗi năm tạo bản sao toàn bộ hồ sơ và bỏ mã học sinh."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1201,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Phần mềm cung cấp công cụ tạo lập, cập nhật và khai thác cơ sở dữ liệu được gọi là gì?",
+              "options": [
+                "Hệ điều hành",
+                "Trình soạn thảo",
+                "Trình duyệt",
+                "Hệ quản trị cơ sở dữ liệu"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1202,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Phần mềm nào sau đây là một hệ quản trị cơ sở dữ liệu?",
+              "options": [
+                "Windows",
+                "LibreOffice Writer",
+                "MySQL",
+                "Google Chrome"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1203,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Theo mô hình trong SGK, một hệ cơ sở dữ liệu gồm những thành phần nào?",
+              "options": [
+                "CSDL, máy in và bộ nhớ ngoài.",
+                "Hệ điều hành, màn hình và bàn phím.",
+                "Phần mềm ứng dụng, máy chiếu và máy in.",
+                "CSDL, hệ quản trị CSDL và phần mềm ứng dụng CSDL."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1204,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Vì sao thủ thư có thể ghi lượt mượn mà không cần biết cách dữ liệu được lưu trên ổ đĩa?",
+              "options": [
+                "Máy quét mã vạch tự thay thế toàn bộ hệ quản trị.",
+                "Ứng dụng tiếp nhận thao tác, hệ quản trị xử lí yêu cầu lưu dữ liệu.",
+                "Ổ đĩa tự hiểu mọi quy định của thư viện.",
+                "Mỗi thủ thư tự thiết kế lại cấu trúc lưu trữ khi mượn sách."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1205,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Nhiều máy trạm cùng truy cập một CSDL đặt duy nhất trên máy chủ trường. Vì sao đây vẫn là hệ CSDL tập trung?",
+              "options": [
+                "Mọi máy trạm đều có bàn phím riêng.",
+                "Dữ liệu được lưu tập trung tại một nơi.",
+                "Mỗi người dùng có tài khoản riêng.",
+                "Các máy trạm đặt ở nhiều phòng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1206,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Việc quy định mục Điểm chỉ nhận số từ 0 đến 10 khi tạo cấu trúc dữ liệu thuộc nhóm chức năng nào?",
+              "options": [
+                "Tra cứu danh sách học sinh.",
+                "Tổng hợp điểm theo lớp.",
+                "Định nghĩa dữ liệu và các ràng buộc.",
+                "In kết quả học tập."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1207,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Thủ thư muốn xem danh sách sách do một tác giả viết mà không thay đổi dữ liệu. Cần dùng chức năng nào?",
+              "options": [
+                "Truy vấn dữ liệu",
+                "Xóa dữ liệu",
+                "Tạo lại cấu trúc",
+                "Thêm dữ liệu"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1208,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Khi đăng kí thành viên, người dùng nhập thông tin qua biểu mẫu trên trang của câu lạc bộ. Biểu mẫu này thuộc thành phần nào?",
+              "options": [
+                "Tập dữ liệu đã lưu",
+                "Thiết bị lưu trữ",
+                "Bộ xử lí trung tâm",
+                "Phần mềm ứng dụng CSDL"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1209,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Hai chi nhánh lưu dữ liệu tại hai địa điểm, kết nối qua mạng và cùng vận hành như một CSDL thống nhất. Đây là kiến trúc nào?",
+              "options": [
+                "CSDL tập trung trên một máy",
+                "CSDL phân tán",
+                "Hai bộ tệp độc lập",
+                "Một bảng tính ngoại tuyến"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1210,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Trường có một phòng máy chủ, đường mạng nội bộ ổn định và muốn quản lí duy nhất một bản dữ liệu dùng chung cho ba phòng ban. Giải pháp nào phù hợp nhất?",
+              "options": [
+                "Đặt CSDL trên máy chủ và cho các phòng truy cập qua ứng dụng.",
+                "Mỗi phòng duy trì một bản riêng rồi tổng hợp vào cuối năm.",
+                "Mỗi nhân viên lưu một bản trên máy cá nhân và gửi khi có yêu cầu.",
+                "Chia dữ liệu cho ba máy độc lập, không có cơ chế kết nối."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1211,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Chỉ còn một chỗ trong lớp tự chọn. Hai học sinh cùng đăng kí và đều nhận thông báo thành công, khiến sĩ số vượt giới hạn. Cần ưu tiên xem xét chức năng nào của hệ quản trị?",
+              "options": [
+                "Đổi thứ tự tên học sinh trên màn hình kết quả.",
+                "Tạo hai bản sao riêng của danh sách lớp cho hai học sinh.",
+                "Kiểm soát cập nhật đồng thời để bảo đảm ràng buộc sĩ số.",
+                "Tăng số biểu mẫu đăng kí để chia lượt truy cập."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1212,
+              "points": 1,
+              "lessonCode": "Bài 12",
+              "question": "Trường thay giao diện tra cứu điểm. Cấu trúc dữ liệu và hệ quản trị vẫn đáp ứng yêu cầu. Muốn giữ lịch sử điểm và hạn chế thay đổi, nên làm gì?",
+              "options": [
+                "Sửa ứng dụng tra cứu, giữ CSDL và hệ quản trị hiện có.",
+                "Xóa CSDL rồi nhập lại dữ liệu bằng giao diện mới.",
+                "Thay hệ quản trị chỉ vì thay màu và bố cục màn hình.",
+                "Tách mỗi năm thành một hệ độc lập và bỏ ứng dụng tra cứu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1301,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Trong một bảng quan hệ, mỗi hàng dữ liệu mô tả một đối tượng được gọi là gì?",
+              "options": [
+                "Bản ghi",
+                "Trường",
+                "Tên bảng",
+                "Kiểu dữ liệu"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1302,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Trong bảng HOCSINH(MaHS, HoTen, Lop), HoTen là gì?",
+              "options": [
+                "Một bảng",
+                "Một trường",
+                "Một bản ghi",
+                "Một hệ quản trị"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1303,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Khóa được chọn để phân biệt các bản ghi trong bảng được gọi là gì?",
+              "options": [
+                "Tên bảng",
+                "Kiểu dữ liệu",
+                "Tên bản ghi",
+                "Khóa chính"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1304,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Vì sao không nên chọn HoTen làm khóa chính của bảng học sinh toàn trường?",
+              "options": [
+                "Họ tên luôn chứa chữ số.",
+                "Khóa chính chỉ được chứa số nguyên.",
+                "Trường văn bản không thể tham gia khóa.",
+                "Nhiều học sinh có thể trùng họ tên."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1305,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "MaLop là khóa chính của LOP và được dùng trong HOCSINH để tham chiếu LOP. Vì sao MaLop có thể lặp trong HOCSINH?",
+              "options": [
+                "Nhiều học sinh có thể cùng thuộc một lớp.",
+                "Mỗi lớp phải có nhiều mã khác nhau.",
+                "Mỗi học sinh bắt buộc thuộc nhiều lớp cùng lúc.",
+                "Khóa chính của LOP được phép lặp trong chính bảng LOP."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1306,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Vì sao bảng BAIHAT nên lưu mã nhạc sĩ tham chiếu bảng NHACSI thay vì chép lại tiểu sử nhạc sĩ ở mỗi bài hát?",
+              "options": [
+                "Để các bài hát cùng nhạc sĩ phải có cùng tên.",
+                "Để bỏ hẳn thông tin nhạc sĩ khỏi CSDL.",
+                "Giảm lặp và chỉ cần sửa tiểu sử ở một nơi.",
+                "Để mỗi nhạc sĩ chỉ sáng tác được một bài."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1307,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Bảng SACH(MaSach, TenSach, NamXB) quy định mỗi bản sách có một mã duy nhất và không trống. Tên và năm có thể trùng. Chọn khóa chính phù hợp.",
+              "options": [
+                "TenSach",
+                "NamXB",
+                "Cặp TenSach và NamXB",
+                "MaSach"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 1308,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "LOP có hai bản ghi (L1, 11A), (L2, 11B) theo thứ tự MaLop, TenLop. HOCSINH có bản ghi (H03, Mai, L2) theo thứ tự MaHS, HoTen, MaLop. Mai học lớp nào?",
+              "options": [
+                "11A",
+                "H03",
+                "11B",
+                "L1"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1309,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Bảng TACGIA chỉ có các mã T01 và T02. MaTG của SACH bắt buộc tham chiếu TACGIA. Bản ghi nào vi phạm yêu cầu này nếu các mã sách đều mới?",
+              "options": [
+                "S01, Học vẽ, T01",
+                "S02, Tuổi thơ, T02",
+                "S03, Tin học vui, T03",
+                "S04, Truyện ngắn, T01"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 1310,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Bảng KETQUA(MaHS, MaMon, Diem) lưu đúng một điểm cuối kì cho mỗi cặp học sinh và môn trong một kì. Một em học nhiều môn, mỗi môn có nhiều em. Khóa tối thiểu phù hợp là gì?",
+              "options": [
+                "Cặp MaHS và MaMon",
+                "MaHS",
+                "MaMon",
+                "Cặp MaMon và Diem"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 1311,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "Một học sinh có thể mượn lại cùng một bản sách nhiều lần, kể cả trong ngày. Bảng MUON cần phân biệt mọi lượt và liên kết được với người mượn, bản sách. Cấu trúc nào phù hợp nhất?",
+              "options": [
+                "Dùng MaHS làm khóa chính, mỗi em chỉ giữ một dòng.",
+                "Dùng MaLuot duy nhất làm khóa chính, lưu MaHS, MaSach và thời điểm mượn.",
+                "Dùng MaSach làm khóa chính, ghi đè người mượn trước.",
+                "Dùng cặp MaHS và MaSach làm khóa chính cho mọi lần mượn."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 1312,
+              "points": 1,
+              "lessonCode": "Bài 13",
+              "question": "NHACSI có (N1, An), (N2, Bình). BAIHAT có (B1, N2), (B2, N1), (B3, N2) theo thứ tự mã bài, mã nhạc sĩ. DANHSACH chứa B1, B2, B3, mỗi bài một lần. Kết quả đếm theo tác giả là gì?",
+              "options": [
+                "An 2 bài, Bình 1 bài.",
+                "An 1 bài, Bình 2 bài.",
+                "An 3 bài, Bình 0 bài.",
+                "An 1 bài, Bình 1 bài."
+              ],
+              "answer": 1
+            }
+          ],
+          "tfGroups": [
+            {
+              "id": 113,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 1",
+              "context": "Khi làm báo cáo, Hà mở Word trên Windows rồi lưu tệp vào SSD.",
+              "explanation": "Windows quản lí việc ghi tệp theo yêu cầu của Word. SSD là phần cứng thực hiện lưu trữ.",
+              "items": [
+                {
+                  "key": "113a",
+                  "label": "a",
+                  "text": "Word là phần mềm ứng dụng.",
+                  "answer": true
+                },
+                {
+                  "key": "113b",
+                  "label": "b",
+                  "text": "Windows là một bộ phận vật lí của máy tính.",
+                  "answer": false
+                },
+                {
+                  "key": "113c",
+                  "label": "c",
+                  "text": "SSD là thiết bị lưu trữ.",
+                  "answer": true
+                },
+                {
+                  "key": "113d",
+                  "label": "d",
+                  "text": "Word phải tự điều khiển SSD mà không qua hệ điều hành.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 114,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 1",
+              "context": "Nhóm học tập lập dòng thời gian với ba mốc gồm Windows 1.0 năm 1985, Windows 3.0 năm 1990 và Linux năm 1991.",
+              "explanation": "Các mốc cho biết thứ tự thời gian. Windows và Linux thuộc hai dòng hệ điều hành khác nhau.",
+              "items": [
+                {
+                  "key": "114a",
+                  "label": "a",
+                  "text": "Linux xuất hiện trước Windows 1.0.",
+                  "answer": false
+                },
+                {
+                  "key": "114b",
+                  "label": "b",
+                  "text": "Windows 3.0 ra đời sau Windows 1.0.",
+                  "answer": true
+                },
+                {
+                  "key": "114c",
+                  "label": "c",
+                  "text": "Linux là phiên bản kế tiếp của Windows 3.0.",
+                  "answer": false
+                },
+                {
+                  "key": "114d",
+                  "label": "d",
+                  "text": "Có thể dùng Linux làm ví dụ khi tìm hiểu hệ điều hành nguồn mở.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 115,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 1",
+              "context": "Thảo mở cùng một tài liệu trên điện thoại Android và máy tính Windows bằng hai phiên bản của một ứng dụng.",
+              "explanation": "Kiểm tra từng nhận định theo nội dung bài học.",
+              "items": [
+                {
+                  "key": "115a",
+                  "label": "a",
+                  "text": "Hai thiết bị có thể dùng chung định dạng tài liệu.",
+                  "answer": true
+                },
+                {
+                  "key": "115b",
+                  "label": "b",
+                  "text": "Thao tác chạm có thể thay cho thao tác nháy chuột khi chọn mục.",
+                  "answer": true
+                },
+                {
+                  "key": "115c",
+                  "label": "c",
+                  "text": "Mở cùng tài liệu chứng tỏ hai máy dùng cùng hệ điều hành.",
+                  "answer": false
+                },
+                {
+                  "key": "115d",
+                  "label": "d",
+                  "text": "Có thể lấy bất kì bộ cài Windows nào để cài trực tiếp trên Android.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 313,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 3",
+              "context": "Trang giới thiệu ứng dụng ghi “Miễn phí cho cá nhân, không cho phép phân phối lại”.",
+              "explanation": "Quyền sử dụng cá nhân và quyền phân phối bộ cài là hai quyền riêng biệt.",
+              "items": [
+                {
+                  "key": "313a",
+                  "label": "a",
+                  "text": "Có thể đăng lại bộ cài lên trang của lớp vì không thu tiền.",
+                  "answer": false
+                },
+                {
+                  "key": "313b",
+                  "label": "b",
+                  "text": "Cần đọc giấy phép trước khi dùng cho cả trường.",
+                  "answer": true
+                },
+                {
+                  "key": "313c",
+                  "label": "c",
+                  "text": "Dòng chữ này xác nhận ứng dụng thuộc loại nguồn mở.",
+                  "answer": false
+                },
+                {
+                  "key": "313d",
+                  "label": "d",
+                  "text": "Có thể giới thiệu đường dẫn đến trang chính thức của tác giả.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 314,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 3",
+              "context": "Nhóm sử dụng một chương trình theo GNU GPL. Một thành viên đề nghị thu phí dịch vụ hỗ trợ cài đặt.",
+              "explanation": "Phí dịch vụ không làm thay đổi các quyền mà giấy phép cấp cho người nhận.",
+              "items": [
+                {
+                  "key": "314a",
+                  "label": "a",
+                  "text": "Người dùng được nghiên cứu mã nguồn.",
+                  "answer": true
+                },
+                {
+                  "key": "314b",
+                  "label": "b",
+                  "text": "GPL cấm mọi hình thức thu phí dịch vụ hỗ trợ.",
+                  "answer": false
+                },
+                {
+                  "key": "314c",
+                  "label": "c",
+                  "text": "Thu phí hỗ trợ làm mất quyền sửa mã của người nhận.",
+                  "answer": false
+                },
+                {
+                  "key": "314d",
+                  "label": "d",
+                  "text": "Khi phân phối lại chương trình phải tuân thủ GPL.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 315,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 3",
+              "context": "Bình tạo báo cáo trên Google Tài liệu, đặt tên rồi chờ trạng thái xác nhận đã lưu vào Drive.",
+              "explanation": "Tên tệp không quyết định loại tài liệu. Bản trực tuyến đã lưu có thể mở lại qua tài khoản được cấp quyền.",
+              "items": [
+                {
+                  "key": "315a",
+                  "label": "a",
+                  "text": "Bình có thể mở lại báo cáo từ tài khoản của mình trên máy khác có Internet.",
+                  "answer": true
+                },
+                {
+                  "key": "315b",
+                  "label": "b",
+                  "text": "Bình phải tải tệp về máy thì bản trên Drive mới được lưu.",
+                  "answer": false
+                },
+                {
+                  "key": "315c",
+                  "label": "c",
+                  "text": "Có thể soạn các đoạn văn trực tiếp trong trình duyệt.",
+                  "answer": true
+                },
+                {
+                  "key": "315d",
+                  "label": "d",
+                  "text": "Đổi tên báo cáo thành “Bảng tính” sẽ tạo các ô tính tự động.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 413,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 4",
+              "context": "Máy tính của An ghi CPU 3,2 GHz, RAM 16 GB, SSD 512 GB.",
+              "explanation": "GHz đo tần số. RAM và SSD đều có dung lượng tính bằng GB nhưng đảm nhiệm hai chức năng khác nhau.",
+              "items": [
+                {
+                  "key": "413a",
+                  "label": "a",
+                  "text": "3,2 GHz là dung lượng lưu trữ của CPU.",
+                  "answer": false
+                },
+                {
+                  "key": "413b",
+                  "label": "b",
+                  "text": "RAM có dung lượng 16 GB.",
+                  "answer": true
+                },
+                {
+                  "key": "413c",
+                  "label": "c",
+                  "text": "Máy có 528 GB RAM sau khi cộng cả SSD.",
+                  "answer": false
+                },
+                {
+                  "key": "413d",
+                  "label": "d",
+                  "text": "Tệp đã lưu trên SSD vẫn còn sau khi tắt máy bình thường.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 414,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 4",
+              "context": "Mạch có đầu ra X = (A OR B) AND (NOT B).",
+              "explanation": "B phải bằng 0 để đầu vào thứ hai của AND bằng 1. Khi đó A cũng phải bằng 1 để đèn đầu ra sáng.",
+              "items": [
+                {
+                  "key": "414a",
+                  "label": "a",
+                  "text": "Nếu B = 1 thì NOT B = 0.",
+                  "answer": true
+                },
+                {
+                  "key": "414b",
+                  "label": "b",
+                  "text": "Khi A = 1, B = 0 thì X = 1.",
+                  "answer": true
+                },
+                {
+                  "key": "414c",
+                  "label": "c",
+                  "text": "Khi A = 0, B = 1 thì X = 1.",
+                  "answer": false
+                },
+                {
+                  "key": "414d",
+                  "label": "d",
+                  "text": "Chỉ cần A = 1 thì X luôn bằng 1.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 415,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 4",
+              "context": "Một bạn cộng hai số nhị phân 111 và 001 theo từng cột từ phải sang trái.",
+              "explanation": "Số nhớ truyền qua cả ba cột. Phép tính tương ứng trong hệ thập phân là 7 + 1 = 8, viết ở hệ nhị phân là 1000.",
+              "items": [
+                {
+                  "key": "415a",
+                  "label": "a",
+                  "text": "Cột ngoài cùng bên phải cho bit tổng 0 và nhớ 1.",
+                  "answer": true
+                },
+                {
+                  "key": "415b",
+                  "label": "b",
+                  "text": "Cột thứ hai tính 1 + 0 mà không cộng số nhớ.",
+                  "answer": false
+                },
+                {
+                  "key": "415c",
+                  "label": "c",
+                  "text": "Kết quả cuối cùng là 110.",
+                  "answer": false
+                },
+                {
+                  "key": "415d",
+                  "label": "d",
+                  "text": "Kết quả có bốn chữ số nhị phân.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 513,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 5",
+              "context": "Tài liệu máy in ghi “A4, 1200 dpi, 25 trang/phút, USB”.",
+              "explanation": "Tốc độ danh định là 25 trang/phút. Muốn biết có kết nối không dây hay không cần xem thêm thông số mạng.",
+              "items": [
+                {
+                  "key": "513a",
+                  "label": "a",
+                  "text": "Máy hỗ trợ giấy A4.",
+                  "answer": true
+                },
+                {
+                  "key": "513b",
+                  "label": "b",
+                  "text": "1200 là số trang tối đa in trong một phút.",
+                  "answer": false
+                },
+                {
+                  "key": "513c",
+                  "label": "c",
+                  "text": "Có thể kết nối máy in qua USB.",
+                  "answer": true
+                },
+                {
+                  "key": "513d",
+                  "label": "d",
+                  "text": "Thông số USB chứng tỏ máy hỗ trợ cả Wi-Fi.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 514,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 5",
+              "context": "Nhóm nối máy tính với màn hình qua VGA. Hình ảnh đã xuất hiện nhưng không nghe tiếng từ loa của màn hình.",
+              "explanation": "Cần kiểm tra đường truyền âm thanh và thiết bị phát được chọn. VGA không mang tín hiệu âm thanh.",
+              "items": [
+                {
+                  "key": "514a",
+                  "label": "a",
+                  "text": "Có hình ảnh chứng tỏ VGA đã truyền âm thanh.",
+                  "answer": false
+                },
+                {
+                  "key": "514b",
+                  "label": "b",
+                  "text": "VGA thông thường chỉ truyền tín hiệu hình ảnh.",
+                  "answer": true
+                },
+                {
+                  "key": "514c",
+                  "label": "c",
+                  "text": "Có thể dùng đường âm thanh riêng nếu hai thiết bị hỗ trợ.",
+                  "answer": true
+                },
+                {
+                  "key": "514d",
+                  "label": "d",
+                  "text": "Tăng độ phân giải sẽ bổ sung âm thanh cho đường VGA.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 515,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 5",
+              "context": "Một bàn phím Bluetooth còn pin, đang ghép đôi với máy cũ. Máy mới hỗ trợ Bluetooth nhưng chưa bật chức năng này.",
+              "explanation": "Thực hiện đúng hướng dẫn chuyển thiết bị của bàn phím, sau đó kiểm tra bằng cách gõ thử.",
+              "items": [
+                {
+                  "key": "515a",
+                  "label": "a",
+                  "text": "Cứ đặt bàn phím gần máy mới là gõ được ngay.",
+                  "answer": false
+                },
+                {
+                  "key": "515b",
+                  "label": "b",
+                  "text": "Cần bật Bluetooth trên máy mới.",
+                  "answer": true
+                },
+                {
+                  "key": "515c",
+                  "label": "c",
+                  "text": "Phải dùng thêm cáp HDMI để ghép đôi.",
+                  "answer": false
+                },
+                {
+                  "key": "515d",
+                  "label": "d",
+                  "text": "Có thể đưa bàn phím vào chế độ ghép đôi và chọn nó trên máy mới.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 613,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 6",
+              "context": "Huy tải ảnh từ máy lên Drive thành công qua trình duyệt. Thư mục trên máy không đồng bộ với Drive.",
+              "explanation": "Hai bản được lưu riêng. Việc tải lên không tự cấp quyền xem cho người khác.",
+              "items": [
+                {
+                  "key": "613a",
+                  "label": "a",
+                  "text": "Huy có thể mở ảnh trên máy khác khi đăng nhập đúng tài khoản có mạng.",
+                  "answer": true
+                },
+                {
+                  "key": "613b",
+                  "label": "b",
+                  "text": "Xóa ảnh trên máy sẽ tự xóa bản trên Drive.",
+                  "answer": false
+                },
+                {
+                  "key": "613c",
+                  "label": "c",
+                  "text": "Tải lên đồng nghĩa với công khai ảnh.",
+                  "answer": false
+                },
+                {
+                  "key": "613d",
+                  "label": "d",
+                  "text": "Huy có thể tải bản trên Drive về máy.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 614,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 6",
+              "context": "Một tài liệu hạn chế được chia sẻ trực tiếp cho An với quyền sửa và Bình với quyền xem. Không có nguồn cấp quyền khác.",
+              "explanation": "Quyền xem, quyền sửa và quyền sở hữu có phạm vi khác nhau. Liên kết hạn chế vẫn kiểm tra tài khoản.",
+              "items": [
+                {
+                  "key": "614a",
+                  "label": "a",
+                  "text": "Bình được thay đoạn mở đầu của tài liệu.",
+                  "answer": false
+                },
+                {
+                  "key": "614b",
+                  "label": "b",
+                  "text": "An có thể sửa lỗi chính tả trong tài liệu.",
+                  "answer": true
+                },
+                {
+                  "key": "614c",
+                  "label": "c",
+                  "text": "Người chưa được cấp quyền không thể đọc chỉ nhờ có đường dẫn.",
+                  "answer": true
+                },
+                {
+                  "key": "614d",
+                  "label": "d",
+                  "text": "An và Bình đều trở thành chủ sở hữu.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 615,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 6",
+              "context": "Lớp lập thư mục “Tin học 11”, bên trong có “HKI” và “HKII”. Nhóm định chia sẻ sản phẩm đã hoàn thành.",
+              "explanation": "Nên chia sẻ đúng tệp và đúng quyền. Quyền trên Drive không kiểm soát bản sao đã tải về máy riêng.",
+              "items": [
+                {
+                  "key": "615a",
+                  "label": "a",
+                  "text": "Tên tệp chứa bài học và tên nhóm giúp phân biệt sản phẩm.",
+                  "answer": true
+                },
+                {
+                  "key": "615b",
+                  "label": "b",
+                  "text": "Cần cấp quyền sửa toàn bộ thư mục cho người chỉ đọc một tệp.",
+                  "answer": false
+                },
+                {
+                  "key": "615c",
+                  "label": "c",
+                  "text": "Nên kiểm tra tài khoản người nhận trước khi chia sẻ.",
+                  "answer": true
+                },
+                {
+                  "key": "615d",
+                  "label": "d",
+                  "text": "Thu hồi quyền xem sẽ xóa cả bản mà người nhận đã tải xuống máy riêng.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 913,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 9",
+              "context": "Một cửa sổ bật lên báo máy nhiễm virus, yêu cầu gọi ngay số hỗ trợ trên màn hình và trả tiền để sửa.",
+              "explanation": "Thông tin liên hệ do bên đưa ra cảnh báo cung cấp có thể dẫn trở lại chính bên đó.",
+              "items": [
+                {
+                  "key": "913a",
+                  "label": "a",
+                  "text": "Thông báo có biểu tượng quen thuộc nên chắc chắn chính xác.",
+                  "answer": false
+                },
+                {
+                  "key": "913b",
+                  "label": "b",
+                  "text": "Lời thúc ép trả tiền là dấu hiệu đáng ngờ.",
+                  "answer": true
+                },
+                {
+                  "key": "913c",
+                  "label": "c",
+                  "text": "Số trên cửa sổ là nguồn độc lập để xác minh chính cửa sổ ấy.",
+                  "answer": false
+                },
+                {
+                  "key": "913d",
+                  "label": "d",
+                  "text": "Có thể đóng cửa sổ và nhờ người phụ trách phòng máy kiểm tra.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 914,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 9",
+              "context": "Một người tự xưng là nhân viên giao hàng, yêu cầu gửi OTP để hủy đơn mà em không đặt.",
+              "explanation": "Biết địa chỉ không chứng minh danh tính. OTP có thể dùng để xác nhận một thao tác trên tài khoản của em.",
+              "items": [
+                {
+                  "key": "914a",
+                  "label": "a",
+                  "text": "Cần dừng lại trước khi làm theo yêu cầu.",
+                  "answer": true
+                },
+                {
+                  "key": "914b",
+                  "label": "b",
+                  "text": "Có thể kiểm tra đơn qua ứng dụng chính thức đã dùng.",
+                  "answer": true
+                },
+                {
+                  "key": "914c",
+                  "label": "c",
+                  "text": "Chỉ gửi OTP một lần thì không có rủi ro.",
+                  "answer": false
+                },
+                {
+                  "key": "914d",
+                  "label": "d",
+                  "text": "Người biết địa chỉ nhà em chắc chắn là nhân viên giao hàng.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 915,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 9",
+              "context": "Chi muốn đăng ảnh hoạt động nhóm. Một bạn đề nghị không xuất hiện trong ảnh công khai.",
+              "explanation": "Có thể chia sẻ hoạt động chung bằng một ảnh phù hợp mà vẫn tôn trọng mong muốn của từng người.",
+              "items": [
+                {
+                  "key": "915a",
+                  "label": "a",
+                  "text": "Chi nên tôn trọng ý kiến của bạn.",
+                  "answer": true
+                },
+                {
+                  "key": "915b",
+                  "label": "b",
+                  "text": "Chỉ cần phần đông đồng ý là có thể bỏ qua yêu cầu của bạn.",
+                  "answer": false
+                },
+                {
+                  "key": "915c",
+                  "label": "c",
+                  "text": "Chi có thể chọn ảnh khác mà bạn ấy không xuất hiện.",
+                  "answer": true
+                },
+                {
+                  "key": "915d",
+                  "label": "d",
+                  "text": "Gắn tên tài khoản của bạn vào ảnh sẽ giải quyết vấn đề riêng tư.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 1013,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 10",
+              "context": "Thủ thư ghi một lượt mượn mới, sửa mã sách nhập nhầm rồi xem danh sách sách chưa trả.",
+              "explanation": "Thêm và sửa làm thay đổi dữ liệu. Có thể lọc các lượt cần xem mà vẫn giữ lịch sử mượn trả.",
+              "items": [
+                {
+                  "key": "1013a",
+                  "label": "a",
+                  "text": "Ghi lượt mượn mới là thêm dữ liệu.",
+                  "answer": true
+                },
+                {
+                  "key": "1013b",
+                  "label": "b",
+                  "text": "Sửa mã sách là thao tác chỉ đọc.",
+                  "answer": false
+                },
+                {
+                  "key": "1013c",
+                  "label": "c",
+                  "text": "Xem danh sách chưa trả bắt buộc phải xóa lượt đã trả.",
+                  "answer": false
+                },
+                {
+                  "key": "1013d",
+                  "label": "d",
+                  "text": "Lọc những lượt chưa trả là truy xuất theo điều kiện.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 1014,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 10",
+              "context": "Một lớp có 40 học sinh. Kết quả môn Tin học gồm 8 Tốt, 16 Khá, 14 Đạt và 2 Chưa đạt.",
+              "explanation": "Hai trong 40 học sinh tương ứng 5%. Muốn biết họ tên cần truy xuất danh sách kết quả cá nhân.",
+              "items": [
+                {
+                  "key": "1014a",
+                  "label": "a",
+                  "text": "Tỉ lệ Tốt là 20%.",
+                  "answer": true
+                },
+                {
+                  "key": "1014b",
+                  "label": "b",
+                  "text": "Có 24 học sinh ở hai mức Tốt và Khá.",
+                  "answer": true
+                },
+                {
+                  "key": "1014c",
+                  "label": "c",
+                  "text": "Tỉ lệ Chưa đạt là 2%.",
+                  "answer": false
+                },
+                {
+                  "key": "1014d",
+                  "label": "d",
+                  "text": "Chỉ từ bảng tổng hợp này có thể kể tên hai em Chưa đạt.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 1015,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 10",
+              "context": "Cửa hàng quét mã sản phẩm để ghi nhận từng món bán ra. Hệ thống có sẵn danh mục mã hàng và đơn giá.",
+              "explanation": "Máy quét thu nhận mã. Phần mềm tra giá và xử lí số lượng nên lượt quét thừa có thể làm sai tổng tiền.",
+              "items": [
+                {
+                  "key": "1015a",
+                  "label": "a",
+                  "text": "Máy quét tự xác định giá bán mà không cần đối chiếu danh mục.",
+                  "answer": false
+                },
+                {
+                  "key": "1015b",
+                  "label": "b",
+                  "text": "Quét mã giúp giảm việc gõ mã bằng tay.",
+                  "answer": true
+                },
+                {
+                  "key": "1015c",
+                  "label": "c",
+                  "text": "Muốn tính doanh thu theo ngày cần ghi nhận thời điểm bán và số tiền bán được.",
+                  "answer": true
+                },
+                {
+                  "key": "1015d",
+                  "label": "d",
+                  "text": "Khi quét nhầm hai lần một món, tổng tiền luôn đúng dù không sửa.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 1113,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 11",
+              "context": "Một CSDL quản lí thi quy định mỗi thí sinh có một số báo danh duy nhất trong kì thi, điểm thuộc đoạn từ 0 đến 10.",
+              "explanation": "Tính toàn vẹn được đánh giá theo quy tắc của dữ liệu. Xác nhận thao tác không thay đổi miền điểm hợp lệ.",
+              "items": [
+                {
+                  "key": "1113a",
+                  "label": "a",
+                  "text": "Hai thí sinh trùng họ tên phải có cùng số báo danh.",
+                  "answer": false
+                },
+                {
+                  "key": "1113b",
+                  "label": "b",
+                  "text": "Điểm bằng 0 vẫn hợp lệ.",
+                  "answer": true
+                },
+                {
+                  "key": "1113c",
+                  "label": "c",
+                  "text": "Gán cùng số báo danh cho hai thí sinh vi phạm quy định.",
+                  "answer": true
+                },
+                {
+                  "key": "1113d",
+                  "label": "d",
+                  "text": "Điểm 11 hợp lệ nếu người nhập xác nhận hai lần.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 1114,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 11",
+              "context": "Hai bộ phận cùng dùng danh sách học sinh. Một bộ phận sửa lớp hiện tại trong bản riêng, bộ phận kia vẫn dùng bản cũ.",
+              "explanation": "Tên tệp không phản ánh tình trạng cập nhật. Một nguồn dùng chung giúp các bộ phận tra cứu cùng dữ liệu hiện thời.",
+              "items": [
+                {
+                  "key": "1114a",
+                  "label": "a",
+                  "text": "Hai bản có thể cho kết quả thống kê khác nhau.",
+                  "answer": true
+                },
+                {
+                  "key": "1114b",
+                  "label": "b",
+                  "text": "Tạo thêm nhiều bản riêng sẽ tự đồng bộ các thay đổi.",
+                  "answer": false
+                },
+                {
+                  "key": "1114c",
+                  "label": "c",
+                  "text": "Cùng tên tệp bảo đảm hai bản có nội dung giống nhau.",
+                  "answer": false
+                },
+                {
+                  "key": "1114d",
+                  "label": "d",
+                  "text": "Dùng chung một nguồn dữ liệu được cập nhật giúp giảm mâu thuẫn.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 1115,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 11",
+              "context": "CSDL câu lạc bộ ghi 30 thành viên, trong đó 18 em tham gia buổi thứ nhất và 12 em tham gia buổi thứ hai. Mỗi em được ghi tối đa một lần trong mỗi buổi.",
+              "explanation": "Một em có thể dự cả hai buổi. Số lượt không cho biết danh tính hoặc số người khác nhau nếu thiếu dữ liệu chi tiết.",
+              "items": [
+                {
+                  "key": "1115a",
+                  "label": "a",
+                  "text": "Có tổng cộng 30 lượt tham gia.",
+                  "answer": true
+                },
+                {
+                  "key": "1115b",
+                  "label": "b",
+                  "text": "Chắc chắn cả 30 thành viên đều đã tham gia ít nhất một buổi.",
+                  "answer": false
+                },
+                {
+                  "key": "1115c",
+                  "label": "c",
+                  "text": "Muốn biết ai dự cả hai buổi cần đối chiếu danh sách cá nhân.",
+                  "answer": true
+                },
+                {
+                  "key": "1115d",
+                  "label": "d",
+                  "text": "Chỉ lưu hai số tổng là đủ để tìm tên người vắng cả hai buổi.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 1213,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 12",
+              "context": "Một hệ thống thư viện có dữ liệu sách và lượt mượn, phần mềm MySQL và ứng dụng dành cho thủ thư.",
+              "explanation": "MySQL là hệ quản trị. Ứng dụng cung cấp giao diện nghiệp vụ và gửi yêu cầu đến hệ quản trị để xử lí dữ liệu.",
+              "items": [
+                {
+                  "key": "1213a",
+                  "label": "a",
+                  "text": "Dữ liệu sách và lượt mượn được tổ chức thành CSDL.",
+                  "answer": true
+                },
+                {
+                  "key": "1213b",
+                  "label": "b",
+                  "text": "MySQL là tên một bản ghi mượn sách.",
+                  "answer": false
+                },
+                {
+                  "key": "1213c",
+                  "label": "c",
+                  "text": "Thủ thư có thể thao tác qua phần mềm ứng dụng.",
+                  "answer": true
+                },
+                {
+                  "key": "1213d",
+                  "label": "d",
+                  "text": "Chỉ riêng tập dữ liệu đã đủ ba thành phần của hệ CSDL.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 1214,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 12",
+              "context": "Ba cơ sở của một trường cùng dùng một hệ thống. Ban đầu dữ liệu chỉ đặt tại cơ sở A. Sau đó mỗi cơ sở lưu một phần dữ liệu và các phần được quản lí như một thể thống nhất qua mạng.",
+              "explanation": "Cần xét nơi lưu dữ liệu và cách phối hợp giữa các phần. Số địa điểm truy cập không quyết định kiến trúc.",
+              "items": [
+                {
+                  "key": "1214a",
+                  "label": "a",
+                  "text": "Ngay từ đầu đây là CSDL phân tán vì có ba nơi truy cập.",
+                  "answer": false
+                },
+                {
+                  "key": "1214b",
+                  "label": "b",
+                  "text": "Phương án ban đầu có dữ liệu tập trung.",
+                  "answer": true
+                },
+                {
+                  "key": "1214c",
+                  "label": "c",
+                  "text": "Ba tệp rời không liên kết cũng tạo thành hệ phân tán thống nhất.",
+                  "answer": false
+                },
+                {
+                  "key": "1214d",
+                  "label": "d",
+                  "text": "Phương án sau có đặc điểm của CSDL phân tán.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 1215,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 12",
+              "context": "Câu lạc bộ tạo cấu trúc lưu hồ sơ, thêm một thành viên, sửa lớp của một bạn rồi đếm số thành viên từng khối.",
+              "explanation": "Thêm và sửa tác động đến dữ liệu đã lưu. Phép đếm tổng hợp có thể thực hiện mà không sửa hồ sơ.",
+              "items": [
+                {
+                  "key": "1215a",
+                  "label": "a",
+                  "text": "Tạo cấu trúc thuộc nhóm định nghĩa dữ liệu.",
+                  "answer": true
+                },
+                {
+                  "key": "1215b",
+                  "label": "b",
+                  "text": "Thêm thành viên là cập nhật dữ liệu.",
+                  "answer": true
+                },
+                {
+                  "key": "1215c",
+                  "label": "c",
+                  "text": "Sửa lớp chỉ là truy xuất dữ liệu.",
+                  "answer": false
+                },
+                {
+                  "key": "1215d",
+                  "label": "d",
+                  "text": "Đếm thành viên từng khối bắt buộc làm thay đổi hồ sơ gốc.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 1313,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 13",
+              "context": "Bảng HOCSINH(MaHS, HoTen, MaLop) có ba dòng (H1, An, L1), (H2, An, L2), (H3, Hà, L1). MaHS là khóa chính.",
+              "explanation": "Tên An lặp ở hai dòng. Mã H2 đã có nên không thể dùng cho một bản ghi mới.",
+              "items": [
+                {
+                  "key": "1313a",
+                  "label": "a",
+                  "text": "Bảng có ba trường.",
+                  "answer": true
+                },
+                {
+                  "key": "1313b",
+                  "label": "b",
+                  "text": "Có thể dùng HoTen làm khóa vì mỗi tên chỉ xuất hiện một lần.",
+                  "answer": false
+                },
+                {
+                  "key": "1313c",
+                  "label": "c",
+                  "text": "Hai học sinh khác nhau có thể cùng mang mã lớp L1.",
+                  "answer": true
+                },
+                {
+                  "key": "1313d",
+                  "label": "d",
+                  "text": "Có thể thêm dòng (H2, Nam, L3) mà vẫn giữ tính duy nhất của MaHS.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 1314,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 13",
+              "context": "Bảng LOP(MaLop, TenLop) có (L1, 11A), (L2, 11B). Bảng HOCSINH(MaHS, MaLop) có (H1, L2), (H2, L2). MaLop ở HOCSINH là khóa ngoài bắt buộc tham chiếu LOP.",
+              "explanation": "Cả H1 và H2 đều mang mã L2. Mã lớp trong bảng học sinh phải xuất hiện trong bảng lớp.",
+              "items": [
+                {
+                  "key": "1314a",
+                  "label": "a",
+                  "text": "H1 thuộc lớp 11A.",
+                  "answer": false
+                },
+                {
+                  "key": "1314b",
+                  "label": "b",
+                  "text": "H1 và H2 cùng lớp 11B.",
+                  "answer": true
+                },
+                {
+                  "key": "1314c",
+                  "label": "c",
+                  "text": "Có thể thêm (H3, L3) ngay dù LOP chưa có L3.",
+                  "answer": false
+                },
+                {
+                  "key": "1314d",
+                  "label": "d",
+                  "text": "Muốn biết tên lớp của H2 cần đối chiếu MaLop giữa hai bảng.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 1315,
+              "pointsPerItem": 0.5,
+              "lessonCode": "Bài 13",
+              "context": "Bảng THAMGIA(MaHS, MaCLB) ghi việc tham gia câu lạc bộ. Mỗi học sinh có thể vào nhiều câu lạc bộ và mỗi cặp chỉ ghi một lần. Hiện có (H1, C1), (H1, C2), (H2, C1).",
+              "explanation": "H1 và C1 đều đã lặp khi xét từng cột. Ghép hai trường sẽ xác định được một lần tham gia duy nhất theo quy định.",
+              "items": [
+                {
+                  "key": "1315a",
+                  "label": "a",
+                  "text": "Riêng MaHS không phân biệt được mọi dòng.",
+                  "answer": true
+                },
+                {
+                  "key": "1315b",
+                  "label": "b",
+                  "text": "Cặp MaHS và MaCLB có thể làm khóa chính.",
+                  "answer": true
+                },
+                {
+                  "key": "1315c",
+                  "label": "c",
+                  "text": "Riêng MaCLB đủ làm khóa chính.",
+                  "answer": false
+                },
+                {
+                  "key": "1315d",
+                  "label": "d",
+                  "text": "Thêm (H1, C1) lần nữa vẫn thỏa quy định.",
+                  "answer": false
+                }
+              ]
+            }
+          ],
+          "essays": []
+        }
+      ],
       "hiddenModuleIds": [
         "it-hk1-review"
       ],
