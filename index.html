@@ -564,36 +564,78 @@
       function normalizeShortAnswer(val) {
         return String(val || '').trim().replace(/\s+/g, '').replace(/\./g, ',').toLowerCase();
       }
+      
       function validateShortAnswerChars(raw) {
         const str = String(raw || '');
         let digitsCount = 0;
+        let commaCount = 0;
+
         for (let i = 0; i < str.length; i++) {
           const ch = str[i];
           if (ch >= '0' && ch <= '9') {
             digitsCount++;
-            if (digitsCount > 4) return { ok: false, reason: 'Chỉ được nhập tối đa 4 chữ số.' };
+            if (digitsCount > 4) {
+              return { ok: false, reason: 'Chỉ được nhập tối đa 4 chữ số. Vui lòng nhập lại.' };
+            }
           } else if (ch === '-') {
-            if (i !== 0) return { ok: false, reason: 'Dấu "-" chỉ được nhập ở ô thứ 1.' };
+            if (i !== 0) {
+              return { ok: false, reason: 'Dấu "-" chỉ được nhập ở ô thứ 1. Vui lòng nhập lại.' };
+            }
           } else if (ch === ',') {
-            if (i !== 2 && i !== 3) return { ok: false, reason: 'Dấu "," chỉ được nhập ở ô thứ 2 hoặc ô thứ 3.' };
+            commaCount++;
+            if (commaCount > 1 || (i !== 1 && i !== 2)) {
+              return { ok: false, reason: 'Dấu "," chỉ được nhập 1 lần ở ô 2 hoặc ô 3. Vui lòng nhập lại.' };
+            }
           } else {
-            return { ok: false, reason: 'Chỉ cho phép số, dấu "-" (ô 1) và dấu "," (ô 2 hoặc ô 3).' };
+            return { ok: false, reason: 'Chỉ cho phép số, dấu "-" (ô 1) và dấu "," (ô 2 hoặc 3). Vui lòng nhập lại.' };
           }
         }
+
         return { ok: true, chars: str.split('') };
       }
+
+      function focusShortAnswerInput(saId) {
+        activeSAId = saId;
+        const inp = document.querySelector('input[data-sa-input="' + CSS.escape(String(saId)) + '"]');
+        if (inp && !inp.disabled) {
+          inp.value = saAnswers[saId] || '';
+          requestAnimationFrame(function () {
+            inp.focus({ preventScroll: true });
+            const len = inp.value.length;
+            try { inp.setSelectionRange(len, len); } catch (_) {}
+          });
+        }
+      }
+
       function triggerShortAnswerError(saId, reason) {
         saErrorState[saId] = true;
         saAnswers[saId] = '';
+        activeSAId = saId;
         playWrongSound();
-        showToast(reason || 'Dữ liệu không hợp lệ (tối đa 4 số).');
-        renderApp();
+        showToast(reason || 'Quá 4 ô. Đã xoá đáp án, vui lòng nhập lại.');
+
+        const grid = document.getElementById('sa-grid-' + saId);
+        const inp = document.querySelector('input[data-sa-input="' + CSS.escape(String(saId)) + '"]');
+        if (grid && inp) {
+          grid.classList.add('is-error');
+          inp.value = '';
+          grid.querySelectorAll('.sa-box').forEach(function (box, idx) {
+            box.textContent = '';
+            box.classList.toggle('is-active', idx === 0);
+          });
+          focusShortAnswerInput(saId);
+        } else {
+          renderApp();
+          focusShortAnswerInput(saId);
+        }
+
         setTimeout(function () {
           delete saErrorState[saId];
-          const grid = document.getElementById('sa-grid-' + saId);
-          if (grid) grid.classList.remove('is-error');
+          const g = document.getElementById('sa-grid-' + saId);
+          if (g) g.classList.remove('is-error');
         }, 900);
       }
+
       function normalizeEssayForCompare(str) {
         return String(str || '')
           .toLowerCase()
