@@ -1428,6 +1428,905 @@
           ],
           "tfGroups": [],
           "essays": []
+        },
+        {
+          "id": "custom-physics-1798192637324",
+          "title": "Ôn TN - ĐS cuối kì 1 (Đề1,2,3,4)",
+          "subtitle": "Vật lí 11 — 4 Đề minh họa CK1: Trắc nghiệm & Đúng/Sai (48 câu TN + 8 nhóm ĐS)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": 1,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Trong mô hình con lắc lò xo nằm ngang, xe trượt dao động điều hòa quanh vị trí cân bằng O. Biên độ dao động của xe là đại lượng nào sau đây?",
+              "options": [
+                "Quãng đường xe đi được trong một chu kì.",
+                "Độ lớn li độ lớn nhất của xe so với O.",
+                "Thời gian thực hiện một dao động toàn phần.",
+                "Số dao động toàn phần trong một giây."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 2,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Một con lắc lò xo nằm ngang dao động điều hòa, bỏ qua ma sát. Chọn mốc tính thế năng tại vị trí cân bằng. Khi vật đi qua vị trí cân bằng thì",
+              "options": [
+                "động năng bằng không, thế năng lớn nhất.",
+                "động năng và thế năng đều bằng không.",
+                "động năng lớn nhất, thế năng bằng không.",
+                "động năng bằng thế năng và đều khác không."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 3,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Trong thí nghiệm con lắc lò xo nằm ngang, vật dao động điều hòa. Khi vật đi từ vị trí cân bằng ra một vị trí biên, tốc độ và độ lớn gia tốc của vật thay đổi như thế nào?",
+              "options": [
+                "Tốc độ giảm dần, độ lớn gia tốc tăng dần.",
+                "Tốc độ tăng dần, độ lớn gia tốc giảm dần.",
+                "Tốc độ và độ lớn gia tốc đều tăng dần.",
+                "Tốc độ và độ lớn gia tốc đều giảm dần."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 4,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Khi đẩy xích đu bằng những lực tuần hoàn nhỏ, người đẩy muốn làm biên độ xích đu tăng mạnh nhờ cộng hưởng. Tần số của lực đẩy cần",
+              "options": [
+                "lớn hơn rất nhiều tần số riêng của xích đu.",
+                "nhỏ hơn rất nhiều tần số riêng của xích đu.",
+                "thay đổi liên tục sau mỗi lần đẩy.",
+                "xấp xỉ bằng tần số riêng của xích đu."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 5,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Một đầu sợi dây căng nằm ngang được rung lên xuống, tạo sóng truyền dọc theo dây. Sóng này được gọi là sóng ngang vì các phần tử dây dao động theo phương",
+              "options": [
+                "trùng với phương truyền sóng.",
+                "hợp với phương truyền sóng một góc 45°.",
+                "vuông góc với phương truyền sóng.",
+                "thay đổi ngẫu nhiên."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 6,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Một micro đặt trong phòng nhận năng lượng do sóng âm truyền tới. Cường độ sóng âm tại vị trí micro được xác định bằng",
+              "options": [
+                "năng lượng sóng truyền qua một đơn vị diện tích vuông góc với phương truyền sóng trong một đơn vị thời gian.",
+                "năng lượng sóng truyền qua toàn bộ một mặt cầu trong suốt thời gian nguồn phát âm.",
+                "độ dịch chuyển lớn nhất của một phần tử môi trường so với vị trí cân bằng.",
+                "quãng đường mà một trạng thái dao động truyền được trong một đơn vị thời gian."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 7,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Tín hiệu vô tuyến từ một tàu thăm dò có thể truyền qua vùng chân không về Trái Đất. Điều này thể hiện đặc điểm nào của sóng điện từ?",
+              "options": [
+                "Chỉ truyền được trong chất rắn.",
+                "Cần có không khí để truyền đi.",
+                "Không mang năng lượng khi truyền đi.",
+                "Có thể lan truyền trong chân không."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 8,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Một bộ điều khiển từ xa phát tia hồng ngoại, còn một đèn chỉ thị phát ánh sáng đỏ nhìn thấy. Khi xét hai bức xạ này trong chân không, phát biểu nào đúng?",
+              "options": [
+                "Tia hồng ngoại có bước sóng ngắn hơn ánh sáng đỏ.",
+                "Tia hồng ngoại có bước sóng dài hơn ánh sáng đỏ.",
+                "Tia hồng ngoại truyền nhanh hơn ánh sáng đỏ.",
+                "Tia hồng ngoại có tần số lớn hơn ánh sáng đỏ."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 9,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Trong thí nghiệm giao thoa sóng nước, hai đầu nhọn chạm vào mặt nước và đóng vai trò hai nguồn kết hợp. Điều kiện về dao động của hai nguồn này là",
+              "options": [
+                "cùng tần số và có độ lệch pha không đổi theo thời gian.",
+                "cùng biên độ và có tần số thay đổi độc lập với nhau.",
+                "khác tần số nhưng luôn có cùng biên độ.",
+                "cùng phương dao động, còn độ lệch pha thay đổi tùy ý."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 10,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Khi dây đàn hình thành sóng dừng, có những điểm luôn đứng yên trong suốt quá trình dao động. Những điểm đó được gọi là",
+              "options": [
+                "bụng sóng.",
+                "đỉnh sóng.",
+                "nút sóng.",
+                "nguồn sóng."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 11,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Trong thí nghiệm sóng dừng trên dây, người quan sát thấy một số điểm luôn đứng yên dù sóng tới và sóng phản xạ đều truyền qua đó. Nguyên nhân là tại các điểm này, hai sóng",
+              "options": [
+                "luôn tăng cường dao động cho nhau.",
+                "luôn triệt tiêu dao động của nhau.",
+                "khác tần số nên không thể giao thoa.",
+                "đều dừng lại tại điểm gặp nhau."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 12,
+              "points": 0.25,
+              "lessonCode": "Bài 1",
+              "question": "Trong thực hành đo tần số âm bằng micro và dao động kí, màn hình hiển thị nhiều chu kì ổn định. Để giảm sai số khi xác định chu kì từ trục thời gian, nhóm học sinh nên",
+              "options": [
+                "dùng chiều cao của tín hiệu làm giá trị chu kì.",
+                "đo khoảng thời gian giữa hai lần tín hiệu bất kì đi qua giá trị không.",
+                "thay đổi thang thời gian nhưng giữ nguyên kết quả đọc ban đầu.",
+                "đo thời gian của nhiều chu kì liên tiếp rồi chia cho số chu kì đã đo."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 13,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Dao động điều hòa là dao động mà li độ của vật được biểu diễn bằng hàm",
+              "options": [
+                "bậc nhất theo thời gian.",
+                "sin hoặc cos của thời gian.",
+                "bậc hai theo thời gian.",
+                "hằng số theo thời gian."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 14,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Tần số dao động là",
+              "options": [
+                "khoảng thời gian để vật đi từ bên này sang bên kia của quỹ đạo chuyển động.",
+                "khoảng thời gian ngắn nhất để vật trở lại vị trí ban đầu.",
+                "khoảng thời gian ngắn nhất để vật trở lại trạng thái ban đầu.",
+                "số dao động toàn phần vật thực hiện được trong 1s"
+              ],
+              "answer": 3
+            },
+            {
+              "id": 15,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Dao động tắt dần",
+              "options": [
+                "luôn có hại",
+                "luôn có lợi",
+                "có tần số giảm dần theo thời gian.",
+                "có biên độ giảm dần theo thời gian."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 16,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Hiện tượng cộng hưởng xảy ra khi",
+              "options": [
+                "tần số của lực cưỡng bức bằng tần số riêng của hệ.",
+                "biên độ dao động bằng không.",
+                "lực cưỡng bức có tần số rất nhỏ.",
+                "vật dao động không chịu tác dụng của lực cản."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 17,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Sóng cơ là",
+              "options": [
+                "sự chuyển động của vật chất từ nơi này đến nơi khác.",
+                "sự lan truyền dao động cơ trong môi trường vật chất.",
+                "sự truyền nhiệt trong môi trường.",
+                "sự lan truyền điện tích trong không gian."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 18,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Cho mũi nhọn P chạm nước và dao động theo phương thẳng đứng để tạo sóng ngang trên mặt nước. Kết luận đúng:",
+              "options": [
+                "Khi có sóng truyền tới, các phần tử nước không dao động mà đứng yên tại chỗ.",
+                "Khi có sóng truyền tới miếng xốp trên mặt nước, miếng xốp bị đẩy đi xa theo chiều truyền.",
+                "Khi có sóng truyền tới miếng xốp trên mặt nước, miếng xốp dao động xung quanh vị trí cân bằng theo phương vuông góc với phương thẳng đứng.",
+                "Khi có sóng truyền tới các phần tử nước dao động theo phương vuông góc với phương truyền sóng."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 19,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Sóng điện từ là",
+              "options": [
+                "sóng chỉ truyền được trong chất rắn.",
+                "sóng chỉ truyền được trong chất lỏng.",
+                "điện từ trường lan truyền trong không gian.",
+                "sóng cơ truyền trong môi trường vật chất."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 20,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Sắp xếp các miền trên thang sóng điện từ theo thứ tự bước sóng tăng dần là:",
+              "options": [
+                "Tia gamma, tia X, tia tử ngoại, ánh sáng nhìn thấy, tia hồng ngoại, sóng vô tuyến.",
+                "Sóng vô tuyến, tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia X, tia gamma.",
+                "Tia X, tia gamma, tia hồng ngoại, tia tử ngoại, ánh sáng nhìn thấy, sóng vô tuyến.",
+                "Tia gamma, tia X, tia tử ngoại, ánh sáng nhìn thấy, sóng vô tuyến, tia hồng ngoại."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 21,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Điều kiện để có giao thoa sóng ổn định là hai nguồn sóng phải",
+              "options": [
+                "có cùng biên độ.",
+                "có cùng tần số và độ lệch pha không đổi theo thời gian.",
+                "có cùng bước sóng nhưng khác tần số.",
+                "dao động ngược pha tại mọi thời điểm."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 22,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Trong sóng dừng, những điểm luôn đứng yên được gọi là",
+              "options": [
+                "bụng sóng.",
+                "nút sóng.",
+                "nguồn sóng.",
+                "điểm cực đại."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 23,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Trên một sợi dây có sóng dừng với bước sóng là λ. Khoảng cách giữa hai nút sóng liền kề là",
+              "options": [
+                "λ/2.",
+                "2λ.",
+                "λ/4.",
+                "λ."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 24,
+              "points": 0.25,
+              "lessonCode": "Bài 2",
+              "question": "Trong bộ thí nghiệm đo tần số sóng âm (hình vẽ đề 2), bộ phận số (3) là",
+              "options": [
+                "micro.",
+                "bộ khuếch đại tín hiệu.",
+                "âm thoa và búa cao su.",
+                "dao động kí điện tử và dây đo."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 25,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Một vật nhỏ dao động điều hòa trên trục Ox quanh vị trí cân bằng O. Tần số dao động của vật là đại lượng cho biết",
+              "options": [
+                "khoảng thời gian ngắn nhất để vật lặp lại trạng thái dao động cũ.",
+                "số dao động toàn phần vật thực hiện được trong một giây.",
+                "độ lệch lớn nhất của vật so với vị trí cân bằng O.",
+                "quãng đường vật đi được trong nửa chu kì dao động."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 26,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Con lắc đơn dao động điều hòa tại nơi có gia tốc trọng trường g, bỏ qua lực cản không khí. Chọn mốc thế năng tại vị trí cân bằng. Khi vật nặng chuyển động từ vị trí biên về vị trí cân bằng thì",
+              "options": [
+                "động năng tăng dần, thế năng giảm dần.",
+                "động năng giảm dần, thế năng tăng dần.",
+                "động năng và thế năng đều tăng dần.",
+                "cơ năng của con lắc tăng dần."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 27,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Một chất điểm dao động điều hòa trên đoạn thẳng có tâm tại vị trí cân bằng O. Khi chất điểm đi từ vị trí biên âm về vị trí cân bằng O, tốc độ và gia tốc của chất điểm thay đổi như thế nào?",
+              "options": [
+                "Tốc độ giảm dần, giá trị gia tốc tăng dần.",
+                "Tốc độ tăng dần, độ lớn gia tốc giảm dần.",
+                "Tốc độ và độ lớn gia tốc đều tăng dần.",
+                "Tốc độ tăng dần, độ lớn gia tốc tăng dần."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 28,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Một chiếc cầu bắc qua sông có tần số dao động riêng là f0. Khi một đoàn người bước đều qua cầu với tần số bước chân bằng f0, cầu rung lắc rất mạnh. Nguyên nhân gây ra hiện tượng này là do",
+              "options": [
+                "dao động tắt dần của nhịp cầu.",
+                "dao động tự do của đoàn người trên cầu.",
+                "hiện tượng cộng hưởng cơ.",
+                "sự phản xạ sóng cơ tại hai đầu mố cầu."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 29,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Sóng âm truyền trong không khí làm các phần tử khí dao động dọc theo phương truyền sóng tạo thành các vùng nén và giãn xen kẽ. Sóng âm trong không khí thuộc loại",
+              "options": [
+                "sóng ngang.",
+                "sóng dọc.",
+                "sóng dừng.",
+                "sóng điện từ."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 30,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Một nguồn âm điểm phát sóng âm đẳng hướng ra không gian với công suất P. Tại một điểm cách nguồn một khoảng r, cường độ âm I được xác định bởi biểu thức nào sau đây?",
+              "options": [
+                "I = P/(4πr²).",
+                "I = P/(2πr).",
+                "I = 4πr²P.",
+                "I = P/(πr²)."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 31,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Trong thí nghiệm Young về giao thoa ánh sáng, hiện tượng xuất hiện các vạch sáng và vạch tối xen kẽ đều đặn trên màn quan sát chứng tỏ ánh sáng có tính chất",
+              "options": [
+                "hạt.",
+                "sóng.",
+                "truyền thẳng tuyệt đối.",
+                "phản xạ toàn phần."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 32,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Trong thang sóng điện từ, xét các bức xạ sau khi truyền trong chân không: tia tử ngoại, ánh sáng tím, tia hồng ngoại, sóng vô tuyến. Bức xạ nào có tần số lớn nhất?",
+              "options": [
+                "Sóng vô tuyến.",
+                "Tia hồng ngoại.",
+                "Ánh sáng tím.",
+                "Tia tử ngoại."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 33,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Trong thí nghiệm giao thoa sóng trên mặt nước với hai nguồn kết hợp S1, S2 dao động cùng pha, bước sóng λ. Tại điểm M trên mặt nước cách hai nguồn những khoảng d1 và d2 có cực tiểu giao thoa khi hiệu đường đi d2 − d1 bằng",
+              "options": [
+                "kλ (với k ∈ Z).",
+                "2kλ (với k ∈ Z).",
+                "(k + 0,5)λ (với k ∈ Z).",
+                "kλ/4 (với k ∈ Z)."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 34,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Trên một sợi dây đàn hồi đang có sóng dừng ổn định, khoảng cách giữa hai bụng sóng liên tiếp bằng",
+              "options": [
+                "một bước sóng.",
+                "một nửa bước sóng.",
+                "một phần tư bước sóng.",
+                "hai bước sóng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 35,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Trên một sợi dây đàn hồi đang có sóng dừng ổn định, khoảng cách giữa một bụng sóng và một nút sóng liền kề bằng",
+              "options": [
+                "một bước sóng.",
+                "một nửa bước sóng.",
+                "một phần tư bước sóng.",
+                "hai bước sóng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 36,
+              "points": 0.25,
+              "lessonCode": "Bài 3",
+              "question": "Trong bài thực hành đo tần số của sóng âm bằng dao động kí điện tử, để quan sát rõ dạng đồ thị dao động âm và đọc chính xác chu kì T trên màn hình, học sinh cần điều chỉnh núm vặn nào trên dao động kí để làm giãn hoặc nén đồ thị theo phương ngang?",
+              "options": [
+                "Núm điều chỉnh hệ số khuếch đại theo trục thẳng đứng (VOLTS/DIV).",
+                "Núm điều chỉnh thang thời gian quét theo trục nằm ngang (TIME/DIV).",
+                "Núm tắt nguồn điện chính của dao động kí.",
+                "Núm điều chỉnh độ sáng của điểm sáng trên màn hình."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 37,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Trong dao động điều hòa, phát biểu nào sau đây đúng khi nói về bản chất của quá trình này?",
+              "options": [
+                "Là dao động có biên độ giảm dần đều theo thời gian dưới tác dụng của lực ma sát",
+                "Là dao động mà trạng thái chuyển động của vật không bao giờ lặp lại như cũ",
+                "Là dao động tuần hoàn đơn giản nhất, mô tả bằng hàm sin hoặc côsin",
+                "Là dao động có chu kì thay đổi liên tục phụ thuộc vào vị trí ban đầu của vật"
+              ],
+              "answer": 2
+            },
+            {
+              "id": 38,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Trong dao động điều hòa với phương trình x = Acos(ωt + φ), đại lượng nào đặc trưng cho độ lệch cực đại của vật so với vị trí cân bằng và luôn nhận giá trị dương?",
+              "options": [
+                "Biên độ dao động",
+                "Li độ dao động",
+                "Tần số góc",
+                "Pha dao động"
+              ],
+              "answer": 0
+            },
+            {
+              "id": 39,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Đồ thị li độ theo thời gian của một chất điểm dao động điều hoà (hình vẽ đề 4). Li độ của vật khi t = 0,1 s là bao nhiêu mét?",
+              "options": [
+                "0,2 m.",
+                "0 m.",
+                "0,1 m.",
+                "0,4 m."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 40,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Bộ phận giảm xóc trong ôtô là ứng dụng của",
+              "options": [
+                "dao động cưỡng bức.",
+                "dao động duy trì.",
+                "dao động tự do.",
+                "dao động tắt dần."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 41,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Bước sóng là khoảng cách giữa hai điểm",
+              "options": [
+                "gần nhau nhất mà dao động tại hai điểm đó cùng pha.",
+                "trên cùng một phương truyền sóng mà dao động tại hai điểm đó cùng pha.",
+                "trên cùng một phương truyền sóng mà dao động tại hai điểm đó ngược pha.",
+                "gần nhau nhất trên cùng một phương truyền sóng mà dao động tại hai điểm đó cùng pha."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 42,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Sóng cơ học không truyền được trong môi trường",
+              "options": [
+                "không khí.",
+                "thép.",
+                "dầu hoả.",
+                "chân không."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 43,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Khi nói về sóng điện từ, phát biểu nào sau đây là sai?",
+              "options": [
+                "Sóng điện từ mang năng lượng.",
+                "Sóng điện từ tuân theo các quy luật giao thoa, nhiễu xạ.",
+                "Sóng điện từ là sóng ngang.",
+                "Sóng điện từ không truyền được trong chân không."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 44,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Tia hồng ngoại là bức xạ",
+              "options": [
+                "có màu hồng nhạt.",
+                "không nhìn thấy được.",
+                "không nhìn thấy được có bước sóng lớn hơn bước sóng của ánh sáng đỏ.",
+                "không nhìn thấy được có bước sóng nhỏ hơn bước sóng của ánh sáng tím."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 45,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Hiện tượng giao thoa sóng là hiện tượng",
+              "options": [
+                "giao thoa của hai sóng tại một điểm trong môi trường.",
+                "tổng hợp của hai dao động.",
+                "tạo thành các gợn lồi lõm.",
+                "hai sóng khi gặp nhau có những điểm cường độ sóng luôn tăng cường hoặc triệt tiêu nhau."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 46,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Khi nói về sóng dừng. Phát biểu nào sau đây là đúng?",
+              "options": [
+                "Những điểm luôn đứng yên gọi là nút sóng.",
+                "Những điểm luôn đứng yên gọi là bụng sóng.",
+                "Những điểm luôn dao động với biên độ cực đại gọi là nút sóng.",
+                "Những điểm luôn dao động với biên độ cực tiểu gọi là bụng sóng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 47,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Sóng truyền trên một sợi dây hai đầu cố định có bước sóng λ. Muốn có sóng dừng trên dây thì chiều dài L của dây phải thoả mãn điều kiện là",
+              "options": [
+                "L = kλ/2 (k = 1, 2, 3, ...)",
+                "L = (2k + 1)λ/4",
+                "L = kλ",
+                "L = (k + 0,5)λ/2"
+              ],
+              "answer": 1
+            },
+            {
+              "id": 48,
+              "points": 0.25,
+              "lessonCode": "Bài 4",
+              "question": "Đâu không phải là nguyên nhân gây ra sai số khi thực hiện thí nghiệm đo tốc độ truyền âm trong không khí?",
+              "options": [
+                "Cảm giác nghe của tai không ổn định.",
+                "Máy phát tần số không ổn định.",
+                "Đọc số đo không đúng.",
+                "Nhiệt độ của môi trường xung quanh."
+              ],
+              "answer": 3
+            }
+          ],
+          "tfGroups": [
+            {
+              "id": 1,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 1",
+              "context": "Một nhóm học sinh khảo sát dao động tự do của xe trượt gắn với lò xo trên đệm khí nằm ngang (bỏ qua ma sát và lực cản).",
+              "explanation": "a) Đúng. b) Sai (khoảng thời gian giữa hai lần liên tiếp qua O là T/2). c) Đúng. d) Sai (từ biên về VTCB động năng tăng, thế năng giảm).",
+              "items": [
+                {
+                  "key": "1a",
+                  "label": "a",
+                  "text": "Chuyển động qua lại của xe quanh O là một dao động cơ.",
+                  "answer": true
+                },
+                {
+                  "key": "1b",
+                  "label": "b",
+                  "text": "Khoảng thời gian giữa hai lần liên tiếp xe đi qua O luôn bằng một chu kì dao động.",
+                  "answer": false
+                },
+                {
+                  "key": "1c",
+                  "label": "c",
+                  "text": "Nếu lặp lại thí nghiệm bằng cách thả xe ở phía đối diện của O, với cùng độ lớn li độ ban đầu, biên độ dao động vẫn như lần đầu.",
+                  "answer": true
+                },
+                {
+                  "key": "1d",
+                  "label": "d",
+                  "text": "Trong chặng xe đi từ biên dương về O, động năng của xe giảm còn thế năng đàn hồi của hệ tăng.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 1",
+              "context": "Trong chậu nước, một nguồn dao động tuần hoàn theo phương thẳng đứng tạo ra các gợn sóng lan ra xa trên mặt nước. Một miếng xốp nhỏ nổi trên mặt nước được dùng để quan sát chuyển động. Coi các phần tử mặt nước chỉ dao động theo phương thẳng đứng.",
+              "explanation": "a) Sai (sóng ngang). b) Đúng. c) Sai (miếng xốp chỉ nhấp nhô tại chỗ). d) Đúng.",
+              "items": [
+                {
+                  "key": "2a",
+                  "label": "a",
+                  "text": "Sóng trên mặt nước trong mô hình này là sóng dọc.",
+                  "answer": false
+                },
+                {
+                  "key": "2b",
+                  "label": "b",
+                  "text": "Khoảng cách giữa hai đỉnh sóng liên tiếp trên cùng phương truyền sóng là một bước sóng.",
+                  "answer": true
+                },
+                {
+                  "key": "2c",
+                  "label": "c",
+                  "text": "Miếng xốp bị sóng mang ra xa nguồn cùng với các gợn sóng.",
+                  "answer": false
+                },
+                {
+                  "key": "2d",
+                  "label": "d",
+                  "text": "Miếng xốp nhấp nhô khi sóng truyền đến chứng tỏ sóng mang năng lượng.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 2",
+              "context": "Khi nói về năng lượng của một vật dao động điều hòa, phát biểu nào sau đây là đúng hay sai?",
+              "explanation": "a) Sai (thế năng bằng 0 ở VTCB). b) Đúng. c) Đúng. d) Sai (biến thiên với tần số gấp đôi 2f).",
+              "items": [
+                {
+                  "key": "3a",
+                  "label": "a",
+                  "text": "Thế năng của vật đạt cực đại khi vật ở vị trí cân bằng",
+                  "answer": false
+                },
+                {
+                  "key": "3b",
+                  "label": "b",
+                  "text": "Động năng của vật đạt cực đại khi vật ở vị trí cân bằng",
+                  "answer": true
+                },
+                {
+                  "key": "3c",
+                  "label": "c",
+                  "text": "Cứ mỗi chu kì dao động của vật, có bốn thời điểm thế năng bằng động năng",
+                  "answer": true
+                },
+                {
+                  "key": "3d",
+                  "label": "d",
+                  "text": "Thế năng và động năng của vật biến thiên cùng tần số với tần số của li độ",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 2",
+              "context": "Cho thang sóng điện từ (từ tia gamma, tia X, tử ngoại, ánh sáng nhìn thấy, hồng ngoại, vi ba, sóng vô tuyến). Phát biểu nào đúng, phát biểu nào sai?",
+              "explanation": "a) Sai (sóng điện từ là sóng ngang). b) Đúng. c) Đúng. d) Sai (λ = c/f = 1 m thuộc vùng sóng cực ngắn / vi ba).",
+              "items": [
+                {
+                  "key": "4a",
+                  "label": "a",
+                  "text": "Sóng điện từ là sóng dọc.",
+                  "answer": false
+                },
+                {
+                  "key": "4b",
+                  "label": "b",
+                  "text": "Sóng dài được dùng trong việc truyền thông tin trong nước.",
+                  "answer": true
+                },
+                {
+                  "key": "4c",
+                  "label": "c",
+                  "text": "Sóng của đài truyền hình là sóng điện từ.",
+                  "answer": true
+                },
+                {
+                  "key": "4d",
+                  "label": "d",
+                  "text": "Sóng điện từ có tần số f = 300 MHz thuộc loại sóng ngắn.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 5,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 3",
+              "context": "Một nhóm học sinh thực hiện thí nghiệm khảo sát dao động tắt dần của con lắc lò xo trong các môi trường khác nhau: Bước 1: Xác định VTCB O. Bước 2: Thả nhẹ trong không khí (dao động ~40 chu kì). Bước 3: Nhúng trong nước (3 chu kì). Bước 4: Thay bằng dầu nhớt đặc (vật từ từ về O không dao động qua lại).",
+              "explanation": "a) Đúng: Có lực cản của không khí. b) Sai: Lực cản và độ nhớt càng lớn thì biên độ giảm càng nhanh. c) Đúng: Cơ năng chuyển hóa thành nội năng. d) Đúng: Lực cản quá lớn gây tắt dần tới hạn/quá tắt dần.",
+              "items": [
+                {
+                  "key": "5a",
+                  "label": "a",
+                  "text": "Dao động của con lắc lò xo trong không khí ở Bước 2 là dao động tắt dần do có lực cản của không khí.",
+                  "answer": true
+                },
+                {
+                  "key": "5b",
+                  "label": "b",
+                  "text": "Tốc độ giảm biên độ của con lắc không phụ thuộc vào độ nhớt và lực cản của môi trường.",
+                  "answer": false
+                },
+                {
+                  "key": "5c",
+                  "label": "c",
+                  "text": "Trong quá trình dao động ở Bước 2 và Bước 3, cơ năng của con lắc giảm dần và chuyển hóa thành nội năng (nhiệt năng) của môi trường và vật.",
+                  "answer": true
+                },
+                {
+                  "key": "5d",
+                  "label": "d",
+                  "text": "Hiện tượng ở Bước 4 cho thấy khi lực cản môi trường quá lớn thì vật không thể thực hiện dao động điều hòa hay dao động tắt dần quanh vị trí cân bằng.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 6,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 3",
+              "context": "Một loa phát âm thanh (coi như nguồn điểm) đặt trong không khí phát ra sóng âm hình cầu có tần số không đổi f (Hz). Tốc độ truyền âm trong không khí là v (m/s). Một người đứng cách loa một khoảng r để nghe âm thanh.",
+              "explanation": "a) Sai: Sóng âm trong không khí là sóng dọc. b) Đúng: λ = v/f. c) Đúng: I tỉ lệ nghịch với r². d) Sai: Phần tử khí chỉ dao động tại chỗ quanh VTCB.",
+              "items": [
+                {
+                  "key": "6a",
+                  "label": "a",
+                  "text": "Sóng âm do loa phát ra truyền trong không khí là sóng ngang.",
+                  "answer": false
+                },
+                {
+                  "key": "6b",
+                  "label": "b",
+                  "text": "Bước sóng của âm thanh này trong không khí là λ = v/f (đơn vị m).",
+                  "answer": true
+                },
+                {
+                  "key": "6c",
+                  "label": "c",
+                  "text": "Khi người nghe di chuyển ra xa loa hơn thì cường độ âm tại vị trí người nghe giảm đi.",
+                  "answer": true
+                },
+                {
+                  "key": "6d",
+                  "label": "d",
+                  "text": "Khi sóng âm truyền đi, các phân tử không khí bị cuốn theo dòng sóng di chuyển từ loa đến tai người nghe.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 7,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 4",
+              "context": "Khi khảo sát dao động điều hòa lý tưởng của một vật nhỏ quanh vị trí cân bằng O trên một quỹ đạo thẳng cố định, các đại lượng đặc trưng cho chuyển động và năng lượng của vật có mối liên hệ chặt chẽ với nhau theo thời gian. Xét tính đúng/sai của các phát biểu sau:",
+              "explanation": "a) Đúng (L = 2A). b) Đúng (tại VTCB |v|max, a = 0). c) Đúng (v và a cùng dấu thì chuyển động nhanh dần). d) Sai (cơ năng W tỉ lệ với A², tăng A gấp đôi thì W tăng gấp 4).",
+              "items": [
+                {
+                  "key": "7a",
+                  "label": "a",
+                  "text": "Quỹ đạo chuyển động của vật là một đoạn thẳng có chiều dài bằng hai lần biên độ dao động, với vị trí cân bằng nằm tại trung điểm của đoạn thẳng đó.",
+                  "answer": true
+                },
+                {
+                  "key": "7b",
+                  "label": "b",
+                  "text": "Tại thời điểm vật đi qua vị trí cân bằng, tốc độ của vật đạt giá trị cực đại còn độ lớn gia tốc của vật bằng không.",
+                  "answer": true
+                },
+                {
+                  "key": "7c",
+                  "label": "c",
+                  "text": "Trong mỗi chu kì dao động, khi vật chuyển động theo chiều từ biên âm về vị trí cân bằng thì giá trị của vận tốc và gia tốc cùng dấu, làm cho chuyển động của vật là chuyển động nhanh dần.",
+                  "answer": true
+                },
+                {
+                  "key": "7d",
+                  "label": "d",
+                  "text": "Nếu giữ nguyên tần số dao động nhưng tăng biên độ dao động lên gấp đôi thì cơ năng của vật tăng gấp đôi",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 8,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Bài 4",
+              "context": "Khi một nguồn dao động tạo ra sóng cơ lan truyền trên một môi trường đàn hồi đồng tính, các phần tử của môi trường dao động xung quanh vị trí cân bằng của mình và truyền trạng thái dao động cùng năng lượng đi theo phương truyền sóng mà không kéo theo vật chất đi dọc theo sóng. Xét tính đúng/sai của các nhận định sau:",
+              "explanation": "a) Đúng. b) Đúng. c) Sai (phần tử môi trường chỉ dao động tại chỗ quanh VTCB). d) Đúng.",
+              "items": [
+                {
+                  "key": "8a",
+                  "label": "a",
+                  "text": "Sóng ngang là sóng trong đó các phần tử của môi trường dao động theo phương vuông góc với phương truyền sóng, thường truyền được trên bề mặt chất lỏng và trong chất rắn.",
+                  "answer": true
+                },
+                {
+                  "key": "8b",
+                  "label": "b",
+                  "text": "Bước sóng là khoảng cách giữa hai điểm gần nhau nhất trên cùng một phương truyền sóng dao động cùng pha với nhau.",
+                  "answer": true
+                },
+                {
+                  "key": "8c",
+                  "label": "c",
+                  "text": "Khi sóng cơ truyền qua một môi trường đàn hồi, các phần tử môi trường được truyền đi xa dần theo phương truyền sóng cùng với sự lan truyền của năng lượng sóng.",
+                  "answer": false
+                },
+                {
+                  "key": "8d",
+                  "label": "d",
+                  "text": "Sóng dọc có thể truyền được trong cả chất rắn, chất lỏng và chất khí, còn sóng ngang chỉ truyền được trong chất rắn và trên bề mặt chất lỏng chứ không truyền được trong lòng chất lỏng và chất khí.",
+                  "answer": true
+                }
+              ]
+            }
+          ],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
