@@ -567,8 +567,13 @@
       
       function validateShortAnswerChars(raw) {
         const str = String(raw || '');
+        if (str.length > 4) {
+          return { ok: false, reason: 'Chỉ được nhập tối đa 4 ô (tính cả dấu "-" và ","). Vui lòng nhập lại.' };
+        }
+
         let digitsCount = 0;
         let commaCount = 0;
+        let minusCount = 0;
 
         for (let i = 0; i < str.length; i++) {
           const ch = str[i];
@@ -578,8 +583,9 @@
               return { ok: false, reason: 'Chỉ được nhập tối đa 4 chữ số. Vui lòng nhập lại.' };
             }
           } else if (ch === '-') {
-            if (i !== 0) {
-              return { ok: false, reason: 'Dấu "-" chỉ được nhập ở ô thứ 1. Vui lòng nhập lại.' };
+            minusCount++;
+            if (i !== 0 || minusCount > 1) {
+              return { ok: false, reason: 'Dấu "-" chỉ được nhập 1 lần ở ô thứ 1. Vui lòng nhập lại.' };
             }
           } else if (ch === ',') {
             commaCount++;
@@ -587,12 +593,13 @@
               return { ok: false, reason: 'Dấu "," chỉ được nhập 1 lần ở ô 2 hoặc ô 3. Vui lòng nhập lại.' };
             }
           } else {
-            return { ok: false, reason: 'Chỉ cho phép số, dấu "-" (ô 1) và dấu "," (ô 2 hoặc 3). Vui lòng nhập lại.' };
+            return { ok: false, reason: 'Chỉ cho phép số, dấu "-" (ô 1) và dấu "," (ô 2 hoặc ô 3). Vui lòng nhập lại.' };
           }
         }
 
         return { ok: true, chars: str.split('') };
       }
+
 
       function focusShortAnswerInput(saId) {
         activeSAId = saId;
