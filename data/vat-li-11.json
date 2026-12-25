@@ -904,7 +904,7 @@
         {
           "id": "custom-physics-1798106909878",
           "title": "Ôn kiểm tra bù",
-          "subtitle": "Ôn tập Vật lí 11 — Gộp Bài 8, 9, 11, 12 (Trắc nghiệm, đã bỏ câu chứa ký hiệu)",
+          "subtitle": "Ôn tập Vật lí 11 — Gộp Bài 8, 9, 11, 12 (60 TN • 35 Bài tập/Tự luận)",
           "isCustom": true,
           "mcQuestions": [
             {
@@ -1689,7 +1689,218 @@
             }
           ],
           "tfGroups": [],
-          "essays": []
+          "essays": [
+            {
+              "id": "e1",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "BÀI 8: MÔ TẢ SÓNG",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e2",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 11: Một người ngồi ở bờ biển quan sát thấy khoảng cách giữa hai ngọn sóng liên tiếp bằng 10 m. Ngoài ra người đó đếm được 20 ngọn sóng đi qua trước mặt trong 76 s. a. Tính chu kỳ dao động của nước biển. b. Tính vận tốc truyền của nước biển.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e3",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 12: Một người quan sát sóng trên mặt hồ thấy khoảng cách giữa hai ngọn sóng liên tiếp bằng 2 m và có 6 ngọn sóng truyền qua trước mặt trong 8 s. a. Tính bước sóng. b. Tìm chu kì dao động. c. Tính tốc độ truyền sóng.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e4",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 13: Một sóng cơ lan truyền với tần số ƒ = 500 Hz, biên độ A = 0,25 mm. Sóng lan truyền với bước sóng  λ = 70 cm. a. Tính tốc độ truyền sóng. b. Tính tốc độ dao động cực đại của các phần tử vật chất môi trường.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e5",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 14: Một sóng cơ học có tần số 45 Hz lan truyền với tốc độ 360 cm/s. Tính a. khoảng cách gần nhất giữa hai điểm trên phương truyền sóng dao động cùng pha. b. khoảng cách gần nhất giữa hai điểm trên phương truyền sóng dao động ngược pha. c. khoảng cách gần nhất giữa hai điểm trên phương truyền sóng dao động vuông pha.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e6",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 1: Trên mặt hồ yên lặng, một người làm cho con thuyền dao động tạo ra sóng trên mặt nước. Thuyên thực hiện được 24 dao động trong 40 s, mỗi dao động tạo ra một ngọn sóng cao 12 cm so với mặt hồ yên lặng và ngọn sóng tới bờ cách thuyền 10 m sau 5 s. Với số liệu này, hãy xác định: a. Chu kì dao động của thuyên. b. Tốc độ lan truyền của sóng. c. Bước sóng. d. Biên độ sóng.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e7",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 2: Một sóng cơ học truyền theo phương Ox có phương trình sóng u = 10cos(800t – 20d) cm, trong đó tọa độ d tính bằng mét (m), thời gian t tính bằng giây. Tốc độ truyền sóng trong môi trường là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e8",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e9",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 8: Một loa phát thanh có công suất 1 W phát sóng cầu ra không gian. Tại điểm cách loa 1 m thì cường độ âm bằng bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e10",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 9: Một người đứng gần chân núi hét to thì sau 1 s người đó nghe thấy tiếng vọng lại từ phía núi. Biết vận tốc sóng âm trong không khí bằng 340 m/s. Khoảng cách từ nơi người đó đứng đến chân núi bằng bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e11",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu10: Một sóng âm có tần số xác định truyền trong không khí và trong nước với vận tốc lần lượt là 330 m/s và 1452 m/s. Khi sóng âm đó truyền từ nước ra không khí thì bước sóng của nó sẽ tăng hay giảm bao nhiêu lần?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e12",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 11: Thả một hòn đá từ miệng của một cái giếng cạn có độ sâu h thì sau đó 2,28 s nghe thấy tiếng đá chạm đáy giếng. Biết tốc độ truyền âm trong không khí là 300 m/s và g = 10 m/s2. Độ sâu của giếng là bao nhiêu mét?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e13",
+              "lessonCode": "BÀI 8+9 LÝ 11",
+              "prompt": "Câu 12: Một cơn động đất phát đồng thời hai sóng trong đất: sóng ngang  và sóng dọc . Biết rằng vận tốc của sóng S là và của sóng P là  Một máy địa chấn ghi được cả sóng S và sóng P cho thấy rằng sóng S đến sớm hơn sóng P là 4 phút. Tâm động đất ở cách máy ghi là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e14",
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "prompt": "Câu 11: Một sóng điện từ có tần số  thì có chu kì là bao nhiêu giây?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e15",
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "prompt": "Câu 12: Một sóng điện từ có tần số  truyền với tốc độ có bước sóng là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e16",
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "prompt": "Câu 13: Sóng điện từ có tần số  truyền trong chân không với bước sóng là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e17",
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "prompt": "Câu 14: Vào thời điểm năm 2022, điện thoại di động ở Việt Nam sử dụng sóng điện từ có tần số trong khoảng từ 850 MHz đến 2 600 MHz. Tính bước sóng của sóng điện từ tương ứng với dải tần số này. Mắt chúng ta có thể thấy được các sóng này không? Vì sao?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e18",
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "prompt": "Câu 21: Trong thí nghiệm giao thoa sóng nước, tốc độ truyền sóng trên mặt nước là 50 cm/s, cần rung có tần số 40 Hz. Tính khoảng cách giữa hai điểm cực đại giao thoa cạnh nhau trên đoạn thẳng S1S2.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e19",
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "prompt": "Câu 22: Trong thí nghiệm giao thoa Young, nguồn sóng có bước sóng là  khoảng cách giữa hai khe hẹp là 1,5 mm, khoảng cách giữa hai khe đến màn là 3 m. a. Tìm khoảng vân i. b. Tìm khoảng cách giữa vân sáng và vân tối kề nhau. c. Tìm khoảng cách giữa hai vân sáng bậc 3.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e20",
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "prompt": "Câu 23: Trong thí nghiệm Young về giao thoa ánh sáng với ánh sáng đơn sắc. Biết khoảng cách giữa hai khe hẹp là 1,2 mm và khoảng cách từ mặt phẳng chứa hai khe hẹp đến màn quan sát là 0,9 m. Quan sát được hệ vân giao thoa trên màn với khoảng cách giữa 9 vân sáng liên tiếp là 3,6 mm. Bước sóng của ánh sáng dùng trong thí nghiệm là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e21",
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "prompt": "Câu 24: Trong thí nghiệm Young về giao thoa với ánh sáng đơn sắc, khoảng cách giữa hai khe là 1 mm, khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là 2 m và khoảng vân là i = 0,8 mm. Cho a. Tìm bước sóng ánh sáng làm thí nghiệm. b. Tần số ánh sáng đơn sắc dùng trong thí nghiệm là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e22",
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "prompt": "Câu 25: Trong thí nghiệm Young về giao thoa ánh sáng, hai khe hẹp cách nhau một khoảng 0,5 mm, khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là 1,5 m Hai khe được chiếu bằng bức xạ có bước sóng  Trên màn thu được hình ảnh giao thoa. Tại điểm  trên màn cách vân sáng trung tâm (chính giữa) một khoảng 5,4 mm có vân sáng bậc (thứ) mấy?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e23",
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "prompt": "Câu 11: Trên một sợi dây đàn hồi dài 1,8 m, hai đầu cố định, đang có sóng dừng với 6 bụng sóng. Biết sóng truyền trên dây có tần số 100 Hz. Tốc độ truyền sóng trên dây là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e24",
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "prompt": "Câu 12: Trên một sợi dây đàn hồi dài 1m, hai đầu cố định, đang có sóng dừng với 5 nút sóng (kể cả hai đầu dây). Bước sóng của sóng truyền trên dây là bao nhiêu mét?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e25",
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "prompt": "Câu 13: Một sợi dây AB căng ngang, đầu B cố định, đầu A gắn với một nhánh của âm thoa dao động điều hòa với tần số 25 Hz. Trên dây AB có một sóng dừng ổn định, A được coi là nút sóng. Tốc độ truyền sóng trên dây là 1,2 m/s. Tổng số bụng sóng và nút sóng trên dây là 27. Chiều dài của dây bằng bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e26",
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "prompt": "Câu 24: Trên một sợi dây đàn hồi dài 1,2 m, hai đầu cố định, đang có sóng dừng. Biết sóng truyền trên dây có tần số 100 Hz và tốc độ 80 m/s. Số bụng sóng trên dây là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e27",
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "prompt": "Câu 25: Một sợi dây AB dài 100 cm căng ngang, đầu B cố định, đầu A gắn với một nhánh của âm thoa dao động điều hòa với tần số 40 Hz. Trên dây AB có một sóng dừng ổn định, A được coi là nút sóng. Tốc độ truyền sóng trên dây là 20 m/s. a. Tìm số bụng sóng.    b. Tìm số nút sóng.     c. Tìm tổng số bụng và nút sóng.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e28",
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "prompt": "Câu 26: Quan sát sóng dừng trên sợi dây AB, đầu A dao động điều hòa theo phương vuông góc với sợi dây (coi A là nút). Với đầu B tự do và tần số dao động của đầu A là 22 Hz thì trên dây có 6 nút. Nếu đầu B cố định và coi tốc độ truyền sóng trên dây như cũ, để vẫn có 6 nút thì tần số dao động của đầu A phải bằng bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e29",
+              "lessonCode": "BÀI TẬP VỀ SÓNG",
+              "prompt": "Bài 1: Một dây đàn hồi dài 0,6 m hai đầu cố định dao động với một bụng sóng. Tính bước sóng λ của sóng trên dây. Nếu dây dao động với 3 bụng sóng thì bước sóng là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e30",
+              "lessonCode": "BÀI TẬP VỀ SÓNG",
+              "prompt": "Bài 2: Trên sợi dây đàn hồi, có chiều dài L = 1,2 m người ta tạo ra sóng dừng có hình dạng được mô tả ở Hình 13.6. Biết tần số rung của sợi dây là f = 13,3 Hz. Xác định tốc độ truyền sóng trên dây.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e31",
+              "lessonCode": "BÀI TẬP VỀ SÓNG",
+              "prompt": "2/: Một sóng âm có tần số 192 Hz và truyền đi được quãng đường 91,4 m trong 0,27 s. Hãy tính:     a) Tốc độ truyền sóng.               b) Bước sóng. c) Nếu tần số sóng là 442 Hz thì bước sóng và chu kì là bao nhiêu?",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e32",
+              "lessonCode": "BÀI TẬP VỀ SÓNG",
+              "prompt": "Bài 3: Trong thí nghiệm Hình 8.1, cần rung dao động với tần số 50 Hz. Người ta đo được bán kính của 2 gọn sóng hình tròn liên tiểp lần lượt bằng: 12,4 cm và 14,3 cm. Tính tốc độ truyền sóng.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e33",
+              "lessonCode": "BÀI TẬP VỀ SÓNG",
+              "prompt": "Bài 4: Trong một thí nghiệm về giao thoa ánh sáng với hai khe Y-âng, khoảng cách giữa hẹp là hẹp là a = 2 mm, khoảng cách giữa mặt phẳng chứa hai khe với màn quan sát là D =1,2 m. Khe sáng hẹp phát đồng thời hai bức xạ đơn sắc màu đỏ λ1 = 0,66 μm và màu lục λ2 = 0,55 μm. Tính khoảng vân của hai ánh sáng màu đỏ và màu lục. Tính khoảng cách ngắn nhất giữa hai vân sáng cìuig màu với vân sáng trung tâm.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e34",
+              "lessonCode": "BÀI TẬP VỀ SÓNG",
+              "prompt": "Bài 5: Một sóng hình sin được mô tả như Hình 14.2. a) Xác định bước sóng của sóng. b) Nếu chu kì của sóng là 1 s thì tần số và tốc độ truyền sóng bằng bao nhiêu? c) Bước sóng sẽ bằng bao nhiêu nếu tân số tăng lên 5 Hz và tốc độ truyền sóng không đổi? Vẽ đồ thị (u - x) trong trường họp này và đánh dấu rõ bước sóng trên đồ thị.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            },
+            {
+              "id": "e35",
+              "lessonCode": "BÀI TẬP VỀ SÓNG",
+              "prompt": "Bài 6: Trong một thí nghiệm Y-âng về giao thoa ánh sáng, hai khe được chiếu bằng ánh sáng đon sắc. Khoảng cách giữa hai khe là 0,6 mm. Khoảng vân trên màn quan sát đo được là 1 mm. Tử vị trí ban đâu, nếu tịnh tiến màn quan sát một đoạn 25 cm lại gần mặt phẳng chứa hai khe thì khoảng vân mới trên màn là 0,8 mm. Tính bước sóng của ánh sáng dùng trong thí nghiệm.",
+              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
+            }
+          ]
         }
       ],
       "hiddenModuleIds": [
