@@ -2562,6 +2562,46 @@
             }
           ],
           "essays": []
+        },
+        {
+          "id": "custom-informatics-1798192162398",
+          "title": "Ôn tự luận cuối kì 1",
+          "subtitle": "Tin học 11 — Ôn tập Tự luận (5 câu)",
+          "isCustom": true,
+          "mcQuestions": [],
+          "tfGroups": [],
+          "essays": [
+            {
+              "id": "e1",
+              "lessonCode": "Bài 1",
+              "prompt": "Nhận biết và phòng tránh một số dạng lừa đảo trên không gian số",
+              "guide": "Cần tỉnh táo và bình tĩnh ứng xử linh hoạt theo ba nguyên tắc mang tính định hướng chung: Hãy chậm lại; Kiểm tra ngay; Dừng lại, không gửi để nhận biết và phòng tránh lừa đảo trên không gian số."
+            },
+            {
+              "id": "e2",
+              "lessonCode": "Bài 2",
+              "prompt": "Thu thập dữ liệu tự động",
+              "guide": "Quản lí là hoạt động rất phổ biến. Mục đích chính của quản lí là xử lí thông tin để đưa ra các quyết định. Vì vậy việc thu thập, lưu trữ dữ liệu có ý nghĩa quan trọng hàng đầu. Việc thu thập dữ liệu tự động mang lại nhiều lợi ích, không chỉ giảm bớt công sức thu thập mà còn cung cấp một khối lượng dữ liệu lớn giúp nâng cao hiệu quả của việc ra các quyết định cần thiết."
+            },
+            {
+              "id": "e3",
+              "lessonCode": "Bài 3",
+              "prompt": "Yêu cầu tổ chức lưu trữ dữ liệu một cách khoa học",
+              "guide": "Dữ liệu cần được tổ chức lưu trữ một cách độc lập với việc xây dựng phát triển phần mềm, đảm bảo dễ dàng chia sẻ, dễ dàng bảo trì phát triển, đồng thời đảm bảo hạn chế tối đa việc dữ liệu lặp lại, gây dư thừa dữ liệu và hỗ trợ đảm bảo tính nhất quán dữ liệu."
+            },
+            {
+              "id": "e4",
+              "lessonCode": "Bài 4",
+              "prompt": "Khái niệm CSDL. Một số thuốc tính của CSDL",
+              "guide": "CSDL là một tập hợp dữ liệu có liên quan với nhau, được lưu trữ một cách có tổ chức trong hệ thống máy tính. Một số thuộc tính cơ bản của CSDL bao gồm: tính cấu trúc; tính không dư thừa; tính độc lập; tính toàn vẹn; tính nhất quán; tính bảo mật và an toàn."
+            },
+            {
+              "id": "e5",
+              "lessonCode": "Bài 5",
+              "prompt": "Khái niệm hệ quản trị CSDL",
+              "guide": "Hệ QTCSDL là phần mềm cung cấp phương thức để lưu trữ, cập nhật và truy xuất dữ liệu của CSDL, bảo mật và an toàn dữ liệu. Hệ QTCSDL cũng cung cấp giao diện lập trình ứng dụng cho các nhà phát triển ứng dụng và người dùng."
+            }
+          ]
         }
       ],
       "hiddenModuleIds": [
