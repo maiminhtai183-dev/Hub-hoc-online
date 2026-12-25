@@ -904,7 +904,7 @@
         {
           "id": "custom-physics-1798106909878",
           "title": "Ôn kiểm tra bù",
-          "subtitle": "Ôn tập Vật lí 11 — Gộp Bài 8, 9, 11, 12 (60 TN • 35 Bài tập/Tự luận)",
+          "subtitle": "Ôn tập Vật lí 11 — Gộp Bài 8, 9, 11, 12 (109 câu trắc nghiệm)",
           "isCustom": true,
           "mcQuestions": [
             {
@@ -1686,221 +1686,647 @@
                 "12."
               ],
               "answer": 2
+            },
+            {
+              "id": 61,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Khi một sóng cơ truyền từ không khí vào nước thì đại lượng không đổi là",
+              "options": [
+                "tần số sóng.",
+                "tốc độ truyền sóng.",
+                "biên độ của sóng.",
+                "bước sóng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 62,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Trong sóng cơ, sóng dọc truyền được trong các môi trường",
+              "options": [
+                "rắn, lỏng và chân không.",
+                "rắn, lỏng, khí.",
+                "rắn, khí và chân không.",
+                "lỏng, khí và chân không."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 63,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Khi nói về sự truyền sóng cơ trong một môi trường, phát biểu nào sau đây đúng?",
+              "options": [
+                "Những phần tử của môi trường trên cùng một hướng truyền sóng và cách nhau một số nguyên lần bước sóng thì dao động cùng pha.",
+                "Hai phần tử của môi trường cách nhau một nửa bước sóng thì dao động ngược pha.",
+                "Những phần tử của môi trường cách nhau một số nguyên lần bước sóng thì dao động cùng pha.",
+                "Hai phần tử của môi trường cách nhau một phần tư bước sóng thì dao động lệch pha nhau 90°."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 64,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Một sóng cơ có tần số f, truyền trên dây đàn hồi với tốc độ truyền sóng v và bước sóng λ. Hệ thức đúng là",
+              "options": [
+                "v = λ/f.",
+                "v = f/λ.",
+                "v = λf.",
+                "v = 2πfλ."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 65,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Chọn câu sai. Bước sóng λ của sóng cơ học là",
+              "options": [
+                "quãng đường sóng truyền đi trong thời gian 1 chu kỳ sóng.",
+                "khoảng cách ngắn nhất giữa hai điểm dao động cùng pha trên phương truyền sóng.",
+                "quãng đường sóng truyền đi trong thời gian 1 giây.",
+                "hai lần khoảng cách ngắn nhất giữa hai điểm trên phương truyền sóng dao động ngược pha."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 66,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Sóng cơ học là quá trình (I) truyền pha. (II) truyền năng lượng. (III) truyền vật chất. (IV) truyền pha dao động.",
+              "options": [
+                "(I), (II) và (IV).",
+                "(I), (II) và (III).",
+                "(I), (III) và (IV).",
+                "(II), (III) và (IV)."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 67,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Gọi v_r, v_l, v_k lần lượt là vận tốc truyền sóng cơ trong các môi trường rắn, lỏng, khí. Kết luận đúng là",
+              "options": [
+                "v_r < v_l < v_k.",
+                "v_r < v_k < v_l.",
+                "v_r > v_l > v_k.",
+                "v_r > v_k > v_l."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 68,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Một sóng cơ truyền dọc theo trục Ox có phương trình u = Acos(20πt - πx) (cm), với t tính bằng s. Tần số của sóng này bằng",
+              "options": [
+                "15 Hz.",
+                "10 Hz.",
+                "5 Hz.",
+                "20 Hz."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 69,
+              "points": 0.25,
+              "lessonCode": "BÀI 8: MÔ TẢ SÓNG",
+              "question": "Một sóng cơ truyền dọc theo trục Ox với phương trình u = 2cos(40πt - 2πx) (mm). Biên độ của sóng này là",
+              "options": [
+                "2 mm.",
+                "4 mm.",
+                "π mm.",
+                "40π mm."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 70,
+              "points": 0.25,
+              "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
+              "question": "Sóng ngang truyền được trong",
+              "options": [
+                "rắn, lỏng, khí.",
+                "rắn và khí.",
+                "rắn và lỏng.",
+                "chất rắn và bề mặt chất lỏng."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 71,
+              "points": 0.25,
+              "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
+              "question": "Sóng dọc truyền được trong các chất",
+              "options": [
+                "rắn, lỏng và khí.",
+                "rắn và khí.",
+                "rắn và lỏng.",
+                "lỏng và khí."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 72,
+              "points": 0.25,
+              "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
+              "question": "Sóng ngang không truyền được trong các chất",
+              "options": [
+                "rắn, lỏng và khí.",
+                "rắn và khí.",
+                "rắn và lỏng.",
+                "lỏng và khí."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 73,
+              "points": 0.25,
+              "lessonCode": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
+              "question": "Để phân loại sóng ngang và sóng dọc người ta dựa vào",
+              "options": [
+                "phương dao động và phương truyền sóng.",
+                "năng lượng sóng và tốc độ truyền sóng.",
+                "phương truyền sóng và tần số sóng.",
+                "tốc độ truyền sóng và bước sóng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 74,
+              "points": 0.25,
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "question": "Sóng điện từ",
+              "options": [
+                "luôn là sóng ngang.",
+                "luôn là sóng dọc.",
+                "sóng dọc hoặc ngang.",
+                "sóng dừng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 75,
+              "points": 0.25,
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "question": "Điểm chung của sóng mặt nước và sóng vô tuyến là",
+              "options": [
+                "sóng ngang.",
+                "sóng dọc.",
+                "nhìn thấy được.",
+                "tốc độ như nhau."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 76,
+              "points": 0.25,
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "question": "Đặc điểm nào trong số các đặc điểm dưới đây không phải là đặc điểm chung của sóng cơ và sóng điện từ?",
+              "options": [
+                "Mang năng lượng.",
+                "Là sóng ngang.",
+                "Bị nhiễu xạ khi gặp vật cản.",
+                "Truyền được trong chân không."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 77,
+              "points": 0.25,
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "question": "Sóng điện từ có tần số 10 MHz truyền với tốc độ 3·10⁸ m/s có bước sóng là",
+              "options": [
+                "3 m.",
+                "6 m.",
+                "60 m.",
+                "30 m."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 78,
+              "points": 0.25,
+              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
+              "question": "Tác dụng nổi bật của tia hồng ngoại là",
+              "options": [
+                "i-ôn hóa không khí.",
+                "tác dụng nhiệt.",
+                "làm phát quang một số chất.",
+                "tất cả các tác dụng trên."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 79,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Giao thoa ở mặt nước với hai nguồn sóng kết hợp đặt tại A và B dao động điều hòa cùng pha theo phương thẳng đứng. Sóng truyền ở mặt nước có bước sóng λ. Cực tiểu giao thoa nằm tại những điểm có hiệu đường đi của hai sóng từ hai nguồn tới đó bằng",
+              "options": [
+                "2kλ với k = 0, ±1, ±2, ...",
+                "(2k + 1)λ với k = 0, ±1, ±2, ...",
+                "kλ với k = 0, ±1, ±2, ...",
+                "(k + 0,5)λ với k = 0, ±1, ±2, ..."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 80,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Ở mặt nước có hai nguồn sóng dao động theo phương vuông góc với mặt nước, có cùng phương trình u = Acosωt. Trong miền gặp nhau của hai sóng, những điểm mà ở đó các phần tử nước dao động với biên độ cực đại sẽ có hiệu đường đi của sóng từ hai nguồn đến đó bằng",
+              "options": [
+                "một số lẻ lần nửa bước sóng.",
+                "một số nguyên lần bước sóng.",
+                "một số nguyên lần nửa bước sóng.",
+                "một số lẻ lần bước sóng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 81,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Cho 2 nguồn sóng dao động cùng pha, cùng biên độ a đặt tại hai điểm A và B. Biên độ của sóng tổng hợp tại trung điểm của AB bằng",
+              "options": [
+                "2a.",
+                "a.",
+                "0,5a.",
+                "0."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 82,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong sự giao thoa sóng trên mặt nước của hai nguồn kết hợp, cùng pha, những điểm dao động với biên độ cực đại có hiệu khoảng cách từ đó tới các nguồn với k = 0, ±1, ±2, … có giá trị là",
+              "options": [
+                "d₂ - d₁ = kλ.",
+                "d₂ - d₁ = (k + 1/2)λ.",
+                "d₂ - d₁ = 2kλ.",
+                "d₂ - d₁ = kλ/2."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 83,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Gọi i là khoảng vân, khoảng cách từ vân chính giữa đến vân tối thứ 2 là",
+              "options": [
+                "1,5i.",
+                "i.",
+                "2i.",
+                "2,5i."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 84,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Hiện tượng giao thoa chứng tỏ rằng",
+              "options": [
+                "ánh sáng có bản chất sóng.",
+                "ánh sáng là sóng điện từ.",
+                "ánh sáng có thể bị tán sắc.",
+                "ánh sáng là sóng ngang."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 85,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong thí nghiệm giao thoa khe Young, khoảng cách giữa hai vân sáng cạnh nhau là",
+              "options": [
+                "λ/(aD).",
+                "λa/D.",
+                "λD/a.",
+                "ax/D."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 86,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Để đo bước sóng của ánh sáng người ta dùng thí nghiệm",
+              "options": [
+                "tổng hợp ánh sáng trắng.",
+                "về ánh sáng đơn sắc.",
+                "tán sắc của Niutơn.",
+                "giao thoa với khe Young."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 87,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Hiện tượng giao thoa ánh sáng chỉ quan sát được khi hai nguồn ánh sáng là hai nguồn",
+              "options": [
+                "cùng cường độ.",
+                "đơn sắc.",
+                "kết hợp.",
+                "cùng màu sắc."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 88,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong thí nghiệm Young, vân sáng bậc nhất xuất hiện ở trên màn tại các vị trí mà hiệu đường đi của ánh sáng từ hai nguồn đến các vị trí đó bằng",
+              "options": [
+                "λ.",
+                "λ/4.",
+                "λ/2.",
+                "2λ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 89,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Công thức dùng để xác định vị trí vân sáng ở trên màn là",
+              "options": [
+                "x = 2kλD/a.",
+                "x = (k + 1)λD/a.",
+                "x = (2k + 1)Dλ.",
+                "x = kλD/a."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 90,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong quá trình giao thoa sóng, dao động tổng hợp tại M chính là sự tổng hợp các sóng thành phần. Gọi Δφ là độ lệch pha của hai sóng thành phần tại M, với k = 0, ±1, ±2... Biên độ dao động tại M đạt cực đại khi",
+              "options": [
+                "Δφ = (2k + 1)π/2.",
+                "Δφ = 2kπ.",
+                "Δφ = (2k + 1)π/4.",
+                "Δφ = (2k + 1)π."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 91,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong quá trình giao thoa sóng. Gọi Δφ là độ lệch pha của hai sóng thành phần tại cùng một điểm M. Li độ dao động tổng hợp tại M trong miền giao thoa đạt giá trị nhỏ nhất khi",
+              "options": [
+                "Δφ = (2k + 1)π.",
+                "Δφ = (2k + 1)π/2.",
+                "Δφ = 2kπ.",
+                "Δφ = (2k + 1)λ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 92,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong hiện tượng giao thoa sóng trên bề mặt chất lỏng với hai nguồn cùng pha, phần tử chất lỏng dao động với biên độ cực tiểu khi hiệu khoảng cách từ phần tử đó đến hai nguồn sóng bằng",
+              "options": [
+                "số bán nguyên lần bước sóng.",
+                "số nguyên lần bước sóng.",
+                "số nguyên lần nửa bước sóng.",
+                "số bán nguyên lần nửa bước sóng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 93,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Thực hiện thí nghiệm giao thoa trên mặt nước: A và B là hai nguồn kết hợp có phương trình sóng tại A, B là u_A = u_B = asinωt thì quỹ tích những điểm dao động với biên độ cực đại bằng 2a là",
+              "options": [
+                "họ các đường hyperbol có tiêu điểm AB.",
+                "họ các đường hyperbol nhận A, B làm tiêu điểm và bao gồm cả đường trung trực của AB.",
+                "họ các đường hyperbol nhận A, B làm tiêu điểm.",
+                "đường trung trực của AB."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 94,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong hiện tượng giao thoa sóng trên mặt nước, khoảng cách giữa điểm cực đại và cực tiểu liên tiếp trên đường nối hai tâm sóng bằng",
+              "options": [
+                "hai lần bước sóng.",
+                "một nửa bước sóng.",
+                "một bước sóng.",
+                "một phần tư bước sóng."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 95,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong hiện tượng giao thoa sóng trên mặt nước, khoảng cách giữa hai cực đại liên tiếp nằm trên đường nối tâm hai sóng có độ dài là",
+              "options": [
+                "hai lần bước sóng.",
+                "một bước sóng.",
+                "một nửa bước sóng.",
+                "một phần tư bước sóng."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 96,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong thí nghiệm Young, vân tối thứ hai xuất hiện ở trên màn tại các vị trí mà hiệu đường đi của ánh sáng từ hai nguồn đến các vị trí đó bằng",
+              "options": [
+                "2λ.",
+                "λ/2.",
+                "3λ/2.",
+                "λ."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 97,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong một thí nghiệm về giao thoa ánh sáng, tại điểm M có vân tối khi hiệu số pha của hai sóng ánh sáng từ hai nguồn kết hợp đến M bằng",
+              "options": [
+                "số chẵn lần π/2.",
+                "số lẻ lần π/2.",
+                "số chẵn lần π.",
+                "số lẻ lần π."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 98,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong thí nghiệm giao thoa ánh sáng với hai khe Young được chiếu sáng bằng ánh sáng đơn sắc có bước sóng λ, khoảng cách hai khe là a, khoảng cách từ hai khe đến màn là D. Trên màn quan sát được là hệ vân giao thoa. Khoảng cách từ vân sáng bậc 3 đến vân tối thứ 5 ở cùng một phía của vân trung tâm là",
+              "options": [
+                "3λD/a.",
+                "2λD/a.",
+                "3λD/(2a).",
+                "λD/a."
+              ],
+              "answer": 2
+            },
+            {
+              "id": 99,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Ứng dụng của hiện tượng giao thoa ánh sáng để đo",
+              "options": [
+                "tần số ánh sáng.",
+                "bước sóng của ánh sáng.",
+                "chiết suất của môi trường.",
+                "tốc độ của ánh sáng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 100,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong thí nghiệm về giao thoa ánh sáng, nếu ta làm cho hai nguồn kết hợp lệch pha nhau thì vân sáng trung tâm sẽ",
+              "options": [
+                "sẽ không có vì không có giao thoa.",
+                "xê dịch về phía nguồn trễ pha.",
+                "không thay đổi.",
+                "xê dịch về phía nguồn sớm pha."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 101,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong thí nghiệm Young về giao thoa với nguồn sáng đơn sắc, hệ vân trên màn có khoảng vân i. Nếu khoảng cách giữa hai khe còn một nửa và khoảng cách từ hai khe đến màn gấp đôi so với ban đầu thì khoảng vân giao thoa trên màn sẽ",
+              "options": [
+                "giảm đi bốn lần.",
+                "không đổi.",
+                "tăng lên hai lần.",
+                "tăng lên bốn lần."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 102,
+              "points": 0.25,
+              "lessonCode": "BÀI GIAO THOA SÓNG",
+              "question": "Trong thí nghiệm Young về giao thoa ánh sáng, hai khe được chiếu bằng ánh sáng đơn sắc. Khoảng vân giao thoa trên màn quan sát là i. Khoảng cách giữa hai vân sáng bậc 3 nằm ở hai bên vân sáng trung tâm là",
+              "options": [
+                "5i.",
+                "3i.",
+                "4i.",
+                "6i."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 103,
+              "points": 0.25,
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "question": "Điều kiện có sóng dừng trên dây chiều dài l khi một đầu dây cố định và đầu còn lại tự do là",
+              "options": [
+                "l = (2k + 1)λ/2.",
+                "l = kλ/2.",
+                "l = kλ.",
+                "l = (2k + 1)λ/4."
+              ],
+              "answer": 3
+            },
+            {
+              "id": 104,
+              "points": 0.25,
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "question": "Điều kiện có sóng dừng trên dây chiều dài l khi cả hai đầu dây cố định hay hai đầu tự do là",
+              "options": [
+                "l = kλ.",
+                "l = kλ/2.",
+                "l = (2k + 1)λ/2.",
+                "l = (2k + 1)λ/4."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 105,
+              "points": 0.25,
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "question": "Một dây đàn hồi có chiều dài l, hai đầu cố định. Sóng dừng trên dây có bước sóng dài nhất là",
+              "options": [
+                "λ_max = l/2.",
+                "λ_max = 2l.",
+                "λ_max = 2/l.",
+                "λ_max = l."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 106,
+              "points": 0.25,
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "question": "Một dây đàn hồi có chiều dài l, một đầu cố định, một đầu tự do. Sóng dừng trên dây có bước sóng dài nhất là",
+              "options": [
+                "λ_max = 2l.",
+                "λ_max = 4l.",
+                "λ_max = l/2.",
+                "λ_max = 3l."
+              ],
+              "answer": 1
+            },
+            {
+              "id": 107,
+              "points": 0.25,
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "question": "Trên một sợi dây có chiều dài l, hai đầu cố định, đang có sóng dừng. Trên dây có một bụng sóng. Biết tốc độ truyền sóng trên dây là v không đổi. Tần số của sóng là",
+              "options": [
+                "v/(2l).",
+                "v/(4l).",
+                "2v/l.",
+                "v/l."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 108,
+              "points": 0.25,
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "question": "Trên một sợi dây có sóng dừng với bước sóng là λ. Khoảng cách giữa hai nút sóng liền kề là",
+              "options": [
+                "λ/2.",
+                "2λ.",
+                "λ/4.",
+                "λ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": 109,
+              "points": 0.25,
+              "lessonCode": "BÀI SÓNG DỪNG",
+              "question": "Khi sóng dừng xuất hiện trên một sợi dây, khoảng cách giữa hai nút sóng liên tiếp bằng",
+              "options": [
+                "một bước sóng.",
+                "một phần tư bước sóng.",
+                "hai lần bước sóng.",
+                "nửa bước sóng."
+              ],
+              "answer": 3
             }
           ],
           "tfGroups": [],
-          "essays": [
-            {
-              "id": "e1",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "BÀI 8: MÔ TẢ SÓNG",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e2",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 11: Một người ngồi ở bờ biển quan sát thấy khoảng cách giữa hai ngọn sóng liên tiếp bằng 10 m. Ngoài ra người đó đếm được 20 ngọn sóng đi qua trước mặt trong 76 s. a. Tính chu kỳ dao động của nước biển. b. Tính vận tốc truyền của nước biển.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e3",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 12: Một người quan sát sóng trên mặt hồ thấy khoảng cách giữa hai ngọn sóng liên tiếp bằng 2 m và có 6 ngọn sóng truyền qua trước mặt trong 8 s. a. Tính bước sóng. b. Tìm chu kì dao động. c. Tính tốc độ truyền sóng.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e4",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 13: Một sóng cơ lan truyền với tần số ƒ = 500 Hz, biên độ A = 0,25 mm. Sóng lan truyền với bước sóng  λ = 70 cm. a. Tính tốc độ truyền sóng. b. Tính tốc độ dao động cực đại của các phần tử vật chất môi trường.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e5",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 14: Một sóng cơ học có tần số 45 Hz lan truyền với tốc độ 360 cm/s. Tính a. khoảng cách gần nhất giữa hai điểm trên phương truyền sóng dao động cùng pha. b. khoảng cách gần nhất giữa hai điểm trên phương truyền sóng dao động ngược pha. c. khoảng cách gần nhất giữa hai điểm trên phương truyền sóng dao động vuông pha.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e6",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 1: Trên mặt hồ yên lặng, một người làm cho con thuyền dao động tạo ra sóng trên mặt nước. Thuyên thực hiện được 24 dao động trong 40 s, mỗi dao động tạo ra một ngọn sóng cao 12 cm so với mặt hồ yên lặng và ngọn sóng tới bờ cách thuyền 10 m sau 5 s. Với số liệu này, hãy xác định: a. Chu kì dao động của thuyên. b. Tốc độ lan truyền của sóng. c. Bước sóng. d. Biên độ sóng.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e7",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 2: Một sóng cơ học truyền theo phương Ox có phương trình sóng u = 10cos(800t – 20d) cm, trong đó tọa độ d tính bằng mét (m), thời gian t tính bằng giây. Tốc độ truyền sóng trong môi trường là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e8",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "BÀI 9: SÓNG NGANG – SÓNG DỌC",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e9",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 8: Một loa phát thanh có công suất 1 W phát sóng cầu ra không gian. Tại điểm cách loa 1 m thì cường độ âm bằng bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e10",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 9: Một người đứng gần chân núi hét to thì sau 1 s người đó nghe thấy tiếng vọng lại từ phía núi. Biết vận tốc sóng âm trong không khí bằng 340 m/s. Khoảng cách từ nơi người đó đứng đến chân núi bằng bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e11",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu10: Một sóng âm có tần số xác định truyền trong không khí và trong nước với vận tốc lần lượt là 330 m/s và 1452 m/s. Khi sóng âm đó truyền từ nước ra không khí thì bước sóng của nó sẽ tăng hay giảm bao nhiêu lần?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e12",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 11: Thả một hòn đá từ miệng của một cái giếng cạn có độ sâu h thì sau đó 2,28 s nghe thấy tiếng đá chạm đáy giếng. Biết tốc độ truyền âm trong không khí là 300 m/s và g = 10 m/s2. Độ sâu của giếng là bao nhiêu mét?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e13",
-              "lessonCode": "BÀI 8+9 LÝ 11",
-              "prompt": "Câu 12: Một cơn động đất phát đồng thời hai sóng trong đất: sóng ngang  và sóng dọc . Biết rằng vận tốc của sóng S là và của sóng P là  Một máy địa chấn ghi được cả sóng S và sóng P cho thấy rằng sóng S đến sớm hơn sóng P là 4 phút. Tâm động đất ở cách máy ghi là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e14",
-              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
-              "prompt": "Câu 11: Một sóng điện từ có tần số  thì có chu kì là bao nhiêu giây?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e15",
-              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
-              "prompt": "Câu 12: Một sóng điện từ có tần số  truyền với tốc độ có bước sóng là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e16",
-              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
-              "prompt": "Câu 13: Sóng điện từ có tần số  truyền trong chân không với bước sóng là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e17",
-              "lessonCode": "Bài : SÓNG ĐIỆN TỪ",
-              "prompt": "Câu 14: Vào thời điểm năm 2022, điện thoại di động ở Việt Nam sử dụng sóng điện từ có tần số trong khoảng từ 850 MHz đến 2 600 MHz. Tính bước sóng của sóng điện từ tương ứng với dải tần số này. Mắt chúng ta có thể thấy được các sóng này không? Vì sao?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e18",
-              "lessonCode": "BÀI GIAO THOA SÓNG",
-              "prompt": "Câu 21: Trong thí nghiệm giao thoa sóng nước, tốc độ truyền sóng trên mặt nước là 50 cm/s, cần rung có tần số 40 Hz. Tính khoảng cách giữa hai điểm cực đại giao thoa cạnh nhau trên đoạn thẳng S1S2.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e19",
-              "lessonCode": "BÀI GIAO THOA SÓNG",
-              "prompt": "Câu 22: Trong thí nghiệm giao thoa Young, nguồn sóng có bước sóng là  khoảng cách giữa hai khe hẹp là 1,5 mm, khoảng cách giữa hai khe đến màn là 3 m. a. Tìm khoảng vân i. b. Tìm khoảng cách giữa vân sáng và vân tối kề nhau. c. Tìm khoảng cách giữa hai vân sáng bậc 3.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e20",
-              "lessonCode": "BÀI GIAO THOA SÓNG",
-              "prompt": "Câu 23: Trong thí nghiệm Young về giao thoa ánh sáng với ánh sáng đơn sắc. Biết khoảng cách giữa hai khe hẹp là 1,2 mm và khoảng cách từ mặt phẳng chứa hai khe hẹp đến màn quan sát là 0,9 m. Quan sát được hệ vân giao thoa trên màn với khoảng cách giữa 9 vân sáng liên tiếp là 3,6 mm. Bước sóng của ánh sáng dùng trong thí nghiệm là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e21",
-              "lessonCode": "BÀI GIAO THOA SÓNG",
-              "prompt": "Câu 24: Trong thí nghiệm Young về giao thoa với ánh sáng đơn sắc, khoảng cách giữa hai khe là 1 mm, khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là 2 m và khoảng vân là i = 0,8 mm. Cho a. Tìm bước sóng ánh sáng làm thí nghiệm. b. Tần số ánh sáng đơn sắc dùng trong thí nghiệm là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e22",
-              "lessonCode": "BÀI GIAO THOA SÓNG",
-              "prompt": "Câu 25: Trong thí nghiệm Young về giao thoa ánh sáng, hai khe hẹp cách nhau một khoảng 0,5 mm, khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là 1,5 m Hai khe được chiếu bằng bức xạ có bước sóng  Trên màn thu được hình ảnh giao thoa. Tại điểm  trên màn cách vân sáng trung tâm (chính giữa) một khoảng 5,4 mm có vân sáng bậc (thứ) mấy?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e23",
-              "lessonCode": "BÀI SÓNG DỪNG",
-              "prompt": "Câu 11: Trên một sợi dây đàn hồi dài 1,8 m, hai đầu cố định, đang có sóng dừng với 6 bụng sóng. Biết sóng truyền trên dây có tần số 100 Hz. Tốc độ truyền sóng trên dây là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e24",
-              "lessonCode": "BÀI SÓNG DỪNG",
-              "prompt": "Câu 12: Trên một sợi dây đàn hồi dài 1m, hai đầu cố định, đang có sóng dừng với 5 nút sóng (kể cả hai đầu dây). Bước sóng của sóng truyền trên dây là bao nhiêu mét?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e25",
-              "lessonCode": "BÀI SÓNG DỪNG",
-              "prompt": "Câu 13: Một sợi dây AB căng ngang, đầu B cố định, đầu A gắn với một nhánh của âm thoa dao động điều hòa với tần số 25 Hz. Trên dây AB có một sóng dừng ổn định, A được coi là nút sóng. Tốc độ truyền sóng trên dây là 1,2 m/s. Tổng số bụng sóng và nút sóng trên dây là 27. Chiều dài của dây bằng bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e26",
-              "lessonCode": "BÀI SÓNG DỪNG",
-              "prompt": "Câu 24: Trên một sợi dây đàn hồi dài 1,2 m, hai đầu cố định, đang có sóng dừng. Biết sóng truyền trên dây có tần số 100 Hz và tốc độ 80 m/s. Số bụng sóng trên dây là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e27",
-              "lessonCode": "BÀI SÓNG DỪNG",
-              "prompt": "Câu 25: Một sợi dây AB dài 100 cm căng ngang, đầu B cố định, đầu A gắn với một nhánh của âm thoa dao động điều hòa với tần số 40 Hz. Trên dây AB có một sóng dừng ổn định, A được coi là nút sóng. Tốc độ truyền sóng trên dây là 20 m/s. a. Tìm số bụng sóng.    b. Tìm số nút sóng.     c. Tìm tổng số bụng và nút sóng.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e28",
-              "lessonCode": "BÀI SÓNG DỪNG",
-              "prompt": "Câu 26: Quan sát sóng dừng trên sợi dây AB, đầu A dao động điều hòa theo phương vuông góc với sợi dây (coi A là nút). Với đầu B tự do và tần số dao động của đầu A là 22 Hz thì trên dây có 6 nút. Nếu đầu B cố định và coi tốc độ truyền sóng trên dây như cũ, để vẫn có 6 nút thì tần số dao động của đầu A phải bằng bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e29",
-              "lessonCode": "BÀI TẬP VỀ SÓNG",
-              "prompt": "Bài 1: Một dây đàn hồi dài 0,6 m hai đầu cố định dao động với một bụng sóng. Tính bước sóng λ của sóng trên dây. Nếu dây dao động với 3 bụng sóng thì bước sóng là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e30",
-              "lessonCode": "BÀI TẬP VỀ SÓNG",
-              "prompt": "Bài 2: Trên sợi dây đàn hồi, có chiều dài L = 1,2 m người ta tạo ra sóng dừng có hình dạng được mô tả ở Hình 13.6. Biết tần số rung của sợi dây là f = 13,3 Hz. Xác định tốc độ truyền sóng trên dây.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e31",
-              "lessonCode": "BÀI TẬP VỀ SÓNG",
-              "prompt": "2/: Một sóng âm có tần số 192 Hz và truyền đi được quãng đường 91,4 m trong 0,27 s. Hãy tính:     a) Tốc độ truyền sóng.               b) Bước sóng. c) Nếu tần số sóng là 442 Hz thì bước sóng và chu kì là bao nhiêu?",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e32",
-              "lessonCode": "BÀI TẬP VỀ SÓNG",
-              "prompt": "Bài 3: Trong thí nghiệm Hình 8.1, cần rung dao động với tần số 50 Hz. Người ta đo được bán kính của 2 gọn sóng hình tròn liên tiểp lần lượt bằng: 12,4 cm và 14,3 cm. Tính tốc độ truyền sóng.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e33",
-              "lessonCode": "BÀI TẬP VỀ SÓNG",
-              "prompt": "Bài 4: Trong một thí nghiệm về giao thoa ánh sáng với hai khe Y-âng, khoảng cách giữa hẹp là hẹp là a = 2 mm, khoảng cách giữa mặt phẳng chứa hai khe với màn quan sát là D =1,2 m. Khe sáng hẹp phát đồng thời hai bức xạ đơn sắc màu đỏ λ1 = 0,66 μm và màu lục λ2 = 0,55 μm. Tính khoảng vân của hai ánh sáng màu đỏ và màu lục. Tính khoảng cách ngắn nhất giữa hai vân sáng cìuig màu với vân sáng trung tâm.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e34",
-              "lessonCode": "BÀI TẬP VỀ SÓNG",
-              "prompt": "Bài 5: Một sóng hình sin được mô tả như Hình 14.2. a) Xác định bước sóng của sóng. b) Nếu chu kì của sóng là 1 s thì tần số và tốc độ truyền sóng bằng bao nhiêu? c) Bước sóng sẽ bằng bao nhiêu nếu tân số tăng lên 5 Hz và tốc độ truyền sóng không đổi? Vẽ đồ thị (u - x) trong trường họp này và đánh dấu rõ bước sóng trên đồ thị.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            },
-            {
-              "id": "e35",
-              "lessonCode": "BÀI TẬP VỀ SÓNG",
-              "prompt": "Bài 6: Trong một thí nghiệm Y-âng về giao thoa ánh sáng, hai khe được chiếu bằng ánh sáng đon sắc. Khoảng cách giữa hai khe là 0,6 mm. Khoảng vân trên màn quan sát đo được là 1 mm. Tử vị trí ban đâu, nếu tịnh tiến màn quan sát một đoạn 25 cm lại gần mặt phẳng chứa hai khe thì khoảng vân mới trên màn là 0,8 mm. Tính bước sóng của ánh sáng dùng trong thí nghiệm.",
-              "guide": "Tự luận / Bài tập tính toán — xem lại công thức sóng cơ, giao thoa, sóng dừng và sóng điện từ."
-            }
-          ]
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
