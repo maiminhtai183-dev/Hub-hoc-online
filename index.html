@@ -87,6 +87,9 @@
             <div class="text-sm font-extrabold text-slate-900 group-hover:text-indigo-600 leading-snug wrap-safe">Ôn TN/ĐS/TL các môn</div>
             <div class="text-[11px] font-medium text-slate-500 leading-snug wrap-safe mt-0.5">Riêng tư • Không thu thập dữ liệu</div>
           </div>
+          <button type="button" data-action="quiz-toggle-bgm" class="px-3 py-2 rounded-xl text-xs font-bold border cursor-pointer shrink-0">Nhạc nền: Tắt</button>
+          
+
         </button>
         <button type="button" data-action="close-mobile-sidebar" class="lg:hidden p-2 rounded-xl text-slate-600 hover:bg-slate-200/70 cursor-pointer shrink-0" aria-label="Đóng thanh bên">✕</button>
       </div>
@@ -490,7 +493,23 @@
       function playClickSound() { playTone(520, 0.055, 'triangle', 0.5, 0); }
       function playCorrectSound() { playTone(659.25, 0.1, 'sine', 0.5, 0); playTone(880, 0.18, 'sine', 0.09, 0.08); }
       function playWrongSound() { playTone(260, 0.14, 'sawtooth', 0.45, 0); playTone(196, 0.22, 'sawtooth', 0.05, 0.1); }
+      const STORAGE_BGM = 'hub_gemini_bgm_enabled_v1';
+      let bgmEnabled = false;
+      try { bgmEnabled = localStorage.getItem(STORAGE_BGM) === '1'; } catch (_) {}
 
+      function syncBgmAudio() {
+        const audio = document.getElementById('bgm-audio');
+        if (!audio) return;
+        audio.volume = 0.25;
+        audio.loop = true;
+        if (bgmEnabled) {
+          audio.play().catch(function () {});
+        } else {
+          audio.pause();
+        }
+      }
+      
+      
       let isClosingConfirm = false;
 
       function openConfirm(title, msg, onOk, onCancel) {
@@ -1134,6 +1153,15 @@
               showToast('Âm thanh: ' + (soundEnabled ? 'Bật' : 'Tắt'));
               break;
             }
+            case 'quiz-toggle-bgm': {
+              bgmEnabled = !bgmEnabled;
+              try { localStorage.setItem(STORAGE_BGM, bgmEnabled ? '1' : '0'); } catch (_) {}
+              syncBgmAudio();
+              renderApp();
+              showToast('Nhạc nền: ' + (bgmEnabled ? 'Bật' : 'Tắt'));
+              break;
+            }
+              
             case 'sa-focus': { const sid = el.getAttribute('data-sa-id'); activeSAId = sid; renderApp(); const inp = document.querySelector('input[data-sa-input="' + CSS.escape(sid) + '"]'); if (inp && !inp.disabled) { inp.focus(); const len = inp.value.length; try { inp.setSelectionRange(len, len); } catch (_) {} } break; }
             case 'toggle-guide': { const eid = el.getAttribute('data-essay-id'); essayGuideOpen[eid] = !essayGuideOpen[eid]; renderApp(); break; }
             case 'quiz-toggle-sq': { const f = findLessonById(activeLessonId); if (!f) return; shuffleQuestionsEnabled = !shuffleQuestionsEnabled; mcAnswers = {}; tfAnswers = {}; isSubmitted = false; wrongTargets = []; wrongDismissed = false; buildActiveQuiz(getScopedLessonData(f.lesson)); renderApp(); showToast('Trộn câu hỏi: ' + (shuffleQuestionsEnabled ? 'Bật' : 'Tắt')); break; }
@@ -1303,7 +1331,13 @@
       window.getRepoPathForSubject = getRepoPathForSubject;
       
       rebuildActiveHubData(); renderAll(); startBackgroundAutoSync();
-     
+      
+      if (bgmEnabled) {
+        document.addEventListener('pointerdown', function resumeBgmOnce() {
+          syncBgmAudio();
+        }, { once: true });
+      }
+      
       document.addEventListener('change', (e) => {
         const input = e.target;
         if (!(input instanceof HTMLInputElement) || input.id !== 'editor-file-input') return;
@@ -1330,5 +1364,7 @@
   <img id="img-lightbox-img" src="" alt="Ảnh phóng to" />
 </div>
 
+<audio id="bgm-audio" src="./assets/bgm.mp3" loop preload="none"></audio>
 </body>
+
 </html>
