@@ -5,7 +5,7 @@
         {
           "id": "custom-informatics-1798192122327",
           "title": "Ôn TN - ĐS cuối kì 1",
-          "subtitle": "Tin học 11 — Ôn tập Trắc nghiệm & Đúng/Sai (120 câu TN + 30 nhóm Đúng/Sai)",
+          "subtitle": "Tin học 11 — Ôn tập Trắc nghiệm & Đúng/Sai (120 câu TN + 30 nhóm Đúng/Sai). Lưu ý, mấy bạn học, có gì sai sót thì báo lại tui🫪",
           "isCustom": true,
           "mcQuestions": [
             {
@@ -13,6 +13,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Hệ điều hành nào do Microsoft phát triển cho máy tính cá nhân?",
+              "images": [],
               "options": [
                 "Ubuntu",
                 "Windows",
@@ -26,6 +27,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Dự án phát triển nhân Linux do ai khởi xướng năm 1991?",
+              "images": [],
               "options": [
                 "Bill Gates",
                 "Steve Jobs",
@@ -39,6 +41,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Phần mềm nào sau đây là hệ điều hành dành cho thiết bị di động?",
+              "images": [],
               "options": [
                 "Android",
                 "Chrome",
@@ -52,6 +55,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Vì sao giao diện đồ họa giúp người mới sử dụng máy tính dễ thao tác hơn so với giao diện dòng lệnh?",
+              "images": [],
               "options": [
                 "Mọi thao tác đều thực hiện được khi chưa có hệ điều hành.",
                 "Người dùng phải nhập chính xác tên lệnh cho từng thao tác.",
@@ -65,6 +69,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Khi hai ứng dụng cùng hoạt động, hệ điều hành đảm nhiệm công việc nào?",
+              "images": [],
               "options": [
                 "Phân phối thời gian sử dụng CPU cho các ứng dụng.",
                 "Soạn nội dung văn bản cho người dùng.",
@@ -78,6 +83,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Vì sao điện thoại thường có bàn phím ảo và hỗ trợ thao tác vuốt?",
+              "images": [],
               "options": [
                 "Để phù hợp với màn hình cảm ứng và kích thước nhỏ.",
                 "Để các ứng dụng tự quản lí toàn bộ bộ nhớ.",
@@ -91,6 +97,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Minh cần một hệ điều hành máy tính nguồn mở để học tập. Em nên chọn phương án nào?",
+              "images": [],
               "options": [
                 "Windows 11",
                 "iOS",
@@ -104,6 +111,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Khi Lan chọn In trong trình soạn thảo, thành phần nào tiếp nhận yêu cầu của ứng dụng và quản lí việc sử dụng máy in?",
+              "images": [],
               "options": [
                 "Bộ gõ tiếng Việt",
                 "Màn hình",
@@ -117,6 +125,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "An cần chọn một cặp gồm hệ điều hành và ứng dụng chạy trên hệ điều hành đó. Cặp nào phù hợp?",
+              "images": [],
               "options": [
                 "Linux và Windows",
                 "Windows và Word",
@@ -130,6 +139,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Phòng máy cần dùng phần mềm thi chỉ chạy trên Windows. Câu lạc bộ lại cần nghiên cứu mã nguồn Linux. Trường có hai nhóm máy đáp ứng cấu hình. Cách bố trí nào đáp ứng cả hai nhu cầu?",
+              "images": [],
               "options": [
                 "Dùng Linux cho cả hai nhóm và đổi tên tệp phần mềm thi.",
                 "Dùng Windows cho phòng thi, Linux cho nhóm nghiên cứu.",
@@ -143,11 +153,12 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Hai ứng dụng đều in được trên máy A. Trên máy B, cả hai vẫn mở được tài liệu nhưng hệ điều hành chưa nhận máy in. Nên kiểm tra khâu nào trước?",
+              "images": [],
               "options": [
-                "Định dạng đoạn văn trong từng tài liệu trên máy B.",
-                "Bố cục trang mặc định của hai ứng dụng trên máy A.",
-                "Kết nối và khả năng nhận máy in của hệ điều hành trên máy B.",
-                "Phông chữ dùng trong cả hai tài liệu trên máy A."
+                "Định dạng đoạn văn trong từng tài liệu trên B.",
+                "Bố cục trang mặc định của hai ứng dụng trên A.",
+                "Kết nối và khả năng nhận máy in của hệ điều hành trên B.",
+                "Phông chữ dùng trong cả hai tài liệu trên A."
               ],
               "answer": 2
             },
@@ -156,6 +167,7 @@
               "points": 1,
               "lessonCode": "Bài 1",
               "question": "Một nhóm ghi “Windows có giao diện đồ họa từ năm 1985 nên mọi hệ điều hành có giao diện đồ họa đều ra đời sau Windows”. Biết Macintosh đã dùng giao diện đồ họa năm 1984. Nhận xét nào hợp lí?",
+              "images": [],
               "options": [
                 "Hai mốc chứng tỏ Macintosh phát triển từ Windows.",
                 "Mốc 1985 chứng tỏ Linux ra đời trước Macintosh.",
@@ -169,6 +181,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Tài liệu nào quy định các quyền mà tác giả cho phép người dùng thực hiện đối với phần mềm?",
+              "images": [],
               "options": [
                 "Giấy phép phần mềm",
                 "Bảng cấu hình máy",
@@ -182,6 +195,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Tên viết tắt của Giấy phép Công cộng GNU là gì?",
+              "images": [],
               "options": [
                 "HTML",
                 "GNU GPL",
@@ -195,6 +209,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Bộ phần mềm văn phòng nào là phần mềm nguồn mở?",
+              "images": [],
               "options": [
                 "Microsoft Office 2019",
                 "Microsoft Office 2021",
@@ -208,6 +223,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Phần mềm X được tải miễn phí nhưng tác giả không cung cấp mã nguồn. Có thể kết luận điều gì?",
+              "images": [],
               "options": [
                 "Miễn phí sử dụng chưa đủ để kết luận X là nguồn mở.",
                 "Người dùng được tự do sửa mã nguồn của X.",
@@ -221,6 +237,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Điểm nào giúp cộng đồng có thể cải tiến phần mềm nguồn mở?",
+              "images": [],
               "options": [
                 "Được phép bỏ mọi thông báo bản quyền.",
                 "Chỉ nhà sản xuất mới đọc được chương trình nguồn.",
@@ -234,6 +251,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Vì sao nhóm có thể cùng sửa một báo cáo trực tuyến mà ít phải gửi tệp qua lại?",
+              "images": [],
               "options": [
                 "Mỗi thành viên dùng một bản riêng lưu trên máy cá nhân.",
                 "Trình duyệt tự ghép mọi tệp trùng tên trên máy.",
@@ -247,6 +265,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Lớp cần nhập số tiền thu từng tuần và tự tính tổng trên trình duyệt. Công cụ nào phù hợp nhất?",
+              "images": [],
               "options": [
                 "Google Trang tính",
                 "Google Tài liệu",
@@ -260,6 +279,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Nhóm muốn tạo bài thuyết trình trực tuyến gồm sáu trang chiếu. Sau khi vào Google Drive, nhóm nên tạo loại tệp nào?",
+              "images": [],
               "options": [
                 "Google Trang tính",
                 "Google Trang trình bày",
@@ -273,6 +293,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Một phần mềm cho dùng thử 30 ngày, sau đó yêu cầu mua giấy phép. Đã hết hạn và trường chưa mua. Cách nào phù hợp?",
+              "images": [],
               "options": [
                 "Đổi ngày hệ thống để tiếp tục dùng thử.",
                 "Dùng mã kích hoạt rò rỉ trên diễn đàn.",
@@ -286,6 +307,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Nhóm sửa chương trình theo GNU GPL rồi phát hành bản đã sửa cho lớp khác. Phương án nào phù hợp với giấy phép này?",
+              "images": [],
               "options": [
                 "Ghi tên nhóm thay tác giả gốc rồi công bố mã nguồn theo GPL.",
                 "Giữ thông báo bản quyền, nêu thay đổi, cung cấp mã nguồn theo GPL.",
@@ -299,6 +321,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Trường cần công cụ được phép cài trên 40 máy, dùng ngoại tuyến và sửa mã nguồn. X cho cài miễn phí nhưng đóng nguồn. Y theo GPL và chạy ngoại tuyến. Z chỉ chạy trực tuyến. Nên chọn thế nào?",
+              "images": [],
               "options": [
                 "Chọn X vì miễn phí đồng nghĩa với được sửa mã.",
                 "Chọn Z vì trình duyệt thay thế kết nối Internet.",
@@ -312,6 +335,7 @@
               "points": 1,
               "lessonCode": "Bài 3",
               "question": "Nhóm cần một bảng tự tính tổng, một báo cáo có đoạn văn và một bài trình chiếu. Cả nhóm cùng biên tập qua mạng. Cách làm nào đáp ứng đủ yêu cầu?",
+              "images": [],
               "options": [
                 "Dùng ảnh chụp bảng số liệu rồi nhập tổng bằng tay vào báo cáo.",
                 "Tạo ba tệp trực tuyến và chỉ cho các thành viên xem.",
@@ -325,6 +349,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Bộ phận nào thực hiện các lệnh của chương trình và điều khiển hoạt động của máy tính?",
+              "images": [],
               "options": [
                 "RAM",
                 "SSD",
@@ -338,6 +363,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Đơn vị nào thường dùng để biểu thị tần số xung nhịp của CPU?",
+              "images": [],
               "options": [
                 "GB",
                 "GHz",
@@ -351,6 +377,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Cổng logic nào cho đầu ra 1 khi và chỉ khi cả hai đầu vào đều bằng 1?",
+              "images": [],
               "options": [
                 "OR",
                 "NOT",
@@ -364,6 +391,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Vì sao cần lưu bài đang soạn vào ổ đĩa trước khi tắt máy?",
+              "images": [],
               "options": [
                 "RAM chỉ lưu dữ liệu sau khi máy đã tắt.",
                 "RAM mất dữ liệu khi mất điện, còn ổ đĩa giữ được tệp đã lưu.",
@@ -377,6 +405,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Hai CPU khác kiến trúc lần lượt ghi 3,0 GHz và 3,5 GHz. Kết luận nào có đủ căn cứ?",
+              "images": [],
               "options": [
                 "CPU thứ hai có tần số xung nhịp ghi trên nhãn cao hơn.",
                 "CPU thứ hai chạy mọi chương trình nhanh hơn.",
@@ -390,6 +419,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Với hai đầu vào 0 và 1, vì sao OR cho kết quả khác AND?",
+              "images": [],
               "options": [
                 "OR chỉ cần ít nhất một đầu vào 1, AND cần cả hai.",
                 "OR cần hai đầu vào 1, AND chỉ cần một.",
@@ -403,6 +433,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Máy có RAM 8 GB và SSD 512 GB. Muốn tăng gấp đôi dung lượng RAM mà giữ nguyên ổ đĩa, cần đạt cấu hình nào?",
+              "images": [],
               "options": [
                 "RAM 8 GB, SSD 1 TB",
                 "RAM 16 GB, SSD 256 GB",
@@ -416,6 +447,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Cho A = 1 và B = 0. Cặp giá trị (NOT A, A OR B) là bao nhiêu?",
+              "images": [],
               "options": [
                 "(1, 0)",
                 "(0, 0)",
@@ -429,6 +461,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Trong hệ nhị phân, kết quả của phép cộng 101 + 011 là số nào?",
+              "images": [],
               "options": [
                 "1000",
                 "110",
@@ -442,6 +475,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Phần mềm cần RAM từ 16 GB và ổ đĩa còn trống ít nhất 100 GB. Các máy đều đạt yêu cầu CPU. Máy nào đủ điều kiện với chi phí thấp nhất?",
+              "images": [],
               "options": [
                 "Máy Q có RAM 8 GB, trống 200 GB, giá 10 triệu đồng.",
                 "Máy R có RAM 16 GB, trống 90 GB, giá 11 triệu đồng.",
@@ -455,6 +489,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Đèn sáng khi A = 1 và B = 0, tắt trong ba trường hợp còn lại. Biểu thức nào mô tả đúng mạch điều khiển đèn?",
+              "images": [],
               "options": [
                 "A OR (NOT B)",
                 "A AND (NOT B)",
@@ -468,6 +503,7 @@
               "points": 1,
               "lessonCode": "Bài 4",
               "question": "Khi cộng hai bit A và B không có nhớ vào, bit tổng bằng 1 nếu hai bit khác nhau, bit nhớ bằng 1 nếu cả hai cùng bằng 1. Với A = B = 1, phương án nào đúng?",
+              "images": [],
               "options": [
                 "Tổng 1, nhớ 0. Cổng AND tạo bit tổng.",
                 "Tổng 1, nhớ 1. Cổng OR tạo bit tổng.",
@@ -481,6 +517,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Thiết bị nào chủ yếu dùng để nhập kí tự vào máy tính?",
+              "images": [],
               "options": [
                 "Bàn phím",
                 "Máy chiếu",
@@ -494,6 +531,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Cổng nào thường truyền đồng thời hình ảnh và âm thanh số từ máy tính tới ti vi?",
+              "images": [],
               "options": [
                 "HDMI",
                 "VGA",
@@ -507,6 +545,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Thông số 600 dpi của máy in cho biết đại lượng nào?",
+              "images": [],
               "options": [
                 "Số trang in mỗi phút",
                 "Số màu mực",
@@ -520,6 +559,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Màn hình có độ phân giải 1920 × 1080. Hai số này cho biết điều gì?",
+              "images": [],
               "options": [
                 "Chiều rộng và chiều cao tính bằng milimét.",
                 "Số điểm ảnh theo chiều ngang và chiều dọc.",
@@ -533,6 +573,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Hai màn hình có cùng kích thước và tỉ lệ khung hình. Vì sao màn hình có độ phân giải cao hơn thường thể hiện được chi tiết nhỏ hơn?",
+              "images": [],
               "options": [
                 "Có đường chéo dài hơn.",
                 "Có nhiều cổng kết nối hơn.",
@@ -546,6 +587,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Vì sao màn hình cảm ứng vừa là thiết bị vào vừa là thiết bị ra?",
+              "images": [],
               "options": [
                 "Vừa nhận thao tác chạm vừa hiển thị hình ảnh.",
                 "Vừa có cáp nguồn vừa có cáp tín hiệu.",
@@ -559,6 +601,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Chuột có đầu cắm USB Type-A. Máy có đủ các cổng dưới đây. Nên cắm trực tiếp vào cổng nào?",
+              "images": [],
               "options": [
                 "HDMI",
                 "USB Type-A",
@@ -572,6 +615,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Máy in đạt 20 trang/phút. Bỏ qua thời gian khởi động và giả sử tốc độ ổn định, in 60 trang mất bao lâu?",
+              "images": [],
               "options": [
                 "2 phút",
                 "4 phút",
@@ -585,6 +629,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Điện thoại đã nối với máy tính bằng cáp có truyền dữ liệu nhưng đang ở chế độ “Chỉ sạc”. Để chép ảnh qua cáp, nên làm gì?",
+              "images": [],
               "options": [
                 "Đổi độ phân giải màn hình điện thoại.",
                 "Bật chế độ máy bay trên máy tính.",
@@ -598,6 +643,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Máy tính chỉ có đầu ra HDMI. Máy chiếu chỉ có đầu vào VGA. Phòng học có sẵn cáp VGA tốt. Cần bổ sung thiết bị nào để chiếu hình?",
+              "images": [],
               "options": [
                 "Bộ chuyển tín hiệu từ VGA sang HDMI.",
                 "Bộ chia một đầu HDMI ra hai đầu HDMI.",
@@ -611,6 +657,7 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Máy tính nối với cổng HDMI 2 của ti vi. Ti vi đang chọn HDMI 1 và báo không có tín hiệu. Nên thực hiện thao tác nào trước rồi mới xem xét thay cáp?",
+              "images": [],
               "options": [
                 "Giữ HDMI 1, tăng âm lượng rồi thử phát video.",
                 "Giữ HDMI 1, giảm độ sáng màn hình máy tính.",
@@ -624,10 +671,11 @@
               "points": 1,
               "lessonCode": "Bài 5",
               "question": "Chuột X hoạt động trên máy khác. Chuột Y đang dùng tốt cũng không hoạt động khi cắm vào cổng số 1 của máy A. Cả X và Y đều chạy ở cổng số 2 của A. Kết luận nào có căn cứ nhất?",
+              "images": [],
               "options": [
                 "Thay chuột X vì X hỏng trên mọi máy.",
                 "Ưu tiên kiểm tra cổng số 1 của A và tạm dùng cổng số 2.",
-                "Thay cả hai chuột vì chúng không tương thích với máy A.",
+                "Thay cả hai chuột vì chúng không tương thích với A.",
                 "Cả hai cổng của A đều không nhận thiết bị USB."
               ],
               "answer": 1
@@ -637,6 +685,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Thao tác đưa một tệp từ máy cá nhân lên ổ đĩa trực tuyến được gọi là gì?",
+              "images": [],
               "options": [
                 "Tải xuống",
                 "Đổi tên",
@@ -650,6 +699,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Dịch vụ nào cung cấp không gian lưu trữ tệp trực tuyến?",
+              "images": [],
               "options": [
                 "Paint",
                 "Notepad",
@@ -663,6 +713,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Quyền nào cho phép đọc nội dung tài liệu nhưng không cho sửa hay thêm nhận xét?",
+              "images": [],
               "options": [
                 "Người chỉnh sửa",
                 "Người xem",
@@ -676,6 +727,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Vì sao tạo thư mục theo môn học rồi theo học kì giúp tìm tệp nhanh hơn?",
+              "images": [],
               "options": [
                 "Mọi tệp trong cùng thư mục tự đổi sang một định dạng.",
                 "Dung lượng mỗi tệp giảm khi có nhiều thư mục.",
@@ -689,6 +741,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Một tệp đặt ở chế độ hạn chế và chỉ chia sẻ cho An. Bình nhận được liên kết từ An nhưng không mở được. Vì sao?",
+              "images": [],
               "options": [
                 "Liên kết chỉ mở được đúng một lần.",
                 "Bình phải đổi tên tệp trước khi xem.",
@@ -702,6 +755,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Điểm khác biệt chính giữa quyền nhận xét và quyền chỉnh sửa trên tài liệu trực tuyến là gì?",
+              "images": [],
               "options": [
                 "Người nhận xét góp ý nhưng không trực tiếp thay nội dung gốc.",
                 "Người nhận xét được xóa toàn bộ nội dung gốc.",
@@ -715,6 +769,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Mai có tệp BaoCao.docx trên máy. Mai đã mở đúng thư mục đích trên Drive. Cần chọn lệnh nào để đưa tệp vào đó?",
+              "images": [],
               "options": [
                 "Mới → Thư mục mới",
                 "Mới → Tải tệp lên",
@@ -728,6 +783,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Nam muốn đọc tài liệu trên máy khi không có mạng. Chủ tệp cho phép tải xuống. Nam nên làm gì trước khi rời trường?",
+              "images": [],
               "options": [
                 "Tải tệp về và thử mở bản trên máy.",
                 "Chép liên kết vào một tờ giấy.",
@@ -741,6 +797,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Thầy muốn học sinh góp ý bên lề tài liệu mà vẫn giữ nguyên nội dung gốc. Quyền tối thiểu cần cấp là gì?",
+              "images": [],
               "options": [
                 "Người xem",
                 "Người chỉnh sửa",
@@ -754,6 +811,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Thư mục nhóm đang cho cả lớp xem. Lan cần chia sẻ bảng số điện thoại riêng cho giáo viên và vẫn giữ tài liệu học tập cho lớp. Cách nào phù hợp?",
+              "images": [],
               "options": [
                 "Đặt bảng trong thư mục lớp và đổi tên thành “Riêng tư”.",
                 "Đặt bảng ở thư mục riêng bị hạn chế, chỉ cấp quyền cho giáo viên.",
@@ -767,6 +825,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Tệp đang cho bất cứ ai có liên kết chỉnh sửa. Chủ tệp muốn chỉ hai bạn được sửa và giáo viên được xem. Cần thay đổi thế nào?",
+              "images": [],
               "options": [
                 "Chuyển sang hạn chế, cấp quyền sửa cho hai bạn và xem cho giáo viên.",
                 "Giữ liên kết cũ, cấp thêm quyền xem cho giáo viên.",
@@ -780,6 +839,7 @@
               "points": 1,
               "lessonCode": "Bài 6",
               "question": "Một thành viên đã rời nhóm nhưng vẫn mở được tệp hạn chế dù đã bị xóa khỏi danh sách chia sẻ trực tiếp của tệp. Thư mục cha vẫn chia sẻ cho bạn ấy. Nên làm gì?",
+              "images": [],
               "options": [
                 "Đổi tên tệp, giữ nguyên quyền thư mục cha.",
                 "Đăng xuất tài khoản của chủ tệp trên máy chủ tệp.",
@@ -793,6 +853,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Dấu hiệu nào thường gặp trong tin nhắn lừa đảo nhận thưởng?",
+              "images": [],
               "options": [
                 "Công bố thể lệ trước khi tổ chức.",
                 "Công bố tiêu chí chấm giải.",
@@ -806,6 +867,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Theo ba nguyên tắc phòng tránh lừa đảo trong SGK, việc đầu tiên cần làm khi bị hối thúc là gì?",
+              "images": [],
               "options": [
                 "Hãy chậm lại.",
                 "Chuyển trước một phần tiền.",
@@ -819,6 +881,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Thông tin nào cần giữ bí mật khi người lạ tự xưng là nhân viên hỗ trợ tài khoản?",
+              "images": [],
               "options": [
                 "Tên môn học",
                 "Mã xác thực một lần (OTP)",
@@ -832,6 +895,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Vì sao ảnh đại diện và tên quen thuộc chưa đủ xác nhận người đang nhắn tin là bạn của em?",
+              "images": [],
               "options": [
                 "Ảnh đại diện chỉ hiển thị trên thiết bị của chủ tài khoản.",
                 "Mọi tài khoản trùng tên đều thuộc một người.",
@@ -845,6 +909,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Vì sao kẻ lừa đảo thường đặt thời hạn rất ngắn để nạn nhân chuyển tiền?",
+              "images": [],
               "options": [
                 "Để người nhận có thêm thời gian hỏi gia đình.",
                 "Để nạn nhân ít có thời gian kiểm chứng.",
@@ -858,6 +923,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Khi phản biện trong nhóm lớp, vì sao nên trích đúng ý kiến cần trao đổi?",
+              "images": [],
               "options": [
                 "Giúp công khai thêm thông tin riêng của người viết.",
                 "Giúp kết luận đúng sai dựa vào số lượt thích.",
@@ -871,6 +937,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Bạn thân nhắn mượn tiền gấp và yêu cầu chuyển vào tài khoản lạ. Em nên kiểm chứng bằng cách nào?",
+              "images": [],
               "options": [
                 "Gọi vào số điện thoại đã lưu từ trước của bạn.",
                 "Hỏi số mới do chính tài khoản đang nhắn cung cấp.",
@@ -884,6 +951,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Một bạn đăng sai giờ sinh hoạt lớp. Em đã có thông báo chính thức. Nên phản hồi thế nào?",
+              "images": [],
               "options": [
                 "“Bạn lúc nào cũng báo sai, từ nay đừng đăng nữa.”",
                 "“Theo thông báo của cô, lớp mình họp lúc 7 giờ. Bạn kiểm tra lại giúp nhé.”",
@@ -897,6 +965,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Một tài khoản lạ liên tục gửi lời xúc phạm và đe dọa. Hành động nào phù hợp?",
+              "images": [],
               "options": [
                 "Đăng số điện thoại nghi là của người gửi để trả đũa.",
                 "Rủ bạn bè cùng nhắn tin xúc phạm lại.",
@@ -910,6 +979,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Tin nhắn mang tên trường yêu cầu đóng phí qua mã QR trong 10 phút. Trang trường chưa có thông báo. Người gửi dặn không gọi giáo viên. Em nên làm gì?",
+              "images": [],
               "options": [
                 "Quét mã chuyển một khoản nhỏ rồi chờ người gửi xác nhận.",
                 "Nhờ một bạn nộp trước để kiểm tra mã có dùng được không.",
@@ -923,6 +993,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Một bạn bị mạo danh để xin tiền. Em đã xác minh trực tiếp với bạn. Cách cảnh báo nào vừa hữu ích vừa bảo vệ riêng tư?",
+              "images": [],
               "options": [
                 "Báo quản trị viên, cảnh báo thủ đoạn và che dữ liệu riêng trong ảnh minh họa.",
                 "Đăng toàn bộ lịch sử trò chuyện cùng số điện thoại gia đình bạn.",
@@ -936,6 +1007,7 @@
               "points": 1,
               "lessonCode": "Bài 9",
               "question": "Trong nhóm lớp xuất hiện ảnh cắt từ cuộc trò chuyện riêng kèm lời buộc tội một bạn. Chưa ai có đủ ngữ cảnh. Em nên xử lí thế nào?",
+              "images": [],
               "options": [
                 "Đăng lại ảnh ở nhóm khác để tìm thêm người bình luận.",
                 "Tổ chức bình chọn công khai xem ai có lỗi.",
@@ -949,6 +1021,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Thao tác nào thuộc nhóm cập nhật dữ liệu?",
+              "images": [],
               "options": [
                 "Tìm sách theo tên.",
                 "Đếm số sách đang mượn.",
@@ -962,6 +1035,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Thao tác tìm và lấy ra dữ liệu thỏa mãn điều kiện được gọi là gì?",
+              "images": [],
               "options": [
                 "Truy xuất dữ liệu",
                 "Nhập dữ liệu",
@@ -975,6 +1049,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Thiết bị nào giúp thu thập tự động mã hàng in dưới dạng mã vạch tại quầy thanh toán?",
+              "images": [],
               "options": [
                 "Máy in hóa đơn",
                 "Máy chiếu",
@@ -988,6 +1063,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Vì sao phải ghi ngày trả thực tế bên cạnh hạn trả sách?",
+              "images": [],
               "options": [
                 "Để xác định năm xuất bản của sách.",
                 "Để xác định tác giả của cuốn sách.",
@@ -1001,6 +1077,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Điểm khác biệt giữa sửa một điểm nhập nhầm và tính điểm trung bình của lớp là gì?",
+              "images": [],
               "options": [
                 "Sửa điểm làm thay đổi dữ liệu gốc, tính trung bình khai thác dữ liệu đã có.",
                 "Cả hai đều xóa điểm cũ của mọi học sinh.",
@@ -1014,6 +1091,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Vì sao thư viện cần ghi mã riêng cho từng bản sách cùng tên?",
+              "images": [],
               "options": [
                 "Để các bản cùng tên có cùng người mượn.",
                 "Để không cần ghi nhận lượt mượn.",
@@ -1027,6 +1105,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Tháng 9 có 18 lượt mượn, tháng 10 có 27 lượt. Trong hai tháng thư viện ghi nhận tổng cộng bao nhiêu lượt mượn?",
+              "images": [],
               "options": [
                 "9",
                 "27",
@@ -1040,6 +1119,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Giáo viên cần danh sách học sinh lớp 11A có điểm dưới 5. Điều kiện nào chọn đúng đối tượng?",
+              "images": [],
               "options": [
                 "Lớp là 11A hoặc điểm < 5.",
                 "Lớp là 11A và điểm ≤ 5.",
@@ -1053,6 +1133,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Câu lạc bộ muốn đếm số buổi từng thành viên tham dự. Mỗi lượt có mặt cần lưu cặp dữ liệu nào để phân biệt cả người lẫn buổi?",
+              "images": [],
               "options": [
                 "Tên câu lạc bộ và tên trường.",
                 "Mã thành viên và mã buổi.",
@@ -1066,6 +1147,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Cuối ngày 12/12, thư viện cần tìm sách quá hạn còn chưa trả. P hạn 10/12 đã trả 11/12, Q hạn 11/12 chưa trả, R hạn 12/12 chưa trả, S hạn 13/12 chưa trả. Chọn kết quả đúng.",
+              "images": [],
               "options": [
                 "Chỉ Q.",
                 "P và Q.",
@@ -1079,6 +1161,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Nhật kí quét thẻ một buổi có các mã A01, A02, A01, A03, A02. Mỗi người dùng một mã và có thể quét nhiều lần. Báo cáo nào chính xác?",
+              "images": [],
               "options": [
                 "Có 5 lượt quét và 5 người tham dự.",
                 "Có 5 lượt quét và 3 người tham dự.",
@@ -1092,6 +1175,7 @@
               "points": 1,
               "lessonCode": "Bài 10",
               "question": "Lớp 11A có 20 trong 40 học sinh mượn sách, lớp 11B có 18 trong 30 học sinh mượn sách. Nếu xét tỉ lệ tham gia, kết luận nào đúng?",
+              "images": [],
               "options": [
                 "11A cao hơn vì có thêm 2 học sinh mượn.",
                 "11B cao hơn 11A 10 điểm phần trăm.",
@@ -1105,6 +1189,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Mô tả nào phù hợp nhất với khái niệm cơ sở dữ liệu (CSDL)?",
+              "images": [],
               "options": [
                 "Tập hợp dữ liệu có liên quan, được lưu trữ có tổ chức trên hệ thống máy tính.",
                 "Chương trình dùng để soạn thảo một văn bản.",
@@ -1118,6 +1203,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Đặc điểm nào đòi hỏi dữ liệu phải thỏa mãn các điều kiện đã quy định?",
+              "images": [],
               "options": [
                 "Tính độc lập dữ liệu",
                 "Tính toàn vẹn",
@@ -1131,6 +1217,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Đặc điểm nào được thể hiện khi việc thay đổi cách lưu trữ vật lí không buộc phải viết lại các ứng dụng khai thác dữ liệu?",
+              "images": [],
               "options": [
                 "Tính toàn vẹn",
                 "Tính nhất quán",
@@ -1144,6 +1231,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Lưu số điện thoại của một học sinh ở nhiều danh sách riêng có thể gây ra vấn đề gì khi đổi số?",
+              "images": [],
               "options": [
                 "Các danh sách tự động đồng nhất sau một lần sửa.",
                 "Mọi danh sách mất khả năng tìm kiếm theo tên.",
@@ -1157,6 +1245,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Vì sao nên tách họ tên, lớp và ngày sinh thành các mục riêng thay vì ghi chung một đoạn văn?",
+              "images": [],
               "options": [
                 "Mỗi học sinh bắt buộc phải có họ tên khác nhau.",
                 "Hệ thống có thể tự suy ra mọi ngày sinh còn thiếu.",
@@ -1170,6 +1259,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Từ danh sách điểm từng học sinh, giáo viên tính được tỉ lệ đạt của lớp. Nhận xét nào đúng?",
+              "images": [],
               "options": [
                 "Điểm từng em là dữ liệu đầu vào, tỉ lệ đạt là thông tin rút ra.",
                 "Tỉ lệ đạt là điểm của học sinh đứng đầu lớp.",
@@ -1183,6 +1273,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Điểm kiểm tra phải nằm trong đoạn từ 0 đến 10. Giá trị nào cần được hệ thống từ chối?",
+              "images": [],
               "options": [
                 "0",
                 "10,5",
@@ -1196,6 +1287,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Một học sinh chuyển từ 11A sang 11B. Hai danh sách cùng mô tả lớp hiện tại của em nhưng vẫn ghi hai lớp khác nhau. Đặc điểm nào bị vi phạm trực tiếp?",
+              "images": [],
               "options": [
                 "Tính độc lập dữ liệu",
                 "Tính bảo mật",
@@ -1209,6 +1301,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Cần thường xuyên tìm sách theo tác giả và năm xuất bản. Cách tổ chức nào thuận tiện nhất?",
+              "images": [],
               "options": [
                 "Chụp mỗi bìa sách rồi đặt tên ảnh ngẫu nhiên.",
                 "Gộp tất cả mô tả sách vào một đoạn văn.",
@@ -1222,6 +1315,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Mỗi lượt mượn đều chép lại địa chỉ hiện tại của người mượn. Khi đổi địa chỉ, thủ thư phải sửa hàng chục dòng. Cách nào giảm lặp mà vẫn tra được địa chỉ hiện tại?",
+              "images": [],
               "options": [
                 "Chỉ giữ lượt mượn mới nhất của mỗi người.",
                 "Lưu địa chỉ một lần theo mã bạn đọc, mỗi lượt mượn ghi mã đó.",
@@ -1235,6 +1329,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Một kho có 12 máy. Phiếu xuất hợp lệ ghi xuất 4 máy, không có phát sinh khác. Báo cáo tồn vẫn ghi 12. Cách xử lí nào bảo toàn lịch sử và khôi phục sự nhất quán?",
+              "images": [],
               "options": [
                 "Giữ phiếu xuất, đối chiếu rồi cập nhật tồn thành 8.",
                 "Xóa phiếu xuất để tồn 12 khớp với số ban đầu.",
@@ -1248,6 +1343,7 @@
               "points": 1,
               "lessonCode": "Bài 11",
               "question": "Nhà trường cần xem cả lớp hiện tại lẫn lớp của từng học sinh ở năm trước. Mỗi năm học sinh chỉ thuộc một lớp. Cách lưu nào đáp ứng đủ và hạn chế lặp?",
+              "images": [],
               "options": [
                 "Ghi đè lớp cũ mỗi khi lên lớp và bỏ thông tin năm học.",
                 "Chỉ lưu tổng số học sinh từng lớp qua các năm.",
@@ -1261,6 +1357,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Phần mềm cung cấp công cụ tạo lập, cập nhật và khai thác cơ sở dữ liệu được gọi là gì?",
+              "images": [],
               "options": [
                 "Hệ điều hành",
                 "Trình soạn thảo",
@@ -1274,6 +1371,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Phần mềm nào sau đây là một hệ quản trị cơ sở dữ liệu?",
+              "images": [],
               "options": [
                 "Windows",
                 "LibreOffice Writer",
@@ -1287,6 +1385,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Theo mô hình trong SGK, một hệ cơ sở dữ liệu gồm những thành phần nào?",
+              "images": [],
               "options": [
                 "CSDL, máy in và bộ nhớ ngoài.",
                 "Hệ điều hành, màn hình và bàn phím.",
@@ -1300,6 +1399,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Vì sao thủ thư có thể ghi lượt mượn mà không cần biết cách dữ liệu được lưu trên ổ đĩa?",
+              "images": [],
               "options": [
                 "Máy quét mã vạch tự thay thế toàn bộ hệ quản trị.",
                 "Ứng dụng tiếp nhận thao tác, hệ quản trị xử lí yêu cầu lưu dữ liệu.",
@@ -1313,6 +1413,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Nhiều máy trạm cùng truy cập một CSDL đặt duy nhất trên máy chủ trường. Vì sao đây vẫn là hệ CSDL tập trung?",
+              "images": [],
               "options": [
                 "Mọi máy trạm đều có bàn phím riêng.",
                 "Dữ liệu được lưu tập trung tại một nơi.",
@@ -1326,6 +1427,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Việc quy định mục Điểm chỉ nhận số từ 0 đến 10 khi tạo cấu trúc dữ liệu thuộc nhóm chức năng nào?",
+              "images": [],
               "options": [
                 "Tra cứu danh sách học sinh.",
                 "Tổng hợp điểm theo lớp.",
@@ -1339,6 +1441,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Thủ thư muốn xem danh sách sách do một tác giả viết mà không thay đổi dữ liệu. Cần dùng chức năng nào?",
+              "images": [],
               "options": [
                 "Truy vấn dữ liệu",
                 "Xóa dữ liệu",
@@ -1352,6 +1455,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Khi đăng kí thành viên, người dùng nhập thông tin qua biểu mẫu trên trang của câu lạc bộ. Biểu mẫu này thuộc thành phần nào?",
+              "images": [],
               "options": [
                 "Tập dữ liệu đã lưu",
                 "Thiết bị lưu trữ",
@@ -1365,6 +1469,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Hai chi nhánh lưu dữ liệu tại hai địa điểm, kết nối qua mạng và cùng vận hành như một CSDL thống nhất. Đây là kiến trúc nào?",
+              "images": [],
               "options": [
                 "CSDL tập trung trên một máy",
                 "CSDL phân tán",
@@ -1378,6 +1483,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Trường có một phòng máy chủ, đường mạng nội bộ ổn định và muốn quản lí duy nhất một bản dữ liệu dùng chung cho ba phòng ban. Giải pháp nào phù hợp nhất?",
+              "images": [],
               "options": [
                 "Đặt CSDL trên máy chủ và cho các phòng truy cập qua ứng dụng.",
                 "Mỗi phòng duy trì một bản riêng rồi tổng hợp vào cuối năm.",
@@ -1391,6 +1497,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Chỉ còn một chỗ trong lớp tự chọn. Hai học sinh cùng đăng kí và đều nhận thông báo thành công, khiến sĩ số vượt giới hạn. Cần ưu tiên xem xét chức năng nào của hệ quản trị?",
+              "images": [],
               "options": [
                 "Đổi thứ tự tên học sinh trên màn hình kết quả.",
                 "Tạo hai bản sao riêng của danh sách lớp cho hai học sinh.",
@@ -1404,6 +1511,7 @@
               "points": 1,
               "lessonCode": "Bài 12",
               "question": "Trường thay giao diện tra cứu điểm. Cấu trúc dữ liệu và hệ quản trị vẫn đáp ứng yêu cầu. Muốn giữ lịch sử điểm và hạn chế thay đổi, nên làm gì?",
+              "images": [],
               "options": [
                 "Sửa ứng dụng tra cứu, giữ CSDL và hệ quản trị hiện có.",
                 "Xóa CSDL rồi nhập lại dữ liệu bằng giao diện mới.",
@@ -1417,6 +1525,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Trong một bảng quan hệ, mỗi hàng dữ liệu mô tả một đối tượng được gọi là gì?",
+              "images": [],
               "options": [
                 "Bản ghi",
                 "Trường",
@@ -1430,6 +1539,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Trong bảng HOCSINH(MaHS, HoTen, Lop), HoTen là gì?",
+              "images": [],
               "options": [
                 "Một bảng",
                 "Một trường",
@@ -1443,6 +1553,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Khóa được chọn để phân biệt các bản ghi trong bảng được gọi là gì?",
+              "images": [],
               "options": [
                 "Tên bảng",
                 "Kiểu dữ liệu",
@@ -1456,6 +1567,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Vì sao không nên chọn HoTen làm khóa chính của bảng học sinh toàn trường?",
+              "images": [],
               "options": [
                 "Họ tên luôn chứa chữ số.",
                 "Khóa chính chỉ được chứa số nguyên.",
@@ -1469,6 +1581,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "MaLop là khóa chính của LOP và được dùng trong HOCSINH để tham chiếu LOP. Vì sao MaLop có thể lặp trong HOCSINH?",
+              "images": [],
               "options": [
                 "Nhiều học sinh có thể cùng thuộc một lớp.",
                 "Mỗi lớp phải có nhiều mã khác nhau.",
@@ -1482,6 +1595,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Vì sao bảng BAIHAT nên lưu mã nhạc sĩ tham chiếu bảng NHACSI thay vì chép lại tiểu sử nhạc sĩ ở mỗi bài hát?",
+              "images": [],
               "options": [
                 "Để các bài hát cùng nhạc sĩ phải có cùng tên.",
                 "Để bỏ hẳn thông tin nhạc sĩ khỏi CSDL.",
@@ -1495,6 +1609,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Bảng SACH(MaSach, TenSach, NamXB) quy định mỗi bản sách có một mã duy nhất và không trống. Tên và năm có thể trùng. Chọn khóa chính phù hợp.",
+              "images": [],
               "options": [
                 "TenSach",
                 "NamXB",
@@ -1508,6 +1623,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "LOP có hai bản ghi (L1, 11A), (L2, 11B) theo thứ tự MaLop, TenLop. HOCSINH có bản ghi (H03, Mai, L2) theo thứ tự MaHS, HoTen, MaLop. Mai học lớp nào?",
+              "images": [],
               "options": [
                 "11A",
                 "H03",
@@ -1521,6 +1637,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Bảng TACGIA chỉ có các mã T01 và T02. MaTG của SACH bắt buộc tham chiếu TACGIA. Bản ghi nào vi phạm yêu cầu này nếu các mã sách đều mới?",
+              "images": [],
               "options": [
                 "S01, Học vẽ, T01",
                 "S02, Tuổi thơ, T02",
@@ -1534,6 +1651,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Bảng KETQUA(MaHS, MaMon, Diem) lưu đúng một điểm cuối kì cho mỗi cặp học sinh và môn trong một kì. Một em học nhiều môn, mỗi môn có nhiều em. Khóa tối thiểu phù hợp là gì?",
+              "images": [],
               "options": [
                 "Cặp MaHS và MaMon",
                 "MaHS",
@@ -1547,6 +1665,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "Một học sinh có thể mượn lại cùng một bản sách nhiều lần, kể cả trong ngày. Bảng MUON cần phân biệt mọi lượt và liên kết được với người mượn, bản sách. Cấu trúc nào phù hợp nhất?",
+              "images": [],
               "options": [
                 "Dùng MaHS làm khóa chính, mỗi em chỉ giữ một dòng.",
                 "Dùng MaLuot duy nhất làm khóa chính, lưu MaHS, MaSach và thời điểm mượn.",
@@ -1560,6 +1679,7 @@
               "points": 1,
               "lessonCode": "Bài 13",
               "question": "NHACSI có (N1, An), (N2, Bình). BAIHAT có (B1, N2), (B2, N1), (B3, N2) theo thứ tự mã bài, mã nhạc sĩ. DANHSACH chứa B1, B2, B3, mỗi bài một lần. Kết quả đếm theo tác giả là gì?",
+              "images": [],
               "options": [
                 "An 2 bài, Bình 1 bài.",
                 "An 1 bài, Bình 2 bài.",
@@ -1575,6 +1695,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 1",
               "context": "Khi làm báo cáo, Hà mở Word trên Windows rồi lưu tệp vào SSD.",
+              "images": [],
               "explanation": "Windows quản lí việc ghi tệp theo yêu cầu của Word. SSD là phần cứng thực hiện lưu trữ.",
               "items": [
                 {
@@ -1608,6 +1729,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 1",
               "context": "Nhóm học tập lập dòng thời gian với ba mốc gồm Windows 1.0 năm 1985, Windows 3.0 năm 1990 và Linux năm 1991.",
+              "images": [],
               "explanation": "Các mốc cho biết thứ tự thời gian. Windows và Linux thuộc hai dòng hệ điều hành khác nhau.",
               "items": [
                 {
@@ -1641,7 +1763,8 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 1",
               "context": "Thảo mở cùng một tài liệu trên điện thoại Android và máy tính Windows bằng hai phiên bản của một ứng dụng.",
-              "explanation": "Kiểm tra từng nhận định theo nội dung bài học.",
+              "images": [],
+              "explanation": "",
               "items": [
                 {
                   "key": "115a",
@@ -1674,6 +1797,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 3",
               "context": "Trang giới thiệu ứng dụng ghi “Miễn phí cho cá nhân, không cho phép phân phối lại”.",
+              "images": [],
               "explanation": "Quyền sử dụng cá nhân và quyền phân phối bộ cài là hai quyền riêng biệt.",
               "items": [
                 {
@@ -1707,6 +1831,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 3",
               "context": "Nhóm sử dụng một chương trình theo GNU GPL. Một thành viên đề nghị thu phí dịch vụ hỗ trợ cài đặt.",
+              "images": [],
               "explanation": "Phí dịch vụ không làm thay đổi các quyền mà giấy phép cấp cho người nhận.",
               "items": [
                 {
@@ -1740,6 +1865,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 3",
               "context": "Bình tạo báo cáo trên Google Tài liệu, đặt tên rồi chờ trạng thái xác nhận đã lưu vào Drive.",
+              "images": [],
               "explanation": "Tên tệp không quyết định loại tài liệu. Bản trực tuyến đã lưu có thể mở lại qua tài khoản được cấp quyền.",
               "items": [
                 {
@@ -1773,6 +1899,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 4",
               "context": "Máy tính của An ghi CPU 3,2 GHz, RAM 16 GB, SSD 512 GB.",
+              "images": [],
               "explanation": "GHz đo tần số. RAM và SSD đều có dung lượng tính bằng GB nhưng đảm nhiệm hai chức năng khác nhau.",
               "items": [
                 {
@@ -1806,6 +1933,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 4",
               "context": "Mạch có đầu ra X = (A OR B) AND (NOT B).",
+              "images": [],
               "explanation": "B phải bằng 0 để đầu vào thứ hai của AND bằng 1. Khi đó A cũng phải bằng 1 để đèn đầu ra sáng.",
               "items": [
                 {
@@ -1839,6 +1967,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 4",
               "context": "Một bạn cộng hai số nhị phân 111 và 001 theo từng cột từ phải sang trái.",
+              "images": [],
               "explanation": "Số nhớ truyền qua cả ba cột. Phép tính tương ứng trong hệ thập phân là 7 + 1 = 8, viết ở hệ nhị phân là 1000.",
               "items": [
                 {
@@ -1872,6 +2001,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 5",
               "context": "Tài liệu máy in ghi “A4, 1200 dpi, 25 trang/phút, USB”.",
+              "images": [],
               "explanation": "Tốc độ danh định là 25 trang/phút. Muốn biết có kết nối không dây hay không cần xem thêm thông số mạng.",
               "items": [
                 {
@@ -1905,6 +2035,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 5",
               "context": "Nhóm nối máy tính với màn hình qua VGA. Hình ảnh đã xuất hiện nhưng không nghe tiếng từ loa của màn hình.",
+              "images": [],
               "explanation": "Cần kiểm tra đường truyền âm thanh và thiết bị phát được chọn. VGA không mang tín hiệu âm thanh.",
               "items": [
                 {
@@ -1938,6 +2069,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 5",
               "context": "Một bàn phím Bluetooth còn pin, đang ghép đôi với máy cũ. Máy mới hỗ trợ Bluetooth nhưng chưa bật chức năng này.",
+              "images": [],
               "explanation": "Thực hiện đúng hướng dẫn chuyển thiết bị của bàn phím, sau đó kiểm tra bằng cách gõ thử.",
               "items": [
                 {
@@ -1971,6 +2103,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 6",
               "context": "Huy tải ảnh từ máy lên Drive thành công qua trình duyệt. Thư mục trên máy không đồng bộ với Drive.",
+              "images": [],
               "explanation": "Hai bản được lưu riêng. Việc tải lên không tự cấp quyền xem cho người khác.",
               "items": [
                 {
@@ -2004,6 +2137,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 6",
               "context": "Một tài liệu hạn chế được chia sẻ trực tiếp cho An với quyền sửa và Bình với quyền xem. Không có nguồn cấp quyền khác.",
+              "images": [],
               "explanation": "Quyền xem, quyền sửa và quyền sở hữu có phạm vi khác nhau. Liên kết hạn chế vẫn kiểm tra tài khoản.",
               "items": [
                 {
@@ -2037,6 +2171,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 6",
               "context": "Lớp lập thư mục “Tin học 11”, bên trong có “HKI” và “HKII”. Nhóm định chia sẻ sản phẩm đã hoàn thành.",
+              "images": [],
               "explanation": "Nên chia sẻ đúng tệp và đúng quyền. Quyền trên Drive không kiểm soát bản sao đã tải về máy riêng.",
               "items": [
                 {
@@ -2070,6 +2205,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 9",
               "context": "Một cửa sổ bật lên báo máy nhiễm virus, yêu cầu gọi ngay số hỗ trợ trên màn hình và trả tiền để sửa.",
+              "images": [],
               "explanation": "Thông tin liên hệ do bên đưa ra cảnh báo cung cấp có thể dẫn trở lại chính bên đó.",
               "items": [
                 {
@@ -2103,6 +2239,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 9",
               "context": "Một người tự xưng là nhân viên giao hàng, yêu cầu gửi OTP để hủy đơn mà em không đặt.",
+              "images": [],
               "explanation": "Biết địa chỉ không chứng minh danh tính. OTP có thể dùng để xác nhận một thao tác trên tài khoản của em.",
               "items": [
                 {
@@ -2136,6 +2273,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 9",
               "context": "Chi muốn đăng ảnh hoạt động nhóm. Một bạn đề nghị không xuất hiện trong ảnh công khai.",
+              "images": [],
               "explanation": "Có thể chia sẻ hoạt động chung bằng một ảnh phù hợp mà vẫn tôn trọng mong muốn của từng người.",
               "items": [
                 {
@@ -2169,6 +2307,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 10",
               "context": "Thủ thư ghi một lượt mượn mới, sửa mã sách nhập nhầm rồi xem danh sách sách chưa trả.",
+              "images": [],
               "explanation": "Thêm và sửa làm thay đổi dữ liệu. Có thể lọc các lượt cần xem mà vẫn giữ lịch sử mượn trả.",
               "items": [
                 {
@@ -2202,6 +2341,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 10",
               "context": "Một lớp có 40 học sinh. Kết quả môn Tin học gồm 8 Tốt, 16 Khá, 14 Đạt và 2 Chưa đạt.",
+              "images": [],
               "explanation": "Hai trong 40 học sinh tương ứng 5%. Muốn biết họ tên cần truy xuất danh sách kết quả cá nhân.",
               "items": [
                 {
@@ -2235,6 +2375,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 10",
               "context": "Cửa hàng quét mã sản phẩm để ghi nhận từng món bán ra. Hệ thống có sẵn danh mục mã hàng và đơn giá.",
+              "images": [],
               "explanation": "Máy quét thu nhận mã. Phần mềm tra giá và xử lí số lượng nên lượt quét thừa có thể làm sai tổng tiền.",
               "items": [
                 {
@@ -2268,6 +2409,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 11",
               "context": "Một CSDL quản lí thi quy định mỗi thí sinh có một số báo danh duy nhất trong kì thi, điểm thuộc đoạn từ 0 đến 10.",
+              "images": [],
               "explanation": "Tính toàn vẹn được đánh giá theo quy tắc của dữ liệu. Xác nhận thao tác không thay đổi miền điểm hợp lệ.",
               "items": [
                 {
@@ -2301,6 +2443,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 11",
               "context": "Hai bộ phận cùng dùng danh sách học sinh. Một bộ phận sửa lớp hiện tại trong bản riêng, bộ phận kia vẫn dùng bản cũ.",
+              "images": [],
               "explanation": "Tên tệp không phản ánh tình trạng cập nhật. Một nguồn dùng chung giúp các bộ phận tra cứu cùng dữ liệu hiện thời.",
               "items": [
                 {
@@ -2334,6 +2477,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 11",
               "context": "CSDL câu lạc bộ ghi 30 thành viên, trong đó 18 em tham gia buổi thứ nhất và 12 em tham gia buổi thứ hai. Mỗi em được ghi tối đa một lần trong mỗi buổi.",
+              "images": [],
               "explanation": "Một em có thể dự cả hai buổi. Số lượt không cho biết danh tính hoặc số người khác nhau nếu thiếu dữ liệu chi tiết.",
               "items": [
                 {
@@ -2367,6 +2511,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 12",
               "context": "Một hệ thống thư viện có dữ liệu sách và lượt mượn, phần mềm MySQL và ứng dụng dành cho thủ thư.",
+              "images": [],
               "explanation": "MySQL là hệ quản trị. Ứng dụng cung cấp giao diện nghiệp vụ và gửi yêu cầu đến hệ quản trị để xử lí dữ liệu.",
               "items": [
                 {
@@ -2400,6 +2545,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 12",
               "context": "Ba cơ sở của một trường cùng dùng một hệ thống. Ban đầu dữ liệu chỉ đặt tại cơ sở A. Sau đó mỗi cơ sở lưu một phần dữ liệu và các phần được quản lí như một thể thống nhất qua mạng.",
+              "images": [],
               "explanation": "Cần xét nơi lưu dữ liệu và cách phối hợp giữa các phần. Số địa điểm truy cập không quyết định kiến trúc.",
               "items": [
                 {
@@ -2433,6 +2579,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 12",
               "context": "Câu lạc bộ tạo cấu trúc lưu hồ sơ, thêm một thành viên, sửa lớp của một bạn rồi đếm số thành viên từng khối.",
+              "images": [],
               "explanation": "Thêm và sửa tác động đến dữ liệu đã lưu. Phép đếm tổng hợp có thể thực hiện mà không sửa hồ sơ.",
               "items": [
                 {
@@ -2466,6 +2613,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 13",
               "context": "Bảng HOCSINH(MaHS, HoTen, MaLop) có ba dòng (H1, An, L1), (H2, An, L2), (H3, Hà, L1). MaHS là khóa chính.",
+              "images": [],
               "explanation": "Tên An lặp ở hai dòng. Mã H2 đã có nên không thể dùng cho một bản ghi mới.",
               "items": [
                 {
@@ -2499,6 +2647,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 13",
               "context": "Bảng LOP(MaLop, TenLop) có (L1, 11A), (L2, 11B). Bảng HOCSINH(MaHS, MaLop) có (H1, L2), (H2, L2). MaLop ở HOCSINH là khóa ngoài bắt buộc tham chiếu LOP.",
+              "images": [],
               "explanation": "Cả H1 và H2 đều mang mã L2. Mã lớp trong bảng học sinh phải xuất hiện trong bảng lớp.",
               "items": [
                 {
@@ -2532,6 +2681,7 @@
               "pointsPerItem": 0.5,
               "lessonCode": "Bài 13",
               "context": "Bảng THAMGIA(MaHS, MaCLB) ghi việc tham gia câu lạc bộ. Mỗi học sinh có thể vào nhiều câu lạc bộ và mỗi cặp chỉ ghi một lần. Hiện có (H1, C1), (H1, C2), (H2, C1).",
+              "images": [],
               "explanation": "H1 và C1 đều đã lặp khi xét từng cột. Ghép hai trường sẽ xác định được một lần tham gia duy nhất theo quy định.",
               "items": [
                 {
@@ -2561,7 +2711,8 @@
               ]
             }
           ],
-          "essays": []
+          "essays": [],
+          "shortAnswers": []
         },
         {
           "id": "custom-informatics-1798192162398",
