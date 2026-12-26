@@ -5,7 +5,7 @@
         {
           "id": "custom-biology-1798206742212",
           "title": "Test file ảnh",
-          "subtitle": "1 TN • 0 Đúng/Sai • 1 TLN • 0 Tự luận",
+          "subtitle": "Test file ảnh (Vật lí 11)",
           "isCustom": true,
           "mcQuestions": [
             {
@@ -13,6 +13,9 @@
               "points": 1,
               "lessonCode": "Test",
               "question": "Bối cảnh xung quanh nhân vật trong ảnh 1000011455.jpg là gì?",
+              "images": [
+                "./images/1000011455.jpg"
+              ],
               "options": [
                 "Bãi cỏ xanh",
                 "Mặt biển",
@@ -29,6 +32,9 @@
               "points": 5,
               "lessonCode": "Test",
               "question": "Quan sát hình ảnh 1000011455.jpg (nhân vật màu xanh nằm trên bãi cỏ) và cho biết hình ảnh có dạng hình gì?",
+              "images": [
+                "./images/1000011455.jpg"
+              ],
               "answer": "Hình tròn/bầu dục"
             }
           ],
