@@ -14,7 +14,7 @@
               "lessonCode": "Test",
               "question": "Bối cảnh xung quanh nhân vật trong ảnh là gì?",
               "images": [
-                "./IMG_20261206_211702.jpg"
+                "./images/IMG_20261206_211702.jpg"
               ],
               "options": [
                 "Bãi cỏ xanh",
