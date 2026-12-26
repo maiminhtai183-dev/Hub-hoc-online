@@ -12,9 +12,9 @@
               "id": "test_img_2",
               "points": 1,
               "lessonCode": "Test",
-              "question": "Bối cảnh xung quanh nhân vật trong ảnh 1000011455.jpg là gì?",
+              "question": "Bối cảnh xung quanh nhân vật trong ảnh là gì?",
               "images": [
-                "./images/1000011455.jpg"
+                "./images/IMG_20261206_211557.jpg"
               ],
               "options": [
                 "Bãi cỏ xanh",
@@ -31,9 +31,9 @@
               "id": "test_img_1",
               "points": 5,
               "lessonCode": "Test",
-              "question": "Quan sát hình ảnh 1000011455.jpg (nhân vật màu xanh nằm trên bãi cỏ) và cho biết hình ảnh có dạng hình gì?",
+              "question": "Quan sát hình ảnh nhân vật màu xanh nằm trên bãi cỏ và cho biết hình ảnh có dạng hình gì?",
               "images": [
-                "./images/1000011455.jpg"
+                "./images/IMG_20261206_211557.jpg"
               ],
               "answer": "Hình tròn/bầu dục"
             }
