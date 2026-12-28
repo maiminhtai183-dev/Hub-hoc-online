@@ -1457,6 +1457,59 @@
           ],
           "shortAnswers": [],
           "essays": []
+        },
+        {
+          "id": "custom-history-1798464334896",
+          "title": "Ôn Tự luận cuối kì 1",
+          "subtitle": "Đề cương cuối HK1 — Lịch sử 11 (6 câu Tự luận). Có gì đối chiếu lại đáp án giúp tui. Học trong giấy trước rồi mới vô đây ôn nha, coi như làm bài kiểm tra tự luận 🫪",
+          "isCustom": true,
+          "mcQuestions": [],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": [
+            {
+              "id": "1",
+              "lessonCode": "Bài 1",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "2",
+              "lessonCode": "Bài 1",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "3",
+              "lessonCode": "Bài 2",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "4",
+              "lessonCode": "Bài 2",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "5",
+              "lessonCode": "Bài 3",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "6",
+              "lessonCode": "Bài 3",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            }
+          ]
         }
       ],
       "hiddenModuleIds": [
