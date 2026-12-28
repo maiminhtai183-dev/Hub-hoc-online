@@ -694,82 +694,88 @@
       function scoreAndHighlightEssay(userRaw, expectedRaw) {
         const userNorm = normalizeEssayForCompare(userRaw);
         const expNorm = normalizeEssayForCompare(expectedRaw);
-        if (!expNorm) return { score: 0, maxScore: 10, html: escapeHtml(userRaw || ''), ratio: 0 };
-        if (!userNorm) return { score: 0, maxScore: 10, html: '<span class="text-rose-600 italic">Chưa nhập đáp án</span>', ratio: 0 };
+        if (!expNorm) {
+          return {
+            score: 0,
+            maxScore: 10,
+            html: escapeHtml(userRaw || ''),
+            ratio: 0
+          };
+        }
+        if (!userNorm) {
+          return {
+            score: 0,
+            maxScore: 10,
+            html: '<span class="text-rose-600 italic">Chưa nhập đáp án</span>',
+            ratio: 0
+          };
+        }
 
         const uTokens = userNorm.split(' ').filter(Boolean);
         const eTokens = expNorm.split(' ').filter(Boolean);
+        const m = uTokens.length;
+        const n = eTokens.length;
 
-        // LCS at token level for alignment
-        const m = uTokens.length, n = eTokens.length;
-        const dp = Array.from({ length: m + 1 }, function () { return new Array(n + 1).fill(0); });
+        const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
         for (let i = 1; i <= m; i++) {
           for (let j = 1; j <= n; j++) {
-            dp[i][j] = (uTokens[i - 1] === eTokens[j - 1]) ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+            dp[i][j] = uTokens[i - 1] === eTokens[j - 1]
+              ? dp[i - 1][j - 1] + 1
+              : Math.max(dp[i - 1][j], dp[i][j - 1]);
           }
         }
-        const matchedUser = new Array(m).fill(false);
-        let i = m, j = n, matchedCount = 0;
+
+        // Truy vết LCS để lấy cả phần dư/sai của bạn và phần thiếu so với đáp án mẫu
+        const ops = [];
+        let i = m;
+        let j = n;
+        let matchedCount = 0;
+
         while (i > 0 && j > 0) {
           if (uTokens[i - 1] === eTokens[j - 1]) {
-            matchedUser[i - 1] = true;
+            ops.push({ type: 'ok', text: uTokens[i - 1] });
             matchedCount++;
-            i--; j--;
+            i--;
+            j--;
           } else if (dp[i - 1][j] >= dp[i][j - 1]) {
+            ops.push({ type: 'extra', text: uTokens[i - 1] });
             i--;
           } else {
+            ops.push({ type: 'missing', text: eTokens[j - 1] });
             j--;
           }
         }
 
-        // Character-level diff for mismatched tokens (e.g. "bồn" vs "bốn" -> highlight "ố")
-        function highlightTokenAgainstExpected(tok) {
-          let bestExp = '';
-          let bestSim = -1;
-          for (let k = 0; k < eTokens.length; k++) {
-            const cand = eTokens[k];
-            let common = 0;
-            const len = Math.min(tok.length, cand.length);
-            for (let c = 0; c < len; c++) if (tok[c] === cand[c]) common++;
-            const sim = common / Math.max(tok.length, cand.length, 1);
-            if (sim > bestSim) { bestSim = sim; bestExp = cand; }
-          }
-          if (!bestExp || bestSim < 0.4) {
-            return '<span class="essay-diff-wrong">' + escapeHtml(tok) + '</span>';
-          }
-          const tChars = Array.from(tok), eChars = Array.from(bestExp);
-          const tm = tChars.length, en = eChars.length;
-          const cdp = Array.from({ length: tm + 1 }, function () { return new Array(en + 1).fill(0); });
-          for (let a = 1; a <= tm; a++) {
-            for (let b = 1; b <= en; b++) {
-              cdp[a][b] = (tChars[a - 1] === eChars[b - 1]) ? cdp[a - 1][b - 1] + 1 : Math.max(cdp[a - 1][b], cdp[a][b - 1]);
-            }
-          }
-          const keep = new Array(tm).fill(false);
-          let a = tm, b = en;
-          while (a > 0 && b > 0) {
-            if (tChars[a - 1] === eChars[b - 1]) { keep[a - 1] = true; a--; b--; }
-            else if (cdp[a - 1][b] >= cdp[a][b - 1]) a--;
-            else b--;
-          }
-          return tChars.map(function (ch, idx) {
-            return keep[idx] ? escapeHtml(ch) : '<span class="essay-diff-wrong">' + escapeHtml(ch) + '</span>';
-          }).join('');
+        while (i > 0) {
+          ops.push({ type: 'extra', text: uTokens[i - 1] });
+          i--;
         }
+        while (j > 0) {
+          ops.push({ type: 'missing', text: eTokens[j - 1] });
+          j--;
+        }
+        ops.reverse();
 
-        const renderedTokens = uTokens.map(function (tok, idx) {
-          if (matchedUser[idx]) return escapeHtml(tok);
-          return highlightTokenAgainstExpected(tok);
-        });
+        const html = ops.map((op) => {
+          if (op.type === 'ok') {
+            return escapeHtml(op.text);
+          }
+          if (op.type === 'extra') {
+            return '<span class="essay-diff-wrong">' + escapeHtml(op.text) + '</span>';
+          }
+          return '<span class="text-amber-700 bg-amber-100 rounded px-1 text-xs">[thiếu: ' + escapeHtml(op.text) + ']</span>';
+        }).join(' ');
 
-        // Penalize missing/extra ? and !
-        const uQ = (userRaw.match(/\?/g) || []).length, eQ = (expectedRaw.match(/\?/g) || []).length;
-        const uB = (userRaw.match(/!/g) || []).length, eB = (expectedRaw.match(/!/g) || []).length;
+        const uQ = (userRaw.match(/\?/g) || []).length;
+        const eQ = (expectedRaw.match(/\?/g) || []).length;
+        const uB = (userRaw.match(/!/g) || []).length;
+        const eB = (expectedRaw.match(/!/g) || []).length;
         const punctPenalty = Math.abs(uQ - eQ) * 0.08 + Math.abs(uB - eB) * 0.08;
 
-        const ratio = Math.max(0, Math.min(1, (matchedCount / Math.max(eTokens.length, 1)) - punctPenalty));
-        const score = Math.round(ratio * 10 * 10) / 10;
-        return { score: score, maxScore: 10, html: renderedTokens.join(' '), ratio: ratio };
+        const ratio = Math.max(0, Math.min(1, (matchedCount / Math.max(n, 1)) - punctPenalty));
+        const score = Math.round(ratio * 100) / 10;
+
+        return { score, maxScore: 10, html, ratio };
       }
 
       function shuffleArray(arr) { const c = arr.slice(); for (let i = c.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = c[i]; c[i] = c[j]; c[j] = t; } return c; }
@@ -1136,11 +1142,11 @@
               break;
             }
             case 'tf-select': {
+              if (touchDidScroll) break;
               const tkey = el.getAttribute('data-tf-key');
               const tval = el.getAttribute('data-tf-val') === 'true';
               if (isSubmitted || (instantModeEnabled && tfAnswers[tkey] !== undefined)) break;
-              const labelTxt = tval ? 'Đúng' : 'Sai';
-              openConfirm('Xác nhận chọn đáp án', 'Bạn có chắc chắn muốn chọn "' + labelTxt + '" cho ý này?', function () {
+              const applyTf = function () {
                 tfAnswers[tkey] = tval;
                 if (instantModeEnabled) {
                   let isOk = false;
@@ -1148,9 +1154,16 @@
                   if (isOk) playCorrectSound(); else playWrongSound();
                 }
                 renderApp();
-              }, function () { renderApp(); });
+              };
+              if (!instantModeEnabled) {
+                applyTf();
+                break;
+              }
+              const labelTxt = tval ? 'Đúng' : 'Sai';
+              openConfirm('Xác nhận chọn đáp án', 'Bạn có chắc chắn muốn chọn "' + labelTxt + '" cho ý này? (Sau khi chọn sẽ khoá đáp án)', applyTf, function () { renderApp(); });
               break;
             }
+
             case 'quiz-toggle-instant': {
               instantModeEnabled = !instantModeEnabled;
               if (instantModeEnabled) { wrongTargets = []; wrongDismissed = true; isSubmitted = false; }
@@ -1184,6 +1197,34 @@
           }
         } catch (err) { showErrorBanner('Lỗi thao tác (' + action + '): ' + (err && err.message ? err.message : 'không xác định')); }
       });
+      let touchStartPos = null;
+      let touchDidScroll = false;
+      const SCROLL_SLOP_PX = 10;
+
+      document.addEventListener('touchstart', function (e) {
+        const t = e.touches && e.touches[0];
+        if (!t) return;
+        touchStartPos = { x: t.clientX, y: t.clientY };
+        touchDidScroll = false;
+      }, { passive: true });
+
+      document.addEventListener('touchmove', function (e) {
+        if (!touchStartPos || touchDidScroll) return;
+        const t = e.touches && e.touches[0];
+        if (!t) return;
+        const dx = Math.abs(t.clientX - touchStartPos.x);
+        const dy = Math.abs(t.clientY - touchStartPos.y);
+        if (dx > SCROLL_SLOP_PX || dy > SCROLL_SLOP_PX) {
+          touchDidScroll = true;
+        }
+      }, { passive: true });
+
+      document.addEventListener('touchend', function () {
+        touchStartPos = null;
+        setTimeout(function () {
+          touchDidScroll = false;
+        }, 60);
+      }, { passive: true });
 
       document.addEventListener('change', function (e) {
         const inp = e.target.closest('input[type="radio"][data-qid]');
@@ -1191,23 +1232,33 @@
         try {
           const raw = inp.getAttribute('data-qid');
           const qid = isNaN(Number(raw)) ? raw : Number(raw);
-          if (instantModeEnabled && mcAnswers[qid] !== undefined) return;
           const orig = Number(inp.getAttribute('data-orig'));
+          if (touchDidScroll) {
+            inp.checked = mcAnswers[qid] === orig;
+            return;
+          }
+          if (instantModeEnabled && mcAnswers[qid] !== undefined) return;
           const qObj = activeMCList.find(function (q) { return q.id === qid; });
           const dispIdx = qObj ? qObj.optionOrder.indexOf(orig) : -1;
           const letter = dispIdx >= 0 ? LETTERS[dispIdx] : '';
-          playClickSound();
-          openConfirm('Xác nhận chọn đáp án', 'Bạn có chắc chắn muốn chọn đáp án ' + (letter ? letter + ' ' : '') + 'này không?', function () {
+          const applyMc = function () {
             mcAnswers[qid] = orig;
             if (instantModeEnabled && qObj) {
               if (orig === qObj.answer) playCorrectSound(); else playWrongSound();
             }
             renderApp();
-          }, function () {
+          };
+          playClickSound();
+          if (!instantModeEnabled) {
+            applyMc();
+            return;
+          }
+          openConfirm('Xác nhận chọn đáp án', 'Bạn có chắc chắn muốn chọn đáp án ' + (letter ? letter + ' ' : '') + 'này không? (Sau khi chọn sẽ khoá đáp án)', applyMc, function () {
             renderApp();
           });
         } catch (err) { showErrorBanner('Lỗi chọn đáp án: ' + (err && err.message ? err.message : 'không xác định')); }
       });
+
       document.addEventListener('input', function (e) { const ta = e.target.closest('textarea[data-essay-id]'); if (ta) { essayDrafts[ta.getAttribute('data-essay-id')] = ta.value; return; } const saInp = e.target.closest('input[data-sa-input]'); if (saInp && currentView === 'quiz' && !isSubmitted) { const sid = saInp.getAttribute('data-sa-input'); const raw = String(saInp.value || '').replace(/\./g, ','); if (raw === '') { saAnswers[sid] = ''; activeSAId = sid; renderApp(); const nextInp = document.querySelector('input[data-sa-input="' + CSS.escape(sid) + '"]'); if (nextInp) nextInp.focus(); return; } const v = validateShortAnswerChars(raw); if (!v.ok) { triggerShortAnswerError(sid, v.reason); return; } saAnswers[sid] = raw; activeSAId = sid; playClickSound(); renderApp(); const nextInp = document.querySelector('input[data-sa-input="' + CSS.escape(sid) + '"]'); if (nextInp) { nextInp.focus(); const len = nextInp.value.length; try { nextInp.setSelectionRange(len, len); } catch (_) {} } } });
       document.addEventListener('keydown', function (e) { if (e.target && e.target.id === 'pw-input' && e.key === 'Enter') { const b = document.getElementById('pw-submit-btn'); if (b) b.click(); } });
       window.addEventListener('resize', applySidebarState);
