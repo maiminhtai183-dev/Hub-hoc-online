@@ -1461,53 +1461,53 @@
         {
           "id": "custom-history-1798464334896",
           "title": "Ôn Tự luận cuối kì 1",
-          "subtitle": "Đề cương cuối HK1 — Lịch sử 11 (6 câu Tự luận). Có gì đối chiếu lại đáp án giúp tui. Học trong giấy trước rồi mới vô đây ôn nha, coi như làm bài kiểm tra tự luận 🫪",
+          "subtitle": "Lịch sử 11 — Ôn tập Tự luận (6 câu). Có gì đối chiếu lại đáp án giúp tui. Học trong giấy trước rồi mới vô đây ôn nha, coi như làm bài kiểm tra tự luận 🫪",
           "isCustom": true,
           "mcQuestions": [],
           "tfGroups": [],
           "shortAnswers": [],
           "essays": [
             {
-              "id": "1",
+              "id": "e1",
               "lessonCode": "Bài 1",
-              "prompt": "",
+              "prompt": "Tiền đề kinh tế và xã hội dẫn đến sự bùng nổ của các cuộc cách mạng tư sản thời cận đại.",
               "images": [],
-              "guide": ""
+              "guide": "-Về kinh tế: Phương thức sản xuất tư bản chủ nghĩa ra đời và ngày càng phát triển mạnh mẽ (trong nông nghiệp, công trường thủ công, thương nghiệp). Tuy nhiên, chính sách cai trị của nhà nước phong kiến hoặc thực dân lại kìm hãm, trói buộc sự phát triển này.\n-Về xã hội: Xuất hiện các giai cấp, tầng lớp mới đại diện cho phương thức sản xuất tư bản chủ nghĩa (tư sản, quý tộc mới, chủ nô tư sản hóa...). Họ có thế lực về kinh tế nhưng không có quyền lực chính trị tương xứng nên mâu thuẫn gay gắt với giai cấp thống trị phong kiến, thực dân. Đồng thời, quần chúng nhân dân (nông dân, công nhân, thị dân...) bị áp bức, bóc lột nặng nề cũng sẵn sàng đứng lên đấu tranh."
             },
             {
-              "id": "2",
+              "id": "e2",
               "lessonCode": "Bài 1",
-              "prompt": "",
+              "prompt": "Vì sao nói các cuộc cách mạng tư sản thời cận đại tuy mở ra thời đại mới tiến bộ hơn nhưng vẫn mang tính chất \"không triệt để\"?",
               "images": [],
-              "guide": ""
+              "guide": "-Tính tiến bộ: Đã lật đổ chế độ phong kiến, thực dân lỗi thời; xóa bỏ những rào cản kìm hãm kinh tế, mở đường cho chủ nghĩa tư bản phát triển; xác lập nền dân chủ tư sản với các quyền tự do, bình đẳng được ghi nhận trong hiến pháp.\n-Tính \"không triệt để\":\n+Về chính trị: Một số cuộc cách mạng vẫn thỏa hiệp, duy trì tàn dư của chế độ phong kiến (như ngôi vua trong chế độ quân chủ lập hiến).\n+Về kinh tế – xã hội: Không xóa bỏ được chế độ người bóc lột người mà chỉ thay thế chế độ bóc lột phong kiến bằng chế độ bóc lột tư bản chủ nghĩa; vấn đề ruộng đất của nông dân và quyền lợi cơ bản của người lao động chưa được giải quyết triệt để."
             },
             {
-              "id": "3",
+              "id": "e3",
               "lessonCode": "Bài 2",
-              "prompt": "",
+              "prompt": "Các đặc điểm cơ bản của chủ nghĩa tư bản hiện đại.",
               "images": [],
-              "guide": ""
+              "guide": "-Là chủ nghĩa tư bản độc quyền nhà nước và cao hơn là độc quyền xuyên quốc gia.\n-Có sức sản xuất phát triển cao dựa trên thành tựu của cuộc cách mạng khoa học – công nghệ hiện đại.\n-Lực lượng lao động có sự chuyển biến quan trọng về cơ cấu, trình độ chuyên môn, nghiệp vụ (tăng tỉ trọng lao động trí tuệ, dịch vụ).\n-Không ngừng tự điều chỉnh và thích nghi để tồn tại, phát triển trong bối cảnh mới.\n-Là một hệ thống thế giới và ngày càng mang tính toàn cầu."
             },
             {
-              "id": "4",
+              "id": "e4",
               "lessonCode": "Bài 2",
-              "prompt": "",
+              "prompt": "Phân tích những tiềm năng và thách thức của chủ nghĩa tư bản hiện đại.",
               "images": [],
-              "guide": ""
+              "guide": "-Tiềm năng:\n+Có trình độ sản xuất phát triển cao, đi đầu trong việc ứng dụng thành tựu khoa học – công nghệ .\n+Có bề dày kinh nghiệm quản lí kinh tế, hệ thống pháp chế hoàn chỉnh và khả năng tự điều chỉnh để thích nghi với biến động.\n-Thách thức:\n+Khó giải quyết triệt để những mâu thuẫn nội tại.\n+Các cuộc khủng hoảng kinh tế, tài chính, tiền tệ mang tính chu kì vẫn thường xuyên xảy ra.\n+Vấn đề bất bình đẳng xã hội, phân hóa giàu nghèo ngày càng sâu sắc và các vấn đề an sinh xã hội, phân biệt chủng tộc.\n+Những vấn đề toàn cầu nảy sinh từ quá trình phát triển như ô nhiễm môi trường, biến đổi khí hậu, cạn kiệt tài nguyên."
             },
             {
-              "id": "5",
+              "id": "e5",
               "lessonCode": "Bài 3",
-              "prompt": "",
+              "prompt": "Nêu ý nghĩa sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết.",
               "images": [],
-              "guide": ""
+              "guide": "Ý nghĩa trong nước:\n-Đáp ứng lợi ích chung của các dân tộc trên đất nước Xô viết.\n-Tạo điều kiện để các nước Cộng hòa phát triển nhanh kinh tế – xã hội và nâng cao vị thế quốc tế của Liên Xô.\n-Mở ra con đường giải quyết đúng đắn vấn đề dân tộc trên cơ sở bình đẳng và giúp đỡ lẫn nhau.\nÝ nghĩa quốc tế:\n-Liên Xô trở thành biểu tượng và chỗ dựa lớn về tinh thần, vật chất cho phong trào cách mạng thế giới.\n-Cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ Latinh, đồng thời đặt tiền đề cho sự hình thành hệ thống xã hội chủ nghĩa thế giới."
             },
             {
-              "id": "6",
+              "id": "e6",
               "lessonCode": "Bài 3",
-              "prompt": "",
+              "prompt": "Phân tích những yếu tố khách quan dẫn đến sự thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết.",
               "images": [],
-              "guide": ""
+              "guide": "-Yêu cầu bảo vệ thành quả cách mạng: Sau cách mạng, chính quyền Xô viết non trẻ phải đối mặt với sự chống phá quyết liệt của thù trong, giặc ngoài. Các nước cộng hòa Xô viết phải liên minh chặt chẽ về quân sự và kinh tế để tạo thành sức mạnh chung đánh bại kẻ thù.\n-Sự chênh lệch về trình độ phát triển: Trước khi hợp nhất, các nước cộng hòa Xô viết có sự phát triển không đồng đều về kinh tế, văn hóa, chính trị (do hậu quả của chế độ cũ để lại). Nhiều nước có nền kinh tế lạc hậu, khó có thể tự đứng vững nếu hoạt động riêng lẻ.\n-Yêu cầu khôi phục kinh tế và xây dựng chủ nghĩa xã hội: Sau chiến tranh, đất nước bị tàn phá nặng nề. Nhiệm vụ khôi phục kinh tế, phát triển văn hóa và xây dựng chủ nghĩa xã hội đòi hỏi phải tập trung, thống nhất mọi nguồn lực (nhân lực, tài lực, vật lực) của tất cả các dân tộc trong một nhà nước liên bang thống nhất."
             }
           ]
         }
