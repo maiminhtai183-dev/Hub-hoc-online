@@ -1293,11 +1293,12 @@
               renderApp();
             }
           };
+          playClickSound();          
           if (!instantModeEnabled) {
             applyMc();
             return;
           }
-          playClickSound();
+          
           openConfirm('Xác nhận chọn đáp án', 'Bạn có chắc chắn muốn chọn đáp án ' + (letter ? letter + ' ' : '') + 'này không? (Sau khi chọn sẽ khoá đáp án)', applyMc, function () {
             renderApp();
           });
