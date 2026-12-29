@@ -4077,7 +4077,7 @@
               "id": 2,
               "points": 0.25,
               "lessonCode": "Bài 1",
-              "question": "Một con lắc lò xo nằm ngang dao động điều hòa, bỏ qua ma sát. Chọn mốc tính thế năng tại vị trí cân bằng. Khi vật đi qua vị trí cân bằng thì",
+              "question": "Trong dao động điều hòa với phương trình x = Acos(ωt + φ), đại lượng nào đặc trưng cho độ lệch cực đại của vật so với vị trí cân bằng và luôn nhận giá trị dương?",
               "images": [],
               "options": [
                 "động năng bằng không, thế năng lớn nhất.",
@@ -4217,7 +4217,7 @@
               "id": 12,
               "points": 0.25,
               "lessonCode": "Bài 1",
-              "question": "Trong thực hành đo tần số âm bằng micro và dao động kí, màn hình hiển thị nhiều chu kì ổn định. Để giảm sai số khi xác định chu kì từ trục thời gian, nhóm học sinh nên",
+              "question": "Đâu không phải là nguyên nhân nào sau đây gây ra sai số khi thực hiện thí nghiệm đo tốc độ truyền âm trong không khí?",
               "images": [],
               "options": [
                 "dùng chiều cao của tín hiệu làm giá trị chu kì.",
@@ -4365,7 +4365,7 @@
                 "nguồn sóng.",
                 "điểm cực đại."
               ],
-              "answer": 0
+              "answer": 1
             },
             {
               "id": 23,
@@ -4374,18 +4374,18 @@
               "question": "Trên một sợi dây có sóng dừng với bước sóng là λ. Khoảng cách giữa hai nút sóng liền kề là",
               "images": [],
               "options": [
-                "λ/2.",
+                "λ2.",
                 "2λ.",
-                "λ/4.",
+                "λ4.",
                 "λ."
               ],
-              "answer": 1
+              "answer": 0
             },
             {
               "id": 24,
               "points": 0.25,
               "lessonCode": "Bài 2",
-              "question": "Trong bộ thí nghiệm đo tần số sóng âm (hình vẽ đề 2), bộ phận số (3) là",
+              "question": "Hình bên là bộ thí nghiệm đo tần số sóng âm? Bộ phận số (3) là",
               "images": [],
               "options": [
                 "micro.",
@@ -4547,7 +4547,7 @@
                 "một phần tư bước sóng.",
                 "hai bước sóng."
               ],
-              "answer": 1
+              "answer": 2
             },
             {
               "id": 36,
@@ -4561,7 +4561,7 @@
                 "Núm tắt nguồn điện chính của dao động kí.",
                 "Núm điều chỉnh độ sáng của điểm sáng trên màn hình."
               ],
-              "answer": 2
+              "answer": 1
             },
             {
               "id": 37,
@@ -4595,7 +4595,7 @@
               "id": 39,
               "points": 0.25,
               "lessonCode": "Bài 4",
-              "question": "Đồ thị li độ theo thời gian của một chất điểm dao động điều hoà (hình vẽ đề 4). Li độ của vật khi t = 0,1 s là bao nhiêu mét?",
+              "question": "Đồ thị li độ theo thời gian của một chất điểm dao động điều hoà được mô tả như hình vẽ. Li độ của vật khi t=0,1 s là bao nhiêu mét?",
               "images": [],
               "options": [
                 "0,2 m.",
@@ -4715,7 +4715,7 @@
                 "L = kλ",
                 "L = (k + 0,5)λ/2"
               ],
-              "answer": 1
+              "answer": 0
             },
             {
               "id": 48,
