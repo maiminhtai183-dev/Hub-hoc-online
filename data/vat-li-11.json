@@ -5184,7 +5184,7 @@
               "lessonCode": "Bài 2",
               "question": "Một sóng cơ có tần số 10 Hz, bước sóng 0,4 m. Tính tốc độ truyền sóng (cm/s)?",
               "images": [],
-              "answer": "0,04"
+              "answer": "400"
             },
             {
               "id": "d2_6",
@@ -5214,7 +5214,7 @@
               "id": "d1_1",
               "points": 5,
               "lessonCode": "Bài 1",
-              "question": "Một vật dao động điều hòa có phương trình x=4cos(5π t+π/6) (x tính bằng cm, t tính bằng s). Tính tốc độ cực đại của vật theo cm/s. Làm tròn kết quả đến hàng phần mười.",
+              "question": "Một vật dao động điều hòa có phương trình x=4cos(5πt+π/6) (x tính bằng cm, t tính bằng s). Tính tốc độ cực đại của vật theo cm/s. Làm tròn kết quả đến hàng phần mười.",
               "images": [],
               "answer": "62,8"
             },
@@ -5222,7 +5222,7 @@
               "id": "d1_2",
               "points": 5,
               "lessonCode": "Bài 1",
-              "question": "Một vật dao động điều hòa có phương trình x=0,06cos(4π t) (x tính bằng m, t tính bằng s). Tính độ lớn gia tốc cực đại của vật theo m/s². Làm tròn kết quả đến hàng phần trăm.",
+              "question": "Một vật dao động điều hòa có phương trình x=0,06cos(4πt) (x tính bằng m, t tính bằng s). Tính độ lớn gia tốc cực đại của vật theo m/s². Làm tròn kết quả đến hàng phần trăm.",
               "images": [],
               "answer": "9,47"
             },
