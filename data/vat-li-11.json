@@ -5012,11 +5012,96 @@
         {
           "id": "custom-physics-1798192683355",
           "title": "Ôn TLN cuối kì 1 (Đề 1,2,3,4)",
-          "subtitle": "Vật lí 11 — 4 Đề minh họa CK1: Trả lời ngắn (32 câu)",
+          "subtitle": "Vật lí 11 — 4 Đề minh họa CK1: Trả lời ngắn (32 câu) & Tự luận (12 bài)",
           "isCustom": true,
           "mcQuestions": [],
           "tfGroups": [],
-          "essays": [],
+          "essays": [
+            {
+              "id": "d1_tl1",
+              "lessonCode": "Bài 1",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d1_tl2",
+              "lessonCode": "Bài 1",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d1_tl3",
+              "lessonCode": "Bài 1",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d2_tl1",
+              "lessonCode": "Bài 2",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d2_tl2",
+              "lessonCode": "Bài 2",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d2_tl3",
+              "lessonCode": "Bài 2",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d3_tl1",
+              "lessonCode": "Bài 3",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d3_tl2",
+              "lessonCode": "Bài 3",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d3_tl3",
+              "lessonCode": "Bài 3",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d4_tl1",
+              "lessonCode": "Bài 4",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d4_tl2",
+              "lessonCode": "Bài 4",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            },
+            {
+              "id": "d4_tl3",
+              "lessonCode": "Bài 4",
+              "prompt": "",
+              "images": [],
+              "guide": ""
+            }
+          ],
           "shortAnswers": [
             {
               "id": "d4_1",
@@ -5054,7 +5139,7 @@
               "id": "d4_5",
               "points": 5,
               "lessonCode": "Bài 4",
-              "question": "Một sóng vô tuyến có tần số 2·10⁸ Hz được truyền trong không trung với tốc độ 3·10⁸ m/s. Bước sóng của sóng đó là bao nhiêu mét?",
+              "question": "Một sóng vô tuyến có tần số 2.10^8 Hz được truyền trong không trung với tốc độ 3.10^8 m/s. Bước sóng của sóng đó là bao nhiêu mét ?",
               "images": [],
               "answer": "1,5"
             },
@@ -5182,7 +5267,7 @@
               "id": "d2_5",
               "points": 5,
               "lessonCode": "Bài 2",
-              "question": "Một sóng cơ có tần số 10 Hz, bước sóng 0,4 m. Tính tốc độ truyền sóng (theo đáp án gốc trong đề là cm/s)?",
+              "question": "Một sóng cơ có tần số 10 Hz, bước sóng 0,4 m. Tính tốc độ truyền sóng (cm/s)?",
               "images": [],
               "answer": "0,04"
             },
@@ -5214,7 +5299,7 @@
               "id": "d1_1",
               "points": 5,
               "lessonCode": "Bài 1",
-              "question": "Một vật dao động điều hòa có phương trình x = 4cos(5πt + π/6) (x tính bằng cm, t tính bằng s). Tính tốc độ cực đại của vật theo cm/s. Làm tròn kết quả đến hàng phần mười.",
+              "question": "Một vật dao động điều hòa có phương trình x=4cos(5π t+π/6) (x tính bằng cm, t tính bằng s). Tính tốc độ cực đại của vật theo cm/s. Làm tròn kết quả đến hàng phần mười.",
               "images": [],
               "answer": "62,8"
             },
@@ -5222,7 +5307,7 @@
               "id": "d1_2",
               "points": 5,
               "lessonCode": "Bài 1",
-              "question": "Một vật dao động điều hòa có phương trình x = 0,06cos(4πt) (x tính bằng m, t tính bằng s). Tính độ lớn gia tốc cực đại của vật theo m/s². Làm tròn kết quả đến hàng phần trăm.",
+              "question": "Một vật dao động điều hòa có phương trình x=0,06cos(4π t) (x tính bằng m, t tính bằng s). Tính độ lớn gia tốc cực đại của vật theo m/s². Làm tròn kết quả đến hàng phần trăm.",
               "images": [],
               "answer": "9,47"
             },
