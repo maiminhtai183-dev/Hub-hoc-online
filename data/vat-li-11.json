@@ -4077,7 +4077,7 @@
               "id": 2,
               "points": 0.25,
               "lessonCode": "Bài 1",
-              "question": "Trong dao động điều hòa với phương trình x = Acos(ωt + φ), đại lượng nào đặc trưng cho độ lệch cực đại của vật so với vị trí cân bằng và luôn nhận giá trị dương?",
+              "question": "Một con lắc lò xo nằm ngang dao động điều hòa, bỏ qua ma sát. Chọn mốc tính thế năng tại vị trí cân bằng. Khi vật đi qua vị trí cân bằng thì",
               "images": [],
               "options": [
                 "động năng bằng không, thế năng lớn nhất.",
@@ -4217,7 +4217,7 @@
               "id": 12,
               "points": 0.25,
               "lessonCode": "Bài 1",
-              "question": "Đâu không phải là nguyên nhân nào sau đây gây ra sai số khi thực hiện thí nghiệm đo tốc độ truyền âm trong không khí?",
+              "question": "Trong thực hành đo tần số âm bằng micro và dao động kí, màn hình hiển thị nhiều chu kì ổn định. Để giảm sai số khi xác định chu kì từ trục thời gian, nhóm học sinh nên",
               "images": [],
               "options": [
                 "dùng chiều cao của tín hiệu làm giá trị chu kì.",
@@ -4337,7 +4337,7 @@
                 "Tia X, tia gamma, tia hồng ngoại, tia tử ngoại, ánh sáng nhìn thấy, sóng vô tuyến.",
                 "Tia gamma, tia X, tia tử ngoại, ánh sáng nhìn thấy, sóng vô tuyến, tia hồng ngoại."
               ],
-              "answer": 1
+              "answer": 0
             },
             {
               "id": 21,
@@ -4374,9 +4374,9 @@
               "question": "Trên một sợi dây có sóng dừng với bước sóng là λ. Khoảng cách giữa hai nút sóng liền kề là",
               "images": [],
               "options": [
-                "λ2.",
+                "λ/2.",
                 "2λ.",
-                "λ4.",
+                "λ/4.",
                 "λ."
               ],
               "answer": 0
@@ -4737,7 +4737,7 @@
               "id": 1,
               "pointsPerItem": 0.25,
               "lessonCode": "Bài 1",
-              "context": "Một nhóm học sinh khảo sát dao động tự do của xe trượt gắn với lò xo trên đệm khí nằm ngang (bỏ qua ma sát và lực cản).",
+              "context": "Một nhóm học sinh khảo sát dao động tự do của xe trượt gắn với lò xo trên đệm khí nằm ngang. Nhóm thực hiện lần lượt:\nBước 1. Cố định một đầu lò xo, gắn đầu còn lại với xe; xác định vị trí cân bằng O.\nBước 2. Kéo xe lệch khỏi O một đoạn nhỏ dọc theo trục lò xo rồi thả nhẹ để xe bắt đầu dao động từ trạng thái nghỉ.\nBước 3. Dùng cảm biến ghi li độ của xe theo thời gian trong nhiều chu kì.\nBước 4. Biểu diễn đồ thị li độ – thời gian để phân tích chuyển động.\nCoi lò xo tuân theo định luật Hooke; bỏ qua ma sát và lực cản trong thời gian khảo sát.",
               "images": [],
               "explanation": "a) Đúng. b) Sai (khoảng thời gian giữa hai lần liên tiếp qua O là T/2). c) Đúng. d) Sai (từ biên về VTCB động năng tăng, thế năng giảm).",
               "items": [
@@ -4873,7 +4873,7 @@
               "id": 5,
               "pointsPerItem": 0.25,
               "lessonCode": "Bài 3",
-              "context": "Một nhóm học sinh thực hiện thí nghiệm khảo sát dao động tắt dần của con lắc lò xo trong các môi trường khác nhau: Bước 1: Xác định VTCB O. Bước 2: Thả nhẹ trong không khí (dao động ~40 chu kì). Bước 3: Nhúng trong nước (3 chu kì). Bước 4: Thay bằng dầu nhớt đặc (vật từ từ về O không dao động qua lại).",
+              "context": "Một nhóm học sinh thực hiện thí nghiệm khảo sát dao động tắt dần của con lắc lò xo trong các môi trường khác nhau:\n- Bước 1: Treo vật nặng vào lò xo thẳng đứng, xác định vị trí cân bằng O.\n- Bước 2: Kéo vật xuống dưới vị trí cân bằng O một đoạn 5 cm rồi thả nhẹ cho dao động trong không khí. Quan sát thấy biên độ giảm rất chậm và vật dao động được khoảng 40 chu kì mới dừng hẳn.\n- Bước 3: Nhúng toàn bộ vật nặng vào một bình nước, kéo vật lệch khỏi vị trí cân bằng 5 cm rồi thả nhẹ. Quan sát thấy vật chỉ dao động được 3 chu kì rồi dừng lại.\n- Bước 4: Thay nước bằng dầu nhớt đặc, kéo vật lệch khỏi vị trí cân bằng 5 cm rồi thả nhẹ thì thấy vật từ từ tiến về vị trí cân bằng O mà không dao động qua lại.",
               "images": [],
               "explanation": "a) Đúng: Có lực cản của không khí. b) Sai: Lực cản và độ nhớt càng lớn thì biên độ giảm càng nhanh. c) Đúng: Cơ năng chuyển hóa thành nội năng. d) Đúng: Lực cản quá lớn gây tắt dần tới hạn/quá tắt dần.",
               "items": [
