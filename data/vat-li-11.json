@@ -5011,95 +5011,95 @@
         },
         {
           "id": "custom-physics-1798192683355",
-          "title": "Ôn TLN cuối kì 1 (Đề 1,2,3,4)",
+          "title": "Ôn TLN - TL cuối kì 1 (Đề 1,2,3,4)",
           "subtitle": "Vật lí 11 — 4 Đề minh họa CK1: Trả lời ngắn (32 câu) & Tự luận (12 bài)",
           "isCustom": true,
           "mcQuestions": [],
           "tfGroups": [],
           "essays": [
             {
-              "id": "d1_tl1",
+              "id": "e1",
               "lessonCode": "Bài 1",
-              "prompt": "",
+              "prompt": "Một xe trượt dao động điều hòa theo phương trình x=6cos(2π t) (x tính bằng cm, t tính bằng s). Dùng giá trị π trên máy tính. a) Viết phương trình vận tốc và gia tốc của xe. b) Tính vận tốc và gia tốc của xe tại thời điểm t = 0,25 s. Kết quả thập phân làm tròn đến hàng phần trăm.",
               "images": [],
-              "guide": ""
+              "guide": "a) v = 12cos(2πt + π/2) cm/s; a = 240cos(2πt + π) cm/s². b) Tại t = 0,25 s: v ≈ -37,70 cm/s, a = 0 cm/s²."
             },
             {
-              "id": "d1_tl2",
+              "id": "e2",
               "lessonCode": "Bài 1",
-              "prompt": "",
+              "prompt": "Trong thí nghiệm Young, ánh sáng đơn sắc có bước sóng 0,6 μm; khoảng cách hai khe là 0,50 mm; màn đặt song song với mặt phẳng hai khe và cách mặt phẳng này 1,5 m. Kết quả thập phân làm tròn đến hàng phần mười. a) Tính khoảng vân trên màn theo mm. b) Tính khoảng cách giữa vân sáng bậc 1 và vân sáng bậc 5 ở cùng phía so với vân sáng trung tâm, theo mm.",
               "images": [],
-              "guide": ""
+              "guide": "a) i = 1,8 mm. b) d = 4i = 7,2 mm."
             },
             {
-              "id": "d1_tl3",
+              "id": "e3",
               "lessonCode": "Bài 1",
-              "prompt": "",
+              "prompt": "Một sợi dây dài 1,20 m có hai đầu cố định. Tốc độ truyền sóng trên dây là 24 m/s. Khi dây dao động với tần số 30 Hz, trên dây hình thành sóng dừng. a) Tính bước sóng trên dây theo m. Làm tròn kết quả đến hàng phần trăm. b) Xác định số bụng sóng và số nút sóng trên dây, kể cả hai đầu dây.",
               "images": [],
-              "guide": ""
+              "guide": "a) λ = 0,80 m. b) 3 bụng sóng, 4 nút sóng."
             },
             {
-              "id": "d2_tl1",
+              "id": "e4",
               "lessonCode": "Bài 2",
-              "prompt": "",
+              "prompt": "Hình bên là đồ thị biểu diễn sự phụ thuộc của vận tốc v theo thời gian t của một vật dao động điều hòa. a) Tính tần số góc của vật dao động? b) Tính biên độ dao động của vật?",
               "images": [],
-              "guide": ""
+              "guide": "a) 10π rad/s. b) 16 cm (theo đáp án đề)."
             },
             {
-              "id": "d2_tl2",
+              "id": "e5",
               "lessonCode": "Bài 2",
-              "prompt": "",
+              "prompt": "Trong một thí nghiệm Young về giao thoa ánh sáng, nguồn phát ra ánh sáng đơn sắc có bước sóng là 600 nm; khoảng cách giữa hai khe hẹp là 1 mm; khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là 2 m. a) Vân sáng bậc 5 cách vân sáng trung tâm bao nhiêu? b) Cho màn quan sát có kích thước là 25 mm. Tìm số vân sáng quan sát được ở trên màn?",
               "images": [],
-              "guide": ""
+              "guide": "a) 6 mm. b) 21 vân sáng."
             },
             {
-              "id": "d2_tl3",
+              "id": "e6",
               "lessonCode": "Bài 2",
-              "prompt": "",
+              "prompt": "Thực hiện thí nghiệm sóng dừng trên sợi dây dài 140 cm một đầu cố định và một đầu tự do với tần số 22 Hz, thu được hình ảnh bên. a) Trên dây có bao nhiêu nút sóng, bao nhiêu bụng sóng? b) Coi tốc độ truyền sóng trên sợi dây không đổi, thay đổi tần số từ 22 Hz đến 70 Hz thì số lần quan sát được hiện tượng sóng dừng trên dây là bao nhiêu?",
               "images": [],
-              "guide": ""
+              "guide": "a) 4 nút, 4 bụng. b) 20 lần."
             },
             {
-              "id": "d3_tl1",
+              "id": "e7",
               "lessonCode": "Bài 3",
-              "prompt": "",
+              "prompt": "Một vật nhỏ dao động điều hòa dọc theo trục Ox với phương trình x = 8cos(4πt − π/2) (x tính bằng cm, t tính bằng s). Dùng giá trị π trên máy tính. a) Viết phương trình vận tốc và phương trình gia tốc của vật. b) Tính tỉ số độ lớn giữa gia tốc cực đại và tốc độ cực đại của vật.",
               "images": [],
-              "guide": ""
+              "guide": "a) v = 32πcos(4πt) cm/s; a = -128π²cos(4πt - π/2) cm/s². b) a_max/v_max = 4π ≈ 12,56 rad/s."
             },
             {
-              "id": "d3_tl2",
+              "id": "e8",
               "lessonCode": "Bài 3",
-              "prompt": "",
+              "prompt": "Trong thí nghiệm Young về giao thoa ánh sáng, ánh sáng đơn sắc dùng trong thí nghiệm có bước sóng λ = 0,55 μm; khoảng cách giữa hai khe hẹp là a = 0,50 mm; màn quan sát đặt song song với mặt phẳng chứa hai khe và cách mặt phẳng này một khoảng D = 2,0 m. Kết quả thập phân làm tròn đến hàng phần mười. a) Tính khoảng vân giao thoa trên màn theo mm. b) Tính khoảng cách giữa vân sáng bậc 2 và vân sáng bậc 6 nằm ở cùng một phía so với vân sáng trung tâm theo mm.",
               "images": [],
-              "guide": ""
+              "guide": "a) i = 2,2 mm. b) Δx = 8,8 mm."
             },
             {
-              "id": "d3_tl3",
+              "id": "e9",
               "lessonCode": "Bài 3",
-              "prompt": "",
+              "prompt": "Một sợi dây đàn hồi dài 1,50 m có hai đầu cố định. Tốc độ truyền sóng trên dây là 30 m/s. Khi dây dao động với chu kì 0,025 s, trên dây hình thành sóng dừng ổn định. a) Tính tần số và bước sóng trên dây. b) Xác định số bụng sóng và số nút sóng quan sát được trên dây (kể cả hai đầu dây).",
               "images": [],
-              "guide": ""
+              "guide": "a) f = 40 Hz, λ = 0,75 m. b) 4 bụng sóng, 5 nút sóng."
             },
             {
-              "id": "d4_tl1",
+              "id": "e10",
               "lessonCode": "Bài 4",
-              "prompt": "",
+              "prompt": "Một chất điểm dao động điều hòa có phương trình x=5cos2t (x tính bằng cm, t tính bằng s). a) Tính vận tốc cực đại của chất điểm. b) Viết phương trình vận tốc của chất điểm.",
               "images": [],
-              "guide": ""
+              "guide": "a) 10 cm/s. b) v = -10sin2t (cm/s)."
             },
             {
-              "id": "d4_tl2",
+              "id": "e11",
               "lessonCode": "Bài 4",
-              "prompt": "",
+              "prompt": "Trong một thí nghiệm Young về giao thoa ánh sáng, khoảng cách giữa hai khe là a=1 mm, khoảng cách từ hai khe đến màn quan sát là D=2 m. Nguồn sáng phát ra ánh sáng đơn sắc có bước sóng λ=0,6 μm. a) Tính khoảng vân giao thoa i. b) Xác định vị trí vân sáng bậc 3 trên màn quan sát.",
               "images": [],
-              "guide": ""
+              "guide": "a) 1,2 mm. b) 3,6 mm."
             },
             {
-              "id": "d4_tl3",
+              "id": "e12",
               "lessonCode": "Bài 4",
-              "prompt": "",
+              "prompt": "Một sợi dây đàn hồi AB dài 1 m có hai đầu cố định. Khi kích thích cho dây dao động với tần số f=20 Hz thì trên dây xuất hiện sóng dừng, biết tốc độ truyền sóng trên dây là v=10 m/s. a) Tính bước sóng của sóng trên dây. b) Tính số bụng sóng và số nút sóng trên dây (kể cả hai đầu A và B).",
               "images": [],
-              "guide": ""
+              "guide": "a) 50 cm. b) 4 bụng, 5 nút."
             }
           ],
           "shortAnswers": [
