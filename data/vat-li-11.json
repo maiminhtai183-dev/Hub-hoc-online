@@ -4927,6 +4927,7 @@
               "points": 5,
               "lessonCode": "Bài 4",
               "question": "Một vật dao động điều hòa có phương trình x = 4cos(πt) cm. Biên độ dao động của vật bằng bao nhiêu cm?",
+              "images": [],
               "answer": "4"
             },
             {
@@ -4934,6 +4935,7 @@
               "points": 5,
               "lessonCode": "Bài 4",
               "question": "Một vật dao động điều hòa có phương trình x = 6cos(2πt) cm. Chu kì dao động của vật bằng bao nhiêu giây?",
+              "images": [],
               "answer": "1"
             },
             {
@@ -4941,6 +4943,7 @@
               "points": 5,
               "lessonCode": "Bài 4",
               "question": "Một vật nhỏ dao động điều hoà với biên độ A = 6 cm và tần số góc ω = 10 rad/s. Tính gia tốc của vật (đơn vị cm/s²) khi li độ của vật là x = -2 cm?",
+              "images": [],
               "answer": "200"
             },
             {
@@ -4948,6 +4951,7 @@
               "points": 5,
               "lessonCode": "Bài 4",
               "question": "Cho vật dao động điều hòa có đồ thị li độ – thời gian (hình vẽ đề 4). Lấy π = 3,14. Vận tốc của vật tại thời điểm t = 3 s bằng bao nhiêu cm/s? (Kết quả làm tròn đến chữ số thập phân thứ nhất).",
+              "images": [],
               "answer": "15,7"
             },
             {
@@ -4955,6 +4959,7 @@
               "points": 5,
               "lessonCode": "Bài 4",
               "question": "Một sóng vô tuyến có tần số 2·10⁸ Hz được truyền trong không trung với tốc độ 3·10⁸ m/s. Bước sóng của sóng đó là bao nhiêu mét?",
+              "images": [],
               "answer": "1,5"
             },
             {
@@ -4962,6 +4967,7 @@
               "points": 5,
               "lessonCode": "Bài 4",
               "question": "Hai nguồn sóng nước kết hợp S1, S2 dao động cùng pha, đặt cách nhau 16 cm. Một điểm M nằm trên đoạn nối hai nguồn, cách S1 một khoảng d1 = 13 cm và cách S2 một khoảng d2 = 7 cm. Biết rằng giữa điểm M và đường trung trực của S1S2 có 2 cực đại giao thoa khác, và M là một cực đại giao thoa. Bước sóng của sóng nước là bao nhiêu cm?",
+              "images": [],
               "answer": "2"
             },
             {
@@ -4969,6 +4975,7 @@
               "points": 5,
               "lessonCode": "Bài 4",
               "question": "Một sợi dây đàn hồi dài 100 cm, có hai đầu A, B cố định, kể cả hai nút A, B trên dây đếm được năm nút sóng. Biết tần số rung của sợi dây là f = 100 Hz. Tốc độ truyền sóng trên dây bằng bao nhiêu m/s?",
+              "images": [],
               "answer": "50"
             },
             {
@@ -4976,6 +4983,7 @@
               "points": 5,
               "lessonCode": "Bài 4",
               "question": "Trên một sợi dây đàn hồi dài 1 m, hai đầu cố định, đang có sóng dừng với 9 nút sóng (kể cả hai đầu dây). Bước sóng của sóng truyền trên dây là bao nhiêu mét?",
+              "images": [],
               "answer": "0,25"
             },
             {
@@ -4983,6 +4991,7 @@
               "points": 5,
               "lessonCode": "Bài 3",
               "question": "Một vật dao động điều hòa có phương trình x = 5cos(4πt − π/3) (x tính bằng cm, t tính bằng s). Tính tốc độ cực đại của vật theo cm/s. (Làm tròn kết quả đến hàng phần mười).",
+              "images": [],
               "answer": "62,8"
             },
             {
@@ -4990,6 +4999,7 @@
               "points": 5,
               "lessonCode": "Bài 3",
               "question": "Một con lắc lò xo dao động điều hòa theo phương trình x = 0,08cos(5πt) (x tính bằng m, t tính bằng s). Tính độ lớn gia tốc cực đại của vật theo m/s². Lấy π = 3,1416 (làm tròn kết quả đến hàng phần mười).",
+              "images": [],
               "answer": "19,7"
             },
             {
@@ -4997,6 +5007,7 @@
               "points": 5,
               "lessonCode": "Bài 3",
               "question": "Một chất điểm dao động điều hòa với tần số góc ω = 5 rad/s. Tại thời điểm vật có li độ x = −2 cm, tính gia tốc của chất điểm theo cm/s².",
+              "images": [],
               "answer": "50"
             },
             {
@@ -5004,6 +5015,7 @@
               "points": 5,
               "lessonCode": "Bài 3",
               "question": "Một vật dao động điều hòa với biên độ 10 cm và tần số góc 3 rad/s. Tính tốc độ của vật khi vật đi qua vị trí có li độ x = 6 cm, theo cm/s.",
+              "images": [],
               "answer": "24"
             },
             {
@@ -5011,6 +5023,7 @@
               "points": 5,
               "lessonCode": "Bài 3",
               "question": "Một sóng cơ lan truyền trên mặt nước với tần số 8 Hz. Người ta đo được khoảng cách giữa 5 đỉnh sóng liên tiếp trên cùng một phương truyền sóng là 1,2 m. Tính tốc độ truyền sóng trên mặt nước theo m/s. (Làm tròn kết quả đến hàng phần mười).",
+              "images": [],
               "answer": "2,4"
             },
             {
@@ -5018,6 +5031,7 @@
               "points": 5,
               "lessonCode": "Bài 3",
               "question": "Trong thí nghiệm Young về giao thoa ánh sáng, nguồn phát ánh sáng đơn sắc có bước sóng λ = 0,5 μm; khoảng cách giữa hai khe hẹp là a = 0,4 mm; khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là D = 1,6 m. Tính khoảng vân giao thoa trên màn theo mm.",
+              "images": [],
               "answer": "2"
             },
             {
@@ -5025,6 +5039,7 @@
               "points": 5,
               "lessonCode": "Bài 3",
               "question": "Trên một sợi dây đàn hồi căng ngang đang có sóng dừng ổn định với bước sóng λ = 0,64 m. Tính khoảng cách giữa một nút sóng và một bụng sóng liền kề nhau theo m. (Làm tròn kết quả đến hàng phần trăm).",
+              "images": [],
               "answer": "0,16"
             },
             {
@@ -5032,6 +5047,7 @@
               "points": 5,
               "lessonCode": "Bài 3",
               "question": "Một sợi dây đàn hồi dài 1,80 m, hai đầu cố định, đang có sóng dừng với 4 bụng sóng. Tần số dao động của dây là 50 Hz. Tính tốc độ truyền sóng trên dây theo m/s.",
+              "images": [],
               "answer": "45"
             },
             {
@@ -5039,6 +5055,7 @@
               "points": 5,
               "lessonCode": "Bài 2",
               "question": "Một chất điểm dao động điều hoà theo phương trình x = 8cos(2πt + π/4) (x tính bằng cm và t tính bằng giây). Quỹ đạo chuyển động của chất điểm có độ lớn là bao nhiêu cm?",
+              "images": [],
               "answer": "16"
             },
             {
@@ -5046,6 +5063,7 @@
               "points": 5,
               "lessonCode": "Bài 2",
               "question": "Đường hiển thị trên màn hình của dao động kí điện tử khi đo tần số của một sóng âm (hình vẽ đề 2). Bộ điều chỉnh thời gian của dao động kí được đặt sao cho giá trị của mỗi ô trên trục nằm ngang là 1 ms/độ chia. Tần số của sóng âm trong thí nghiệm này là bao nhiêu Hz?",
+              "images": [],
               "answer": "200"
             },
             {
@@ -5053,6 +5071,7 @@
               "points": 5,
               "lessonCode": "Bài 2",
               "question": "Đồ thị li độ - thời gian của một chất điểm dao động điều hòa (hình vẽ đề 2). Tần số góc dao động của chất điểm là bao nhiêu rad/s? (Kết quả làm tròn đến hàng phần trăm).",
+              "images": [],
               "answer": "6,28"
             },
             {
@@ -5060,6 +5079,7 @@
               "points": 5,
               "lessonCode": "Bài 2",
               "question": "Một vật thực hiện dao động điều hòa có đồ thị động năng và thế năng phụ thuộc vào li độ x (hình vẽ đề 2). Biên độ dao động của vật bằng bao nhiêu m?",
+              "images": [],
               "answer": "0,08"
             },
             {
@@ -5067,13 +5087,15 @@
               "points": 5,
               "lessonCode": "Bài 2",
               "question": "Một sóng cơ có tần số 10 Hz, bước sóng 0,4 m. Tính tốc độ truyền sóng (theo đáp án gốc trong đề là cm/s)?",
-              "answer": "400"
+              "images": [],
+              "answer": "0,04"
             },
             {
               "id": "d2_6",
               "points": 5,
               "lessonCode": "Bài 2",
               "question": "Trong thí nghiệm giao thoa ánh sáng Young, khoảng cách giữa hai khe là 1 mm, khoảng cách từ hai khe đến màn là 2 m, bước sóng ánh sáng là 0,5 μm. Tính khoảng vân (cm).",
+              "images": [],
               "answer": "0,1"
             },
             {
@@ -5081,6 +5103,7 @@
               "points": 5,
               "lessonCode": "Bài 2",
               "question": "Một sợi dây có hai đầu cố định, chiều dài 1,2 m. Trên dây xuất hiện sóng dừng có 3 bụng sóng. Tính bước sóng (m).",
+              "images": [],
               "answer": "0,8"
             },
             {
@@ -5088,6 +5111,7 @@
               "points": 5,
               "lessonCode": "Bài 2",
               "question": "Một sợi dây có sóng dừng, khoảng cách giữa một nút và bụng gần nhất là 10 cm. Tính bước sóng của sóng (cm).",
+              "images": [],
               "answer": "40"
             },
             {
@@ -5095,6 +5119,7 @@
               "points": 5,
               "lessonCode": "Bài 1",
               "question": "Một vật dao động điều hòa có phương trình x = 4cos(5πt + π/6) (x tính bằng cm, t tính bằng s). Tính tốc độ cực đại của vật theo cm/s. Làm tròn kết quả đến hàng phần mười.",
+              "images": [],
               "answer": "62,8"
             },
             {
@@ -5102,6 +5127,7 @@
               "points": 5,
               "lessonCode": "Bài 1",
               "question": "Một vật dao động điều hòa có phương trình x = 0,06cos(4πt) (x tính bằng m, t tính bằng s). Tính độ lớn gia tốc cực đại của vật theo m/s². Làm tròn kết quả đến hàng phần trăm.",
+              "images": [],
               "answer": "9,47"
             },
             {
@@ -5109,6 +5135,7 @@
               "points": 5,
               "lessonCode": "Bài 1",
               "question": "Một vật dao động điều hòa với tần số góc ω = 4 rad/s. Tại một thời điểm, li độ của vật là x = 3 cm. Tính gia tốc của vật tại thời điểm đó theo cm/s².",
+              "images": [],
               "answer": "-48"
             },
             {
@@ -5116,6 +5143,7 @@
               "points": 5,
               "lessonCode": "Bài 1",
               "question": "Một vật dao động điều hòa với biên độ 5 cm và tần số góc 2 rad/s. Tính tốc độ của vật khi có li độ 3 cm, theo cm/s.",
+              "images": [],
               "answer": "8"
             },
             {
@@ -5123,6 +5151,7 @@
               "points": 5,
               "lessonCode": "Bài 1",
               "question": "Một nguồn tạo sóng tuần hoàn có tần số 5 Hz. Khoảng cách giữa hai đỉnh sóng liên tiếp trên cùng phương truyền sóng là 40 cm. Tính tốc độ truyền sóng theo m/s. Làm tròn kết quả đến hàng phần mười.",
+              "images": [],
               "answer": "2,0"
             },
             {
@@ -5130,6 +5159,7 @@
               "points": 5,
               "lessonCode": "Bài 1",
               "question": "Trong thí nghiệm Young, ánh sáng đơn sắc có bước sóng 0,60 μm; khoảng cách hai khe là 0,50 mm; khoảng cách từ mặt phẳng hai khe đến màn là 1,50 m. Tính khoảng vân trên màn theo mm. Làm tròn kết quả đến hàng phần mười.",
+              "images": [],
               "answer": "1,8"
             },
             {
@@ -5137,6 +5167,7 @@
               "points": 5,
               "lessonCode": "Bài 1",
               "question": "Trên một sợi dây đang có sóng dừng với bước sóng 0,80 m. Tính khoảng cách giữa hai nút liên tiếp theo m. Làm tròn kết quả đến hàng phần trăm.",
+              "images": [],
               "answer": "0,40"
             },
             {
@@ -5144,6 +5175,7 @@
               "points": 5,
               "lessonCode": "Bài 1",
               "question": "Một sợi dây dài 1,50 m, hai đầu cố định, đang có sóng dừng với 3 bụng sóng. Tần số dao động là 40 Hz. Tính tốc độ truyền sóng trên dây theo m/s.",
+              "images": [],
               "answer": "40"
             }
           ]
