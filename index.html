@@ -248,10 +248,12 @@
       let currentView = 'home', activeLessonId = null, importSubjectId = 'informatics', selectedLessonFilter = 'ALL', sidebarCollapsedDesktop = false, mobileSidebarOpen = false, expandedSubjects = { informatics: true };
       let examBuilderState = {
         open: false,
+        mode: 'create',
+        editingId: null,
         title: '',
         matrixOpen: false,
         matrixCode: '',
-        counts: { mc: 10, tf: 2, sa: 0, essay: 0 },
+        counts: { mc: 12, tf: 2, sa: 0, essay: 0 },
         selectedModuleIds: [],
         status: '',
         statusError: false
@@ -1078,7 +1080,7 @@
         const examBuilderHtml = examBuilderState.open
           ? '<div class="bg-white rounded-3xl border-2 border-emerald-300 shadow-md p-5 sm:p-6 space-y-4">' +
               '<div class="flex items-center justify-between gap-2">' +
-                '<div><span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">Tạo mục kiểm tra • ' + escapeHtml(subj.name) + '</span><h3 class="text-lg font-extrabold text-slate-900">Trộn đề ngẫu nhiên theo ma trận</h3></div>' +
+                '<div><span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">' + (examBuilderState.mode === 'edit' ? 'Chỉnh sửa mục kiểm tra' : 'Tạo mục kiểm tra') + ' • ' + escapeHtml(subj.name) + '</span><h3 class="text-lg font-extrabold text-slate-900">Trộn đề ngẫu nhiên theo ma trận</h3></div>' +
                 '<button type="button" data-action="exam-builder-close" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-300 text-slate-600 hover:bg-slate-50 cursor-pointer">Đóng</button>' +
               '</div>' +
               '<div class="space-y-1.5"><label for="exam-title" class="block text-xs font-bold text-slate-700">Tên mục kiểm tra</label><input id="exam-title" type="text" value="' + escapeHtml(examBuilderState.title) + '" placeholder="Ví dụ: Kiểm tra 15 phút Vật lí" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" /></div>' +
@@ -1089,7 +1091,7 @@
               matrixPanelHtml +
               '<div class="space-y-2"><div class="text-xs font-bold text-slate-700">Chọn mục ôn đã có sẵn trong ' + escapeHtml(subj.name) + ' (tách &amp; bốc ngẫu nhiên không trùng)</div>' + moduleCheckboxes + '</div>' +
               (examBuilderState.status ? '<p class="text-xs font-semibold ' + (examBuilderState.statusError ? 'text-rose-600' : 'text-emerald-700') + ' wrap-safe">' + escapeHtml(examBuilderState.status) + '</p>' : '') +
-              '<div class="flex items-center justify-end gap-2.5 pt-1"><button type="button" data-action="exam-builder-close" class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Huỷ</button><button type="button" data-action="exam-builder-confirm" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Tạo mục kiểm tra</button></div>' +
+              '<div class="flex items-center justify-end gap-2.5 pt-1"><button type="button" data-action="exam-builder-close" class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Huỷ</button><button type="button" data-action="exam-builder-confirm" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">' + (examBuilderState.mode === 'edit' ? 'Lưu thay đổi kiểm tra' : 'Tạo mục kiểm tra') + '</button></div>' +
             '</div>'
           : '';
 
@@ -1387,6 +1389,8 @@
               const mods = getLessonsBySubject(importSubjectId).filter(function (m) { return m && !m.isExam; });
               examBuilderState = {
                 open: true,
+                mode: 'create',
+                editingId: null,
                 title: '',
                 matrixOpen: false,
                 matrixCode: 'TN:12 ĐS:2 TLN:0 TL:0',
@@ -1455,10 +1459,27 @@
                 return;
               }
               let counts = Object.assign({}, examBuilderState.counts);
+              const mcEl = document.getElementById('exam-cnt-mc');
+              const tfEl = document.getElementById('exam-cnt-tf');
+              const saEl = document.getElementById('exam-cnt-sa');
+              const esEl = document.getElementById('exam-cnt-essay');
+              if (mcEl || tfEl || saEl || esEl) {
+                counts = {
+                  mc: mcEl ? Math.max(0, parseInt(mcEl.value, 10) || 0) : (counts.mc || 0),
+                  tf: tfEl ? Math.max(0, parseInt(tfEl.value, 10) || 0) : (counts.tf || 0),
+                  sa: saEl ? Math.max(0, parseInt(saEl.value, 10) || 0) : (counts.sa || 0),
+                  essay: esEl ? Math.max(0, parseInt(esEl.value, 10) || 0) : (counts.essay || 0)
+                };
+              }
               const codeEl = document.getElementById('exam-matrix-code');
               if (codeEl && codeEl.value.trim()) {
-                counts = parseMatrixCounts(codeEl.value, counts);
+                const parsedCode = parseMatrixCounts(codeEl.value, counts);
+                if (codeEl.value.trim() !== formatMatrixCode(counts)) {
+                  counts = parsedCode;
+                }
               }
+              examBuilderState.counts = counts;
+              examBuilderState.matrixCode = formatMatrixCode(counts);
               const built = buildExamFromModules(title, importSubjectId, selectedIds, counts);
               const totalPicked = built.picked.mc + built.picked.tf + built.picked.sa + built.picked.essay;
               if (totalPicked === 0) {
@@ -1469,7 +1490,16 @@
               }
               const ov = loadLocalOverrides();
               const sub = ensureOverrideSubject(ov, importSubjectId);
-              sub.modules.push(built.module);
+              if (examBuilderState.mode === 'edit' && examBuilderState.editingId) {
+                const editId = examBuilderState.editingId;
+                const updatedMod = Object.assign({}, built.module, { id: editId, isCustom: true, isExam: true });
+                const idx = sub.modules.findIndex(function (m) { return m && m.id === editId; });
+                if (idx !== -1) sub.modules[idx] = updatedMod;
+                else sub.modules.push(updatedMod);
+                if (sub.editedModules && sub.editedModules[editId]) delete sub.editedModules[editId];
+              } else {
+                sub.modules.push(built.module);
+              }
               saveLocalOverrides(ov);
               rebuildActiveHubData();
 
@@ -1492,7 +1522,7 @@
               break;
             }
             case 'open-create-module': editorState = { open: true, mode: 'create', editingId: null, title: '', code: '' }; renderApp(); break;
-            case 'edit-module': { const id = el.getAttribute('data-module-id'), target = getLessonsBySubject(importSubjectId).find(function (m) { return m.id === id; }); if (!target) return; editorState = { open: true, mode: 'edit', editingId: target.id, title: target.title, code: serializeLessonCode(target) }; renderApp(); break; }
+            case 'edit-module': { const id = el.getAttribute('data-module-id'), target = getLessonsBySubject(importSubjectId).find(function (m) { return m.id === id; }); if (!target) return; if (target.isExam) { const counts = Object.assign({ mc: 12, tf: 2, sa: 0, essay: 0 }, target.matrixCounts || {}); const availMods = getLessonsBySubject(importSubjectId).filter(function (m) { return m && !m.isExam; }); const srcIds = Array.isArray(target.sourceModuleIds) && target.sourceModuleIds.length ? target.sourceModuleIds.slice() : availMods.map(function (m) { return m.id; }); examBuilderState = { open: true, mode: 'edit', editingId: target.id, title: target.title || '', matrixOpen: true, matrixCode: formatMatrixCode(counts), counts: counts, selectedModuleIds: srcIds, status: '', statusError: false }; editorState.open = false; renderApp(); break; } editorState = { open: true, mode: 'edit', editingId: target.id, title: target.title, code: serializeLessonCode(target) }; renderApp(); break; }
             case 'delete-module': {
               const id = el.getAttribute('data-module-id'), target = getLessonsBySubject(importSubjectId).find(function (m) { return m.id === id; }), label = target ? target.title : 'mục này';
               openConfirm('Xoá "' + label + '"?', 'Mục sẽ bị xoá cả ở đây lẫn ngoài thanh bên.', function () {
@@ -1635,6 +1665,17 @@
         const examCb = e.target.closest('input[type="checkbox"][data-exam-mod-id]');
         if (examCb) {
           examBuilderState.selectedModuleIds = Array.from(document.querySelectorAll('input[type="checkbox"][data-exam-mod-id]:checked')).map(function (c) { return c.getAttribute('data-exam-mod-id'); });
+          return;
+        }
+        if (e.target && (e.target.id === 'exam-cnt-mc' || e.target.id === 'exam-cnt-tf' || e.target.id === 'exam-cnt-sa' || e.target.id === 'exam-cnt-essay')) {
+          const val = Math.max(0, parseInt(e.target.value, 10) || 0);
+          if (e.target.id === 'exam-cnt-mc') examBuilderState.counts.mc = val;
+          if (e.target.id === 'exam-cnt-tf') examBuilderState.counts.tf = val;
+          if (e.target.id === 'exam-cnt-sa') examBuilderState.counts.sa = val;
+          if (e.target.id === 'exam-cnt-essay') examBuilderState.counts.essay = val;
+          examBuilderState.matrixCode = formatMatrixCode(examBuilderState.counts);
+          const codeEl = document.getElementById('exam-matrix-code');
+          if (codeEl) codeEl.value = examBuilderState.matrixCode;
           return;
         }
         const inp = e.target.closest('input[type="radio"][data-qid]');
