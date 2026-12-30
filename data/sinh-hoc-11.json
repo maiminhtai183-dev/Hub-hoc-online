@@ -39,6 +39,43 @@
             }
           ],
           "essays": []
+        },
+        {
+          "id": "exam-biology-1798644366265",
+          "title": "test",
+          "subtitle": "Kiểm tra (TN:12 ĐS:2 TLN:0 TL:0) • Lấy 1/12 TN, 0/2 nhóm ĐS (0 ý), 0/0 TLN, 0/0 TL",
+          "isCustom": true,
+          "isExam": true,
+          "matrixCounts": {
+            "mc": 12,
+            "tf": 2,
+            "sa": 0,
+            "essay": 0
+          },
+          "sourceModuleIds": [
+            "custom-biology-1798206742212"
+          ],
+          "mcQuestions": [
+            {
+              "id": "exam-mc-custom-biology-1798206742212-test_img_2-05a8",
+              "points": 1,
+              "lessonCode": "Test",
+              "question": "Bối cảnh xung quanh nhân vật trong ảnh là gì?",
+              "images": [
+                "./images/IMG_20261206_211702.jpg"
+              ],
+              "options": [
+                "Bãi cỏ xanh",
+                "Mặt biển",
+                "Sa mạc cát",
+                "Lớp học"
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [],
