@@ -1404,7 +1404,7 @@
             return '<div id="tf-item-' + escapeHtml(it.key) + '" class="' + rowCls + '"><div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3"><p class="text-sm sm:text-[15px] text-slate-800 leading-snug flex-1 wrap-safe"><strong class="text-slate-900">' + escapeHtml(it.label) + ')</strong> ' + escapeHtml(it.text) + ' <span class="ml-1 text-[11px] font-semibold text-slate-500">(' + g.pointsPerItem + 'đ)</span></p><div class="flex items-center gap-2 shrink-0"><button type="button" data-action="tf-select" data-tf-key="' + escapeHtml(it.key) + '" data-tf-val="true" class="' + tCls + '" ' + (tfReveal ? 'disabled' : '') + '>Đúng</button><button type="button" data-action="tf-select" data-tf-key="' + escapeHtml(it.key) + '" data-tf-val="false" class="' + fCls + '" ' + (tfReveal ? 'disabled' : '') + '>Sai</button></div></div>' + fb + '</div>';
           }).join('');
           const exp = ((isSubmitted || (instantModeEnabled && g.items.some(function (it) { return tfAnswers[it.key] !== undefined; }))) && g.explanation) ? '<div class="mt-3.5 p-3.5 rounded-xl bg-sky-50 border border-sky-200 text-xs sm:text-sm text-sky-900 wrap-safe"><strong>Giải thích Câu ' + escapeHtml(g.id) + ':</strong> ' + escapeHtml(g.explanation) + '</div>' : '';
-          return '<article class="bg-white rounded-2xl border border-slate-200 shadow-2xs p-4 sm:p-5"><h4 class="text-sm sm:text-base font-semibold text-slate-900 mb-3 wrap-safe"><span class="text-sky-600 font-bold">Nhóm ' + (gi + 1) + ' (Câu ' + escapeHtml(g.id) + ').</span> ' + (g.lessonCode ? '<span class="text-[11px] font-semibold text-sky-700 bg-sky-50 border border-sky-200 px-1.5 py-0.5 rounded mr-1">' + escapeHtml(g.lessonCode) + '</span>' : '') + escapeHtml(g.context) + '</h4>' + renderQuestionImagesHtml(g, 'Nhóm ' + (gi + 1)) + '<div class="space-y-2.5">' + items + '</div>' + exp + '</article>';
+          return '<article class="bg-white rounded-2xl border border-slate-200 shadow-2xs p-4 sm:p-5"><h4 class="text-sm sm:text-base font-semibold text-slate-900 mb-3 wrap-safe"><span class="text-sky-600 font-bold">Nhóm ' + (gi + 1) + (String(g.id || '').indexOf('exam-') === 0 ? '' : ' (Câu ' + escapeHtml(g.id) + ')') + '.</span> ' + (g.lessonCode ? '<span class="text-[11px] font-semibold text-sky-700 bg-sky-50 border border-sky-200 px-1.5 py-0.5 rounded mr-1">' + escapeHtml(g.lessonCode) + '</span>' : '') + escapeHtml(g.context) + '</h4>' + renderQuestionImagesHtml(g, 'Nhóm ' + (gi + 1)) + '<div class="space-y-2.5">' + items + '</div>' + exp + '</article>';
         }).join('') + '</section>';
         const saCount = activeSAList.length;
         const saHtml = saCount === 0
@@ -1547,9 +1547,23 @@
               const idx = sub.modules.findIndex(function (m) { return m && m.id === eid; });
               if (idx !== -1) sub.modules[idx] = updatedMod;
               else sub.modules.push(updatedMod);
+              if (sub.lockedExams && typeof sub.lockedExams === 'object') delete sub.lockedExams[eid];
               saveLocalOverrides(ov);
-              setSubjectExamLock(sid, eid, null);
               rebuildActiveHubData();
+              const unlockTargetPath = typeof window.getRepoPathForSubject === 'function'
+                ? window.getRepoPathForSubject(sid, '11')
+                : ('data/' + (sid || 'general') + '-11.json');
+              if (typeof window.pushJsonToRepo === 'function') {
+                window.pushJsonToRepo(IMPORT_PASSWORD, unlockTargetPath, { subjects: { [sid]: ov.subjects[sid] } })
+                  .then(function () {
+                    showToast('Đã đồng bộ mở khoá lên GitHub.');
+                    if (typeof emitSyncSignal === 'function') emitSyncSignal(sid, 'upsert');
+                  })
+                  .catch(function (err) {
+                    console.error(err);
+                    showToast('Mở khoá xong trên máy, đẩy GitHub lỗi: ' + (err && err.message ? err.message : 'không rõ'));
+                  });
+              }
               unlockModalState.open = false;
               unlockModalState.error = '';
               renderAll();
