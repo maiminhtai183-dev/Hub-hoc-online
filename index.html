@@ -246,6 +246,16 @@
       }
       let sharedBaseData = cloneData(DEFAULT_DATA), activeHubData = cloneData(DEFAULT_DATA), pendingSharedData = null, syncSource = 'default', lastSeenVersion = String(DEFAULT_DATA.version || ''), isSyncing = false;
       let currentView = 'home', activeLessonId = null, importSubjectId = 'informatics', selectedLessonFilter = 'ALL', sidebarCollapsedDesktop = false, mobileSidebarOpen = false, expandedSubjects = { informatics: true };
+      let examBuilderState = {
+        open: false,
+        title: '',
+        matrixOpen: false,
+        matrixCode: '',
+        counts: { mc: 10, tf: 2, sa: 0, essay: 0 },
+        selectedModuleIds: [],
+        status: '',
+        statusError: false
+      };
       let editorState = { open: false, mode: 'create', editingId: null, title: '', code: '' }, mcAnswers = {}, tfAnswers = {}, saAnswers = {}, essayDrafts = {}, essayGuideOpen = {};
       let isSubmitted = false, shuffleQuestionsEnabled = true, shuffleAnswersEnabled = true, activeMCList = [], activeTFGroups = [], activeSAList = [], activeSAId = null, saErrorState = {}, essayScores = {}, wrongTargets = [], wrongIndex = 0, wrongDismissed = false, confirmCallback = null, toastSeq = 0;
       function showErrorBanner(msg) { const b = document.getElementById('error-banner'), t = document.getElementById('error-banner-text'); if (b && t) { t.textContent = msg; b.classList.remove('hidden'); } }
@@ -340,6 +350,15 @@
         if (changed) {
           saveLocalOverrides(ov);
           rebuildActiveHubData();
+          SUBJECT_META.forEach(function (meta) {
+            const subOv = ov.subjects && ov.subjects[meta.id];
+            const edMap = subOv && subOv.editedModules;
+            if (edMap && typeof edMap === 'object') {
+              Object.keys(edMap).forEach(function (editedId) {
+                syncExamModulesAfterSourceChange(meta.id, editedId, false);
+              });
+            }
+          });
           renderAll();
         }
       }     
@@ -580,7 +599,7 @@
       function openPasswordModal() { const m = document.getElementById('password-modal'), i = document.getElementById('pw-input'), e = document.getElementById('pw-error'); i.value = ''; e.classList.add('hidden'); e.textContent = ''; m.classList.remove('hidden'); m.classList.add('flex'); setTimeout(function () { i.focus(); }, 40); }
       function closePasswordModal() { const m = document.getElementById('password-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
       const SAMPLE_CODE_TEMPLATE = JSON.stringify({ subtitle: 'Ôn tập chương mới (thang 100 điểm)', mcQuestions: [{ id: 1, points: 10, lessonCode: 'Bài 1', question: 'Câu hỏi trắc nghiệm mẫu?', options: ['A', 'B', 'C', 'D'], answer: 0 }], tfGroups: [{ id: 2, pointsPerItem: 10, lessonCode: 'Bài 1', context: 'Ngữ cảnh Đúng/Sai.', explanation: 'Giải thích.', items: [{ key: '2a', label: 'a', text: 'Nhận định đúng.', answer: true }, { key: '2b', label: 'b', text: 'Nhận định sai.', answer: false }] }], shortAnswers: [{ id: 'sa1', points: 10, lessonCode: 'Bài 1', question: 'Câu hỏi trả lời ngắn mẫu?', answer: '24' }], essays: [{ id: 'e1', lessonCode: 'Bài 1', prompt: 'Câu hỏi tự luận mẫu?', guide: 'Gợi ý đáp án.' }] }, null, 2);
-      function serializeLessonCode(l) { return JSON.stringify({ subtitle: l.subtitle || '', mcQuestions: l.mcQuestions || [], tfGroups: l.tfGroups || [], shortAnswers: l.shortAnswers || [], essays: l.essays || [] }, null, 2); }
+      function serializeLessonCode(l) { const payload = { subtitle: l.subtitle || '', mcQuestions: l.mcQuestions || [], tfGroups: l.tfGroups || [], shortAnswers: l.shortAnswers || [], essays: l.essays || [] }; if (l && l.isExam) { payload.isExam = true; if (l.matrixCounts) payload.matrixCounts = l.matrixCounts; if (Array.isArray(l.sourceModuleIds)) payload.sourceModuleIds = l.sourceModuleIds; } return JSON.stringify(payload, null, 2); }
       function extractArrayLiteral(raw, key) {
         const idx = raw.search(new RegExp('(?:const|let|var)\\s+' + key + '\\s*=|["\']?' + key + '["\']?\\s*:')); if (idx === -1) return null;
         const eq = raw.indexOf('=', idx), col = raw.indexOf(':', idx), start = (eq !== -1 && (col === -1 || eq < col)) ? eq : col; if (start === -1) return null;
@@ -600,7 +619,7 @@
         const essays = (Array.isArray(data.essays) ? data.essays : []).map(function (e, ei) { return { id: String(e.id || 'e' + (ei + 1)), lessonCode: e.lessonCode ? String(e.lessonCode) : '', prompt: String(e.prompt || ''), images: extractQuestionImages(e), guide: String(e.guide || '') }; });
         if (!mcQuestions.length && !tfGroups.length && !shortAnswers.length && !essays.length) return { ok: false, error: 'Cần có ít nhất 1 câu trắc nghiệm, 1 nhóm Đúng/Sai, 1 trả lời ngắn hoặc 1 câu tự luận.' };
         const tfTotal = tfGroups.reduce(function (s, g) { return s + g.items.length; }, 0);
-        return { ok: true, data: { subtitle: typeof data.subtitle === 'string' && data.subtitle.trim() ? data.subtitle.trim() : (mcQuestions.length + ' TN • ' + tfTotal + ' Đúng/Sai • ' + shortAnswers.length + ' TLN • ' + essays.length + ' Tự luận'), mcQuestions: mcQuestions, tfGroups: tfGroups, shortAnswers: shortAnswers, essays: essays } };
+        const outData = { subtitle: typeof data.subtitle === 'string' && data.subtitle.trim() ? data.subtitle.trim() : (mcQuestions.length + ' TN • ' + tfTotal + ' Đúng/Sai • ' + shortAnswers.length + ' TLN • ' + essays.length + ' Tự luận'), mcQuestions: mcQuestions, tfGroups: tfGroups, shortAnswers: shortAnswers, essays: essays }; if (data.isExam) { outData.isExam = true; if (data.matrixCounts && typeof data.matrixCounts === 'object') outData.matrixCounts = data.matrixCounts; if (Array.isArray(data.sourceModuleIds)) outData.sourceModuleIds = data.sourceModuleIds; } return { ok: true, data: outData };
       }
 
       function normalizeShortAnswer(val) {
@@ -836,6 +855,181 @@
         const cards = SUBJECT_META.map(function (subj) { const lessons = getLessonsBySubject(subj.id); return '<button type="button" data-action="quick-subject" data-subject-id="' + subj.id + '" class="bg-white/90 hover:bg-white rounded-2xl border border-slate-200/90 hover:border-indigo-300 p-4 text-left transition cursor-pointer shadow-2xs"><div class="flex items-center justify-between gap-2"><span class="text-xs font-extrabold text-indigo-600">' + subj.short + '</span><span class="text-[11px] font-semibold px-2 py-0.5 rounded-full ' + (lessons.length ? 'bg-indigo-50 text-indigo-700' : 'bg-slate-100 text-slate-500') + '">' + lessons.length + ' mục</span></div><div class="text-base font-bold text-slate-900 mt-1.5 wrap-safe">' + escapeHtml(subj.name) + '</div><div class="text-xs text-slate-500 mt-0.5 wrap-safe">' + (lessons.length ? 'Bấm để mở mục ôn' : 'Chưa có mục ôn') + '</div></button>'; }).join('');
         root.innerHTML = '<div class="min-h-[62vh] flex flex-col items-center justify-center text-center px-2 py-8 space-y-6"><div class="w-14 h-14 rounded-full bg-gradient-to-tr from-indigo-600 via-blue-500 to-cyan-400 text-white flex items-center justify-center shadow-md"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm-7 9.18V16c0 2.21 3.13 4 7 4s7-1.79 7-4v-3.82l-7 3.82-7-3.82z" /></svg></div><div class="space-y-2 max-w-xl"><h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-indigo-600 via-blue-600 to-cyan-600 bg-clip-text text-transparent wrap-safe">Bấm mục môn để học</h1><p class="text-sm sm:text-base text-slate-600 wrap-safe">Bấm nút <strong class="text-slate-800">=</strong> ở góc trái trên cùng để mở danh sách môn học. Ôn trắc nghiệm, đúng sai. By Mai Minh Tài</p></div><div class="flex flex-wrap items-center justify-center gap-2 pt-1">' + renderBgmButtonHtml('px-4 py-2 rounded-xl text-xs sm:text-sm font-bold shadow-2xs') + '</div><div class="grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-3xl pt-2">' + cards + '</div></div>';
       }
+      function parseMatrixCounts(rawText, fallbackCounts) {
+        const base = Object.assign({ mc: 0, tf: 0, sa: 0, essay: 0 }, fallbackCounts || {});
+        const text = String(rawText || '').trim();
+        if (!text) return base;
+
+        // Try JSON first
+        try {
+          const obj = JSON.parse(text);
+          if (obj && typeof obj === 'object') {
+            return {
+              mc: Math.max(0, parseInt(obj.tn ?? obj.mc ?? obj.tracNghiem ?? base.mc, 10) || 0),
+              tf: Math.max(0, parseInt(obj.ds ?? obj.tf ?? obj.dungSai ?? base.tf, 10) || 0),
+              sa: Math.max(0, parseInt(obj.tln ?? obj.sa ?? obj.traLoiNgan ?? base.sa, 10) || 0),
+              essay: Math.max(0, parseInt(obj.tl ?? obj.essay ?? obj.tuLuan ?? base.essay, 10) || 0)
+            };
+          }
+        } catch (_) {}
+
+        const out = { mc: 0, tf: 0, sa: 0, essay: 0 };
+        let matchedAny = false;
+        const patterns = [
+          { key: 'mc', re: /(?:tn|tr[aắ]c\s*nghi[eệ]m|mc)\s*[:=\-]?\s*(\d+)/gi },
+          { key: 'tf', re: /(?:đs|ds|đúng\s*\/?\s*sai|dung\s*sai|tf)\s*[:=\-]?\s*(\d+)/gi },
+          { key: 'sa', re: /(?:tln|tr[ảa]\s*l[ờo]i\s*ng[ắa]n|sa)\s*[:=\-]?\s*(\d+)/gi },
+          { key: 'essay', re: /(?:tl|t[ựu]\s*lu[aậ]n|essay)\s*[:=\-]?\s*(\d+)/gi }
+        ];
+        patterns.forEach(function (p) {
+          let m;
+          while ((m = p.re.exec(text)) !== null) {
+            out[p.key] += Math.max(0, parseInt(m[1], 10) || 0);
+            matchedAny = true;
+          }
+        });
+        if (!matchedAny) {
+          // Fallback: 4 numbers in order TN, ĐS, TLN, TL
+          const nums = text.match(/\d+/g);
+          if (nums && nums.length) {
+            out.mc = parseInt(nums[0], 10) || 0;
+            out.tf = parseInt(nums[1], 10) || 0;
+            out.sa = parseInt(nums[2], 10) || 0;
+            out.essay = parseInt(nums[3], 10) || 0;
+            matchedAny = true;
+          }
+        }
+        return matchedAny ? out : base;
+      }
+
+      function formatMatrixCode(counts) {
+        const c = counts || { mc: 0, tf: 0, sa: 0, essay: 0 };
+        return 'TN:' + (c.mc || 0) + ' ĐS:' + (c.tf || 0) + ' TLN:' + (c.sa || 0) + ' TL:' + (c.essay || 0);
+      }
+
+      function sampleUnique(arr, count) {
+        const n = Math.max(0, parseInt(count, 10) || 0);
+        if (!Array.isArray(arr) || !arr.length || n <= 0) return [];
+        const shuffled = shuffleArray(arr);
+        return shuffled.slice(0, Math.min(n, shuffled.length));
+      }
+
+
+      function syncExamModulesAfterSourceChange(subjectId, sourceModuleId, pushRemote) {
+        const ov = loadLocalOverrides();
+        const sub = ensureOverrideSubject(ov, subjectId);
+        const allMods = getLessonsBySubject(subjectId);
+        const examMods = allMods.filter(function (m) {
+          return m && m.isExam && Array.isArray(m.sourceModuleIds) && m.sourceModuleIds.indexOf(sourceModuleId) !== -1;
+        });
+        if (!examMods.length) return [];
+
+        const updatedIds = [];
+        examMods.forEach(function (exam) {
+          const counts = exam.matrixCounts || { mc: 0, tf: 0, sa: 0, essay: 0 };
+          const built = buildExamFromModules(exam.title, subjectId, exam.sourceModuleIds, counts);
+          const rebuilt = Object.assign({}, built.module, {
+            id: exam.id,
+            isCustom: true,
+            isExam: true
+          });
+
+          const ovIdx = sub.modules.findIndex(function (m) { return m && m.id === exam.id; });
+          if (ovIdx !== -1) {
+            sub.modules[ovIdx] = rebuilt;
+          } else {
+            sub.modules.push(rebuilt);
+          }
+          if (sub.editedModules && sub.editedModules[exam.id]) {
+            delete sub.editedModules[exam.id];
+          }
+          updatedIds.push(exam.id);
+        });
+
+        saveLocalOverrides(ov);
+        rebuildActiveHubData();
+
+        if (pushRemote && typeof window.pushJsonToRepo === 'function') {
+          const targetPath = typeof window.getRepoPathForSubject === 'function'
+            ? window.getRepoPathForSubject(subjectId, '11')
+            : ('data/' + (subjectId || 'general') + '-11.json');
+          const payload = { subjects: { [subjectId]: ov.subjects[subjectId] } };
+          window.pushJsonToRepo(IMPORT_PASSWORD, targetPath, payload)
+            .then(function () {
+              if (typeof emitSyncSignal === 'function') emitSyncSignal(subjectId, 'upsert');
+            })
+            .catch(function (err) { console.error(err); });
+        }
+
+        return updatedIds;
+      }
+
+      function buildExamFromModules(title, subjectId, moduleIds, counts) {
+        const allModules = getLessonsBySubject(subjectId);
+        const selectedSet = new Set(Array.isArray(moduleIds) ? moduleIds : []);
+        const sourceModules = allModules.filter(function (m) { return m && selectedSet.has(m.id); });
+
+        const poolMc = [];
+        const poolTf = [];
+        const poolSa = [];
+        const poolEssay = [];
+
+        sourceModules.forEach(function (mod) {
+          const norm = normalizeModule(mod);
+          if (!norm) return;
+          (norm.mcQuestions || []).forEach(function (q, i) {
+            poolMc.push(Object.assign({}, cloneData(q), {
+              id: 'exam-mc-' + mod.id + '-' + (q.id !== undefined ? q.id : i) + '-' + Math.random().toString(36).slice(2, 6),
+              lessonCode: q.lessonCode || mod.title || ''
+            }));
+          });
+          (norm.tfGroups || []).forEach(function (g, i) {
+            poolTf.push(Object.assign({}, cloneData(g), {
+              id: 'exam-tf-' + mod.id + '-' + (g.id !== undefined ? g.id : i) + '-' + Math.random().toString(36).slice(2, 6),
+              lessonCode: g.lessonCode || mod.title || ''
+            }));
+          });
+          (norm.shortAnswers || []).forEach(function (s, i) {
+            poolSa.push(Object.assign({}, cloneData(s), {
+              id: 'exam-sa-' + mod.id + '-' + (s.id || i) + '-' + Math.random().toString(36).slice(2, 6),
+              lessonCode: s.lessonCode || mod.title || ''
+            }));
+          });
+          (norm.essays || []).forEach(function (e, i) {
+            poolEssay.push(Object.assign({}, cloneData(e), {
+              id: 'exam-es-' + mod.id + '-' + (e.id || i) + '-' + Math.random().toString(36).slice(2, 6),
+              lessonCode: e.lessonCode || mod.title || ''
+            }));
+          });
+        });
+
+        const pickedMc = sampleUnique(poolMc, counts.mc);
+        const pickedTf = sampleUnique(poolTf, counts.tf);
+        const pickedSa = sampleUnique(poolSa, counts.sa);
+        const pickedEssay = sampleUnique(poolEssay, counts.essay);
+
+        const tfItemsCount = pickedTf.reduce(function (sum, g) { return sum + (g.items ? g.items.length : 0); }, 0);
+        const subtitle = 'Kiểm tra (' + formatMatrixCode(counts) + ') • Lấy ' + pickedMc.length + '/' + (counts.mc || 0) + ' TN, ' + pickedTf.length + '/' + (counts.tf || 0) + ' nhóm ĐS (' + tfItemsCount + ' ý), ' + pickedSa.length + '/' + (counts.sa || 0) + ' TLN, ' + pickedEssay.length + '/' + (counts.essay || 0) + ' TL';
+
+        return {
+          module: {
+            id: 'exam-' + subjectId + '-' + Date.now(),
+            title: title,
+            subtitle: subtitle,
+            isCustom: true,
+            isExam: true,
+            matrixCounts: Object.assign({}, counts),
+            sourceModuleIds: Array.from(selectedSet),
+            mcQuestions: pickedMc,
+            tfGroups: pickedTf,
+            shortAnswers: pickedSa,
+            essays: pickedEssay
+          },
+          avail: { mc: poolMc.length, tf: poolTf.length, sa: poolSa.length, essay: poolEssay.length },
+          picked: { mc: pickedMc.length, tf: pickedTf.length, sa: pickedSa.length, essay: pickedEssay.length }
+        };
+      }
+
       function renderImportView(root) {
         if (!isImportUnlocked()) { openPasswordModal(); renderHomeView(root); return; }
         const subj = SUBJECT_META.find(function (s) { return s.id === importSubjectId; }) || SUBJECT_META[1];
@@ -846,7 +1040,60 @@
         const list = visible.length === 0 ? '<div class="bg-white rounded-2xl border border-dashed border-slate-300 p-6 text-center text-sm text-slate-500 wrap-safe">Chưa có mục nào đang hiển thị cho môn <strong>' + escapeHtml(subj.name) + '</strong>.</div>' : '<div class="space-y-2.5">' + visible.map(function (item) { const badge = item.isCustom ? '<span class="ml-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">Tự nhập</span>' : '<span class="ml-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">Chung</span>'; return '<div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-2xs"><div class="min-w-0"><div class="text-sm sm:text-base font-bold text-slate-900 flex items-center flex-wrap wrap-safe">' + escapeHtml(item.title) + badge + '</div><div class="text-xs text-slate-500 mt-0.5 wrap-safe">' + escapeHtml(item.subtitle || '') + '</div></div><div class="flex items-center gap-2 shrink-0"><button type="button" data-action="edit-module" data-module-id="' + escapeHtml(item.id) + '" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 cursor-pointer">Chỉnh sửa</button><button type="button" data-action="delete-module" data-module-id="' + escapeHtml(item.id) + '" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100 cursor-pointer">Xoá</button></div></div>'; }).join('') + '</div>';
         const hiddenHtml = hiddenShared.length ? '<div class="bg-slate-100/90 rounded-2xl border border-slate-200 p-4 space-y-2"><div class="text-xs font-bold text-slate-600">Mục chung đã ẩn trên máy này:</div>' + hiddenShared.map(function (m) { return '<div class="flex flex-wrap items-center justify-between gap-2 bg-white rounded-xl border border-slate-200 px-3.5 py-2"><span class="text-xs sm:text-sm font-semibold text-slate-700 wrap-safe">' + escapeHtml(m.title) + '</span><button type="button" data-action="restore-module" data-module-id="' + escapeHtml(m.id) + '" class="px-3 py-1 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 cursor-pointer shrink-0">Hiện lại</button></div>'; }).join('') + '</div>' : '';
         const editorHtml = editorState.open ? '<div class="bg-white rounded-3xl border-2 border-indigo-300 shadow-md p-5 sm:p-6 space-y-4"><div class="flex items-center justify-between gap-2"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-600">' + (editorState.mode === 'edit' ? 'Chỉnh sửa mục' : 'Tạo mục mới') + ' • ' + escapeHtml(subj.name) + '</span><h3 class="text-lg font-extrabold text-slate-900">' + (editorState.mode === 'edit' ? 'Sửa tên & mã tài liệu' : 'Nhập tài liệu / đề') + '</h3></div><button type="button" data-action="editor-close" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-300 text-slate-600 hover:bg-slate-50 cursor-pointer">Đóng</button></div><div class="space-y-1.5"><label for="editor-title" class="block text-xs font-bold text-slate-700">Tên mục</label><input id="editor-title" type="text" value="' + escapeHtml(editorState.title) + '" placeholder="Ví dụ: Ôn kiểm tra cuối kì 1" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" /></div><div class="space-y-1.5"><div class="flex flex-wrap items-center justify-between gap-2"><label for="editor-code" class="text-xs font-bold text-slate-700">Mã tài liệu (JSON hoặc mcQuestions / tfGroups / shortAnswers / essays)</label><div class="flex items-center gap-2"><label for="editor-file-input" class="px-3 py-1 rounded-lg text-xs font-semibold border border-emerald-300 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 cursor-pointer">Nhập file</label><input id="editor-file-input" type="file" accept=".json,application/json,.txt" class="hidden" /><button type="button" data-action="editor-copy-sample" class="px-3 py-1 rounded-lg text-xs font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Copy mẫu</button><button type="button" data-action="editor-validate" class="px-3 py-1 rounded-lg text-xs font-semibold border border-indigo-300 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 cursor-pointer">Kiểm tra mã</button></div></div><textarea id="editor-code" rows="10" placeholder="Dán mã tài liệu tại đây..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-mono focus:outline-none focus:ring-2 focus:ring-indigo-500">' + escapeHtml(editorState.code) + '</textarea><p id="editor-status" class="text-xs text-slate-500 wrap-safe"></p></div><div class="flex items-center justify-end gap-2.5 pt-1"><button type="button" data-action="editor-close" class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Huỷ</button><button type="button" data-action="editor-confirm" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 cursor-pointer">Xác nhận</button></div></div>' : '';
-        root.innerHTML = '<div class="space-y-5"><section class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-4"><div><h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Quản lý đề &amp; tài liệu</h2><p class="text-sm text-slate-600 mt-0.5 wrap-safe">Chọn môn, thêm/sửa/xoá mục. Đồng bộ ngay với thanh bên.</p></div><div class="flex flex-wrap items-center gap-2 shrink-0"><button type="button" data-action="lock-import" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Khoá lại</button><button type="button" data-action="open-create-module" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 cursor-pointer">+ Nhập tài liệu/đề</button></div></section><section class="flex flex-wrap gap-2">' + tabs + '</section>' + editorHtml + '<section class="space-y-2.5"><div class="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Danh sách mục của ' + escapeHtml(subj.name) + '</div>' + list + '</section>' + hiddenHtml + '</div>';
+        const availModules = visible.filter(function (m) { return m && !m.isExam; });
+        const sourceList = availModules.length ? availModules : visible;
+        const selectedSet = new Set(examBuilderState.selectedModuleIds || []);
+        const moduleCheckboxes = sourceList.length === 0
+          ? '<div class="text-xs text-slate-500 italic py-2">Môn này chưa có mục ôn nào để chọn.</div>'
+          : '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + sourceList.map(function (m) {
+              const norm = normalizeModule(m);
+              const mcLen = (norm.mcQuestions || []).length;
+              const tfLen = (norm.tfGroups || []).length;
+              const saLen = (norm.shortAnswers || []).length;
+              const esLen = (norm.essays || []).length;
+              const checked = selectedSet.has(m.id);
+              return '<label class="flex items-start gap-2.5 p-3 rounded-xl border cursor-pointer transition ' + (checked ? 'border-emerald-500 bg-emerald-50/70' : 'border-slate-200 bg-slate-50/70 hover:border-emerald-300') + '"><input type="checkbox" data-exam-mod-id="' + escapeHtml(m.id) + '" class="mt-0.5 h-4 w-4 rounded text-emerald-600 border-slate-300" ' + (checked ? 'checked ' : '') + '/><span class="min-w-0 flex-1"><span class="block text-xs sm:text-sm font-bold text-slate-900 wrap-safe">' + escapeHtml(m.title) + '</span><span class="block text-[11px] text-slate-500 mt-0.5">' + mcLen + ' TN • ' + tfLen + ' nhóm ĐS • ' + saLen + ' TLN • ' + esLen + ' TL</span></span></label>';
+            }).join('') + '</div>';
+
+        const matrixPanelHtml = examBuilderState.matrixOpen
+          ? '<div class="p-4 rounded-2xl bg-slate-50 border border-emerald-200 space-y-3">' +
+              '<div class="flex flex-wrap items-center justify-between gap-2">' +
+                '<div class="text-xs font-extrabold text-emerald-800 uppercase tracking-wider">Bảng nhập mã ma trận (TN, ĐS, TLN, TL)</div>' +
+                '<span class="text-[11px] text-slate-500">Ví dụ: TN:12 ĐS:2 TLN:0 TL:0</span>' +
+              '</div>' +
+              '<div class="space-y-1">' +
+                '<label for="exam-matrix-code" class="block text-xs font-bold text-slate-700">Mã ma trận</label>' +
+                '<input id="exam-matrix-code" type="text" value="' + escapeHtml(examBuilderState.matrixCode || formatMatrixCode(examBuilderState.counts)) + '" placeholder="Ví dụ: TN:12 ĐS:2 TLN:0 TL:0" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500" />' +
+              '</div>' +
+              '<div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">' +
+                '<div><label class="block text-[11px] font-bold text-slate-600 mb-1">Số câu TN</label><input id="exam-cnt-mc" type="number" min="0" value="' + (examBuilderState.counts.mc || 0) + '" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-semibold" /></div>' +
+                '<div><label class="block text-[11px] font-bold text-slate-600 mb-1">Số nhóm ĐS</label><input id="exam-cnt-tf" type="number" min="0" value="' + (examBuilderState.counts.tf || 0) + '" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-semibold" /></div>' +
+                '<div><label class="block text-[11px] font-bold text-slate-600 mb-1">Số câu TLN</label><input id="exam-cnt-sa" type="number" min="0" value="' + (examBuilderState.counts.sa || 0) + '" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-semibold" /></div>' +
+                '<div><label class="block text-[11px] font-bold text-slate-600 mb-1">Số câu TL</label><input id="exam-cnt-essay" type="number" min="0" value="' + (examBuilderState.counts.essay || 0) + '" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-semibold" /></div>' +
+              '</div>' +
+              '<div class="flex justify-end"><button type="button" data-action="exam-apply-matrix" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Áp dụng mã ma trận</button></div>' +
+            '</div>'
+          : '';
+
+        const examBuilderHtml = examBuilderState.open
+          ? '<div class="bg-white rounded-3xl border-2 border-emerald-300 shadow-md p-5 sm:p-6 space-y-4">' +
+              '<div class="flex items-center justify-between gap-2">' +
+                '<div><span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">Tạo mục kiểm tra • ' + escapeHtml(subj.name) + '</span><h3 class="text-lg font-extrabold text-slate-900">Trộn đề ngẫu nhiên theo ma trận</h3></div>' +
+                '<button type="button" data-action="exam-builder-close" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-300 text-slate-600 hover:bg-slate-50 cursor-pointer">Đóng</button>' +
+              '</div>' +
+              '<div class="space-y-1.5"><label for="exam-title" class="block text-xs font-bold text-slate-700">Tên mục kiểm tra</label><input id="exam-title" type="text" value="' + escapeHtml(examBuilderState.title) + '" placeholder="Ví dụ: Kiểm tra 15 phút Vật lí" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" /></div>' +
+              '<div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-2xl bg-emerald-50/60 border border-emerald-200">' +
+                '<div class="text-xs sm:text-sm font-semibold text-slate-800 wrap-safe">Ma trận hiện tại: <span class="font-mono font-extrabold text-emerald-700">' + escapeHtml(formatMatrixCode(examBuilderState.counts)) + '</span></div>' +
+                '<button type="button" data-action="exam-toggle-matrix" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">' + (examBuilderState.matrixOpen ? 'Ẩn bảng ma trận' : '+ Thêm ma trận') + '</button>' +
+              '</div>' +
+              matrixPanelHtml +
+              '<div class="space-y-2"><div class="text-xs font-bold text-slate-700">Chọn mục ôn đã có sẵn trong ' + escapeHtml(subj.name) + ' (tách &amp; bốc ngẫu nhiên không trùng)</div>' + moduleCheckboxes + '</div>' +
+              (examBuilderState.status ? '<p class="text-xs font-semibold ' + (examBuilderState.statusError ? 'text-rose-600' : 'text-emerald-700') + ' wrap-safe">' + escapeHtml(examBuilderState.status) + '</p>' : '') +
+              '<div class="flex items-center justify-end gap-2.5 pt-1"><button type="button" data-action="exam-builder-close" class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Huỷ</button><button type="button" data-action="exam-builder-confirm" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Tạo mục kiểm tra</button></div>' +
+            '</div>'
+          : '';
+
+        root.innerHTML = '<div class="space-y-5"><section class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-4"><div><h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Quản lý đề &amp; tài liệu</h2><p class="text-sm text-slate-600 mt-0.5 wrap-safe">Chọn môn, thêm/sửa/xoá mục hoặc tạo mục kiểm tra theo ma trận. Đồng bộ ngay với thanh bên.</p></div><div class="flex flex-wrap items-center gap-2 shrink-0"><button type="button" data-action="lock-import" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Khoá lại</button><button type="button" data-action="open-create-exam" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Tạo mục kiểm tra</button><button type="button" data-action="open-create-module" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 cursor-pointer">+ Nhập tài liệu/đề</button></div></section><section class="flex flex-wrap gap-2">' + tabs + '</section>' + examBuilderHtml + editorHtml + '<section class="space-y-2.5"><div class="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Danh sách mục của ' + escapeHtml(subj.name) + '</div>' + list + '</section>' + hiddenHtml + '</div>';
       }
       
       function extractQuestionImages(obj) {
@@ -1134,8 +1381,116 @@
             case 'wrong-prev': focusWrongAt(wrongIndex - 1); break;
             case 'wrong-next': focusWrongAt(wrongIndex + 1); break;
             case 'wrong-close': wrongDismissed = true; syncWrongNavBar(); break;
-            case 'import-subject': importSubjectId = el.getAttribute('data-subject-id'); editorState.open = false; renderApp(); break;
+            case 'import-subject': importSubjectId = el.getAttribute('data-subject-id'); editorState.open = false; examBuilderState.open = false; examBuilderState.matrixOpen = false; renderApp(); break;
             case 'lock-import': setImportUnlocked(false); editorState.open = false; currentView = 'home'; renderAll(); showToast('Đã khoá khu quản lý.'); break;
+            case 'open-create-exam': {
+              const mods = getLessonsBySubject(importSubjectId).filter(function (m) { return m && !m.isExam; });
+              examBuilderState = {
+                open: true,
+                title: '',
+                matrixOpen: false,
+                matrixCode: 'TN:12 ĐS:2 TLN:0 TL:0',
+                counts: { mc: 12, tf: 2, sa: 0, essay: 0 },
+                selectedModuleIds: mods.map(function (m) { return m.id; }),
+                status: '',
+                statusError: false
+              };
+              editorState.open = false;
+              renderApp();
+              break;
+            }
+            case 'exam-builder-close': {
+              examBuilderState.open = false;
+              examBuilderState.matrixOpen = false;
+              renderApp();
+              break;
+            }
+            case 'exam-toggle-matrix': {
+              const titleEl = document.getElementById('exam-title');
+              if (titleEl) examBuilderState.title = titleEl.value;
+              examBuilderState.matrixOpen = !examBuilderState.matrixOpen;
+              renderApp();
+              break;
+            }
+            case 'exam-apply-matrix': {
+              const titleEl = document.getElementById('exam-title');
+              if (titleEl) examBuilderState.title = titleEl.value;
+              const codeEl = document.getElementById('exam-matrix-code');
+              const mcEl = document.getElementById('exam-cnt-mc');
+              const tfEl = document.getElementById('exam-cnt-tf');
+              const saEl = document.getElementById('exam-cnt-sa');
+              const esEl = document.getElementById('exam-cnt-essay');
+              const rawCode = codeEl ? codeEl.value : '';
+              const parsed = parseMatrixCounts(rawCode, {
+                mc: mcEl ? parseInt(mcEl.value, 10) || 0 : 0,
+                tf: tfEl ? parseInt(tfEl.value, 10) || 0 : 0,
+                sa: saEl ? parseInt(saEl.value, 10) || 0 : 0,
+                essay: esEl ? parseInt(esEl.value, 10) || 0 : 0
+              });
+              examBuilderState.counts = parsed;
+              examBuilderState.matrixCode = rawCode.trim() || formatMatrixCode(parsed);
+              examBuilderState.status = 'Đã cập nhật ma trận: ' + formatMatrixCode(parsed);
+              examBuilderState.statusError = false;
+              renderApp();
+              break;
+            }
+            case 'exam-builder-confirm': {
+              const titleEl = document.getElementById('exam-title');
+              const title = (titleEl ? titleEl.value : examBuilderState.title || '').trim();
+              if (!title) {
+                examBuilderState.title = title;
+                examBuilderState.status = 'Vui lòng nhập Tên mục kiểm tra.';
+                examBuilderState.statusError = true;
+                renderApp();
+                return;
+              }
+              const selectedIds = Array.from(document.querySelectorAll('input[type="checkbox"][data-exam-mod-id]:checked')).map(function (cb) {
+                return cb.getAttribute('data-exam-mod-id');
+              });
+              examBuilderState.selectedModuleIds = selectedIds;
+              if (!selectedIds.length) {
+                examBuilderState.status = 'Vui lòng chọn ít nhất 1 mục ôn đã có sẵn.';
+                examBuilderState.statusError = true;
+                renderApp();
+                return;
+              }
+              let counts = Object.assign({}, examBuilderState.counts);
+              const codeEl = document.getElementById('exam-matrix-code');
+              if (codeEl && codeEl.value.trim()) {
+                counts = parseMatrixCounts(codeEl.value, counts);
+              }
+              const built = buildExamFromModules(title, importSubjectId, selectedIds, counts);
+              const totalPicked = built.picked.mc + built.picked.tf + built.picked.sa + built.picked.essay;
+              if (totalPicked === 0) {
+                examBuilderState.status = 'Không tách được câu hỏi nào từ các mục đã chọn (hoặc mã ma trận đang bằng 0).';
+                examBuilderState.statusError = true;
+                renderApp();
+                return;
+              }
+              const ov = loadLocalOverrides();
+              const sub = ensureOverrideSubject(ov, importSubjectId);
+              sub.modules.push(built.module);
+              saveLocalOverrides(ov);
+              rebuildActiveHubData();
+
+              const targetPath = typeof window.getRepoPathForSubject === 'function' ? window.getRepoPathForSubject(importSubjectId, '11') : ('data/' + (importSubjectId || 'general') + '-11.json');
+              const payload = { subjects: { [importSubjectId]: (ov && ov.subjects && ov.subjects[importSubjectId]) ? ov.subjects[importSubjectId] : sub } };
+              if (typeof window.pushJsonToRepo === 'function') {
+                window.pushJsonToRepo(IMPORT_PASSWORD, targetPath, payload)
+                  .then(function () {
+                    showToast('Đã đồng bộ mục kiểm tra lên GitHub.');
+                    emitSyncSignal(importSubjectId, 'upsert');
+                  })
+                  .catch(function (err) { console.error(err); });
+              }
+
+              expandedSubjects[importSubjectId] = true;
+              examBuilderState.open = false;
+              examBuilderState.matrixOpen = false;
+              renderAll();
+              showToast('Đã tạo "' + title + '" (' + built.picked.mc + ' TN, ' + built.picked.tf + ' nhóm ĐS, ' + built.picked.sa + ' TLN, ' + built.picked.essay + ' TL).');
+              break;
+            }
             case 'open-create-module': editorState = { open: true, mode: 'create', editingId: null, title: '', code: '' }; renderApp(); break;
             case 'edit-module': { const id = el.getAttribute('data-module-id'), target = getLessonsBySubject(importSubjectId).find(function (m) { return m.id === id; }); if (!target) return; editorState = { open: true, mode: 'edit', editingId: target.id, title: target.title, code: serializeLessonCode(target) }; renderApp(); break; }
             case 'delete-module': {
@@ -1178,9 +1533,15 @@
               const ov = loadLocalOverrides(), sub = ensureOverrideSubject(ov, importSubjectId), meta = SUBJECT_META.find(function (s) { return s.id === importSubjectId; });
               if (editorState.mode === 'edit' && editorState.editingId) {
                 const tid = editorState.editingId, ci = sub.modules.findIndex(function (m) { return m.id === tid; });
-                const patch = { title: title, subtitle: res.data.subtitle, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, shortAnswers: res.data.shortAnswers, essays: res.data.essays };
+                const patch = { title: title, subtitle: res.data.subtitle, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, shortAnswers: res.data.shortAnswers, essays: res.data.essays }; if (res.data.isExam) { patch.isExam = true; if (res.data.matrixCounts) patch.matrixCounts = res.data.matrixCounts; if (Array.isArray(res.data.sourceModuleIds)) patch.sourceModuleIds = res.data.sourceModuleIds; }
                 if (ci !== -1) sub.modules[ci] = Object.assign({}, sub.modules[ci], patch); else sub.editedModules[tid] = patch;
-                saveLocalOverrides(ov); rebuildActiveHubData(); showToast('Đã cập nhật "' + title + '".');
+                saveLocalOverrides(ov); rebuildActiveHubData();
+                const syncedExams = syncExamModulesAfterSourceChange(importSubjectId, tid, false);
+                if (syncedExams.length) {
+                  showToast('Đã cập nhật "' + title + '" và tự đồng bộ ' + syncedExams.length + ' mục kiểm tra liên quan.');
+                } else {
+                  showToast('Đã cập nhật "' + title + '".');
+                }
               } else {
               
                 sub.modules.push({ id: 'custom-' + importSubjectId + '-' + Date.now(), title: title, subtitle: res.data.subtitle, isCustom: true, mcQuestions: res.data.mcQuestions, tfGroups: res.data.tfGroups, shortAnswers: res.data.shortAnswers, essays: res.data.essays });
@@ -1271,6 +1632,11 @@
       });
 
       document.addEventListener('change', function (e) {
+        const examCb = e.target.closest('input[type="checkbox"][data-exam-mod-id]');
+        if (examCb) {
+          examBuilderState.selectedModuleIds = Array.from(document.querySelectorAll('input[type="checkbox"][data-exam-mod-id]:checked')).map(function (c) { return c.getAttribute('data-exam-mod-id'); });
+          return;
+        }
         const inp = e.target.closest('input[type="radio"][data-qid]');
         if (!inp || isSubmitted) return;
         try {
@@ -1372,6 +1738,9 @@
           }
           if (subVal.editedModules && typeof subVal.editedModules === 'object') {
             target.editedModules = Object.assign({}, target.editedModules, subVal.editedModules);
+            Object.keys(subVal.editedModules).forEach(function (editedId) {
+              syncExamModulesAfterSourceChange(subjectId, editedId, false);
+            });
           }
           if (Array.isArray(subVal.modules)) {
             const hiddenSet = new Set(target.hiddenModuleIds);
@@ -1430,6 +1799,7 @@
       function getRepoPathForSubject(subjectId, grade = '11') {
         const map = {
           history: `data/lich-su-${grade}.json`,
+          informatics: `data/tin-hoc-${grade}.json`,
           physics: `data/vat-li-${grade}.json`,
           chemistry: `data/hoa-hoc-${grade}.json`,
           biology: `data/sinh-hoc-${grade}.json`,
