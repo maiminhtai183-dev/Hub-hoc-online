@@ -1199,7 +1199,7 @@
             '</div>'
           : '';
 
-        root.innerHTML = '<div class="space-y-5"><section class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-4"><div><h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Quản lý đề &amp; tài liệu</h2><p class="text-sm text-slate-600 mt-0.5 wrap-safe">Chọn môn, thêm/sửa/xoá mục hoặc tạo mục kiểm tra theo ma trận. Đồng bộ ngay với thanh bên.</p></div><div class="flex flex-wrap items-center gap-2 shrink-0"><button type="button" data-action="lock-import" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Khoá lại</button><button type="button" data-action="open-create-exam" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Tạo mục kiểm tra</button><button type="button" data-action="open-create-module" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 cursor-pointer">+ Nhập tài liệu/đề</button></div></section><section class="flex flex-wrap gap-2">' + tabs + '</section>' + examBuilderHtml + editorHtml + '<section class="space-y-2.5"><div class="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Danh sách mục của ' + escapeHtml(subj.name) + '</div>' + list + '</section>' + hiddenHtml + '</div>';
+        root.innerHTML = '<div class="space-y-5"><section class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-4"><div><h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Quản lý đề &amp; tài liệu</h2><p class="text-sm text-slate-600 mt-0.5 wrap-safe">Chọn môn, thêm/sửa/xoá mục hoặc tạo mục kiểm tra theo ma trận. Đồng bộ ngay với thanh bên.</p></div><div class="flex flex-wrap items-center gap-2 shrink-0"><button type="button" data-action="lock-import" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Khoá lại</button><button type="button" data-action="open-create-exam" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Tạo mục kiểm tra</button><button type="button" data-action="open-create-module" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 cursor-pointer">+ Nhập tài liệu/đề</button></div></section><section class="flex flex-wrap gap-2">' + tabs + '</section>' + examBuilderHtml + editorHtml + unlockModalHtml + '<section class="space-y-2.5"><div class="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Danh sách mục của ' + escapeHtml(subj.name) + '</div>' + list + '</section>' + hiddenHtml + '</div>';
       }
       
       function extractQuestionImages(obj) {
@@ -1708,6 +1708,27 @@
                 saveLocalOverrides(ov);
                 rebuildActiveHubData();
                 const lockedExams = lockExamsReferencingSource(importSubjectId, id);
+                // Also mark any exam that had this id in its overrides/base even if hiddenModuleIds was used
+                const ovCheck = loadLocalOverrides();
+                const subCheck = ovCheck && ovCheck.subjects && ovCheck.subjects[importSubjectId];
+                if (subCheck && Array.isArray(subCheck.modules)) {
+                  subCheck.modules.forEach(function (m) {
+                    if (m && m.isExam && Array.isArray(m.sourceModuleIds) && m.sourceModuleIds.indexOf(id) !== -1) {
+                      const rem = m.sourceModuleIds.filter(function (x) { return x !== id; });
+                      const cnt = Object.assign({ mc: 0, tf: 0, sa: 0, essay: 0 }, m.matrixCounts || {});
+                      const pool = computeModulePools(importSubjectId, rem, m.id);
+                      const compat = checkMatrixCompatibility(cnt, pool);
+                      setSubjectExamLock(importSubjectId, m.id, {
+                        locked: true,
+                        reason: 'Mục nguồn đã bị xoá' + (compat.ok ? '' : ' • ' + compat.issues.join(', ')),
+                        missingSourceId: id,
+                        remainingModuleIds: rem,
+                        matrixCounts: cnt,
+                        updatedAt: Date.now()
+                      });
+                    }
+                  });
+                }
                 if (lockedExams.length) showToast('Đã tạm khoá ' + lockedExams.length + ' bài kiểm tra liên quan do mục nguồn bị xoá.');
                 const targetPath = typeof window.getRepoPathForSubject === 'function'
                   ? window.getRepoPathForSubject(importSubjectId, '11')
@@ -1836,6 +1857,12 @@
       });
 
       document.addEventListener('change', function (e) {
+        const unlockCb = e.target.closest('input[type="checkbox"][data-unlock-mod-id]');
+        if (unlockCb) {
+          unlockModalState.selectedModuleIds = Array.from(document.querySelectorAll('input[type="checkbox"][data-unlock-mod-id]:checked')).map(function (c) { return c.getAttribute('data-unlock-mod-id'); });
+          unlockModalState.error = '';
+          return;
+        }
         const examCb = e.target.closest('input[type="checkbox"][data-exam-mod-id]');
         if (examCb) {
           examBuilderState.selectedModuleIds = Array.from(document.querySelectorAll('input[type="checkbox"][data-exam-mod-id]:checked')).map(function (c) { return c.getAttribute('data-exam-mod-id'); });
