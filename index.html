@@ -246,6 +246,87 @@
       }
       let sharedBaseData = cloneData(DEFAULT_DATA), activeHubData = cloneData(DEFAULT_DATA), pendingSharedData = null, syncSource = 'default', lastSeenVersion = String(DEFAULT_DATA.version || ''), isSyncing = false;
       let currentView = 'home', activeLessonId = null, importSubjectId = 'informatics', selectedLessonFilter = 'ALL', sidebarCollapsedDesktop = false, mobileSidebarOpen = false, expandedSubjects = { informatics: true };
+
+      function getSubjectExamLockMap(subjectId) {
+        const ov = loadLocalOverrides();
+        const sub = ov && ov.subjects && ov.subjects[subjectId];
+        const map = (sub && sub.lockedExams && typeof sub.lockedExams === 'object') ? sub.lockedExams : {};
+        return map;
+      }
+      function setSubjectExamLock(subjectId, examId, infoOrNull) {
+        const ov = loadLocalOverrides();
+        const sub = ensureOverrideSubject(ov, subjectId);
+        if (!sub.lockedExams || typeof sub.lockedExams !== 'object') sub.lockedExams = {};
+        if (infoOrNull) sub.lockedExams[examId] = infoOrNull;
+        else delete sub.lockedExams[examId];
+        saveLocalOverrides(ov);
+        return sub.lockedExams;
+      }
+      function computeModulePools(subjectId, moduleIds, excludeModuleId) {
+        const allModules = getLessonsBySubject(subjectId);
+        const selectedSet = new Set(Array.isArray(moduleIds) ? moduleIds : []);
+        const pool = { mc: 0, tf: 0, sa: 0, essay: 0 };
+        allModules.forEach(function (mod) {
+          if (!mod || !selectedSet.has(mod.id)) return;
+          if (excludeModuleId && mod.id === excludeModuleId) return;
+          const norm = normalizeModule(mod);
+          if (!norm) return;
+          pool.mc += (norm.mcQuestions || []).length;
+          pool.tf += (norm.tfGroups || []).length;
+          pool.sa += (norm.shortAnswers || []).length;
+          pool.essay += (norm.essays || []).length;
+        });
+        return pool;
+      }
+      function checkMatrixCompatibility(counts, pool) {
+        const c = Object.assign({ mc: 0, tf: 0, sa: 0, essay: 0 }, counts || {});
+        const p = Object.assign({ mc: 0, tf: 0, sa: 0, essay: 0 }, pool || {});
+        const issues = [];
+        if (c.mc > p.mc) issues.push('TN cần ' + c.mc + ' (chỉ có ' + p.mc + ')');
+        if (c.tf > p.tf) issues.push('ĐS cần ' + c.tf + ' nhóm (chỉ có ' + p.tf + ')');
+        if (c.sa > p.sa) issues.push('TLN cần ' + c.sa + ' (chỉ có ' + p.sa + ')');
+        if (c.essay > p.essay) issues.push('TL cần ' + c.essay + ' (chỉ có ' + p.essay + ')');
+        return { ok: issues.length === 0, issues: issues };
+      }
+      function lockExamsReferencingSource(subjectId, deletedSourceId) {
+        const exams = getLessonsBySubject(subjectId).filter(function (m) {
+          return m && m.isExam && Array.isArray(m.sourceModuleIds) && m.sourceModuleIds.indexOf(deletedSourceId) !== -1;
+        });
+        if (!exams.length) return [];
+        const lockedIds = [];
+        exams.forEach(function (exam) {
+          const remainingIds = (exam.sourceModuleIds || []).filter(function (id) { return id !== deletedSourceId; });
+          const counts = Object.assign({ mc: 0, tf: 0, sa: 0, essay: 0 }, exam.matrixCounts || {});
+          const pool = computeModulePools(subjectId, remainingIds, exam.id);
+          const compat = checkMatrixCompatibility(counts, pool);
+          setSubjectExamLock(subjectId, exam.id, {
+            locked: true,
+            reason: 'Mục nguồn đã bị xoá' + (compat.ok ? '' : ' • ' + compat.issues.join(', ')),
+            missingSourceId: deletedSourceId,
+            remainingModuleIds: remainingIds,
+            matrixCounts: counts,
+            updatedAt: Date.now()
+          });
+          lockedIds.push(exam.id);
+        });
+        return lockedIds;
+      }
+      function getExamLockInfo(subjectId, exam) {
+        if (!exam || !exam.isExam) return null;
+        const map = getSubjectExamLockMap(subjectId);
+        const entry = map && map[exam.id];
+        if (entry && entry.locked) return entry;
+        const srcIds = Array.isArray(exam.sourceModuleIds) ? exam.sourceModuleIds : [];
+        if (srcIds.length) {
+          const existingIds = new Set(getLessonsBySubject(subjectId).map(function (m) { return m && m.id; }));
+          const missing = srcIds.filter(function (id) { return !existingIds.has(id); });
+          if (missing.length) {
+            return { locked: true, reason: 'Mục nguồn đã bị xoá', remainingModuleIds: srcIds.filter(function (id) { return existingIds.has(id); }), matrixCounts: exam.matrixCounts || { mc: 0, tf: 0, sa: 0, essay: 0 } };
+          }
+        }
+        return null;
+      }
+
       let examBuilderState = {
         open: false,
         mode: 'create',
@@ -257,6 +338,13 @@
         selectedModuleIds: [],
         status: '',
         statusError: false
+      };
+      let unlockModalState = {
+        open: false,
+        subjectId: null,
+        examId: null,
+        selectedModuleIds: [],
+        error: ''
       };
       let editorState = { open: false, mode: 'create', editingId: null, title: '', code: '' }, mcAnswers = {}, tfAnswers = {}, saAnswers = {}, essayDrafts = {}, essayGuideOpen = {};
       let isSubmitted = false, shuffleQuestionsEnabled = true, shuffleAnswersEnabled = true, activeMCList = [], activeTFGroups = [], activeSAList = [], activeSAId = null, saErrorState = {}, essayScores = {}, wrongTargets = [], wrongIndex = 0, wrongDismissed = false, confirmCallback = null, toastSeq = 0;
@@ -843,7 +931,7 @@
         if (pill) { pill.textContent = unlocked ? 'Mở' : 'Khoá'; pill.className = unlocked ? 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 shrink-0' : 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200 shrink-0'; }
         c.innerHTML = SUBJECT_META.map(function (subj) {
           const exp = Boolean(expandedSubjects[subj.id]), lessons = getLessonsBySubject(subj.id);
-          const lHtml = exp ? (lessons.length === 0 ? '<div class="pl-8 pr-2 py-1.5 text-xs text-slate-400 italic wrap-safe">Chưa có mục ôn</div>' : '<div class="mt-1 ml-4 pl-3 border-l border-slate-300/80 space-y-1">' + lessons.map(function (l) { const act = currentView === 'quiz' && activeLessonId === l.id; return '<button type="button" data-action="open-quiz" data-lesson-id="' + escapeHtml(l.id) + '" class="w-full text-left px-2.5 py-2.5 rounded-xl text-xs font-semibold transition cursor-pointer leading-snug wrap-safe ' + (act ? 'bg-indigo-600 text-white shadow-2xs' : 'text-slate-700 hover:bg-white/80') + '">' + escapeHtml(l.title) + '</button>'; }).join('') + '</div>') : '';
+          const lHtml = exp ? (lessons.length === 0 ? '<div class="pl-8 pr-2 py-1.5 text-xs text-slate-400 italic wrap-safe">Chưa có mục ôn</div>' : '<div class="mt-1 ml-4 pl-3 border-l border-slate-300/80 space-y-1">' + lessons.map(function (l) { const act = currentView === 'quiz' && activeLessonId === l.id; const lockInfo = getExamLockInfo(subj.id, l); if (lockInfo) { return '<button type="button" data-action="locked-exam-notice" data-lesson-id="' + escapeHtml(l.id) + '" class="w-full text-left px-2.5 py-2.5 rounded-xl text-xs font-semibold transition cursor-not-allowed leading-snug wrap-safe bg-amber-50 text-amber-800 border border-amber-300/90 opacity-90">🔒 ' + escapeHtml(l.title) + ' <span class="block text-[10px] font-bold text-amber-700 mt-0.5">Đã tạm khoá</span></button>'; } return '<button type="button" data-action="open-quiz" data-lesson-id="' + escapeHtml(l.id) + '" class="w-full text-left px-2.5 py-2.5 rounded-xl text-xs font-semibold transition cursor-pointer leading-snug wrap-safe ' + (act ? 'bg-indigo-600 text-white shadow-2xs' : 'text-slate-700 hover:bg-white/80') + '">' + escapeHtml(l.title) + '</button>'; }).join('') + '</div>') : '';
           return '<div><button type="button" data-action="toggle-subject" data-subject-id="' + subj.id + '" class="w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-2xl text-sm font-bold text-slate-800 hover:bg-white/80 transition cursor-pointer text-left"><span class="flex items-center gap-2.5 min-w-0 flex-1"><span class="w-6 h-6 rounded-lg bg-white border border-slate-200 text-[11px] font-extrabold text-indigo-600 flex items-center justify-center shrink-0">' + subj.short + '</span><span class="leading-snug wrap-safe">' + escapeHtml(subj.name) + '</span></span><span class="text-xs text-slate-400 shrink-0">' + (exp ? '▾' : '▸') + '</span></button>' + lHtml + '</div>';
         }).join('');
       }
@@ -854,7 +942,7 @@
         else { const f = findLessonById(activeLessonId), subj = SUBJECT_META.find(function (x) { return f && x.id === f.subjectId; }); s.textContent = subj ? subj.name : 'Bài học'; t.textContent = f ? f.lesson.title : 'Ôn tập'; }
       }
       function renderHomeView(root) {
-        const cards = SUBJECT_META.map(function (subj) { const lessons = getLessonsBySubject(subj.id); return '<button type="button" data-action="quick-subject" data-subject-id="' + subj.id + '" class="bg-white/90 hover:bg-white rounded-2xl border border-slate-200/90 hover:border-indigo-300 p-4 text-left transition cursor-pointer shadow-2xs"><div class="flex items-center justify-between gap-2"><span class="text-xs font-extrabold text-indigo-600">' + subj.short + '</span><span class="text-[11px] font-semibold px-2 py-0.5 rounded-full ' + (lessons.length ? 'bg-indigo-50 text-indigo-700' : 'bg-slate-100 text-slate-500') + '">' + lessons.length + ' mục</span></div><div class="text-base font-bold text-slate-900 mt-1.5 wrap-safe">' + escapeHtml(subj.name) + '</div><div class="text-xs text-slate-500 mt-0.5 wrap-safe">' + (lessons.length ? 'Bấm để mở mục ôn' : 'Chưa có mục ôn') + '</div></button>'; }).join('');
+        const cards = SUBJECT_META.map(function (subj) { const lessons = getLessonsBySubject(subj.id); const lockedCount = lessons.filter(function (m) { return Boolean(getExamLockInfo(subj.id, m)); }).length; return '<button type="button" data-action="quick-subject" data-subject-id="' + subj.id + '" class="bg-white/90 hover:bg-white rounded-2xl border ' + (lockedCount ? 'border-amber-300' : 'border-slate-200/90 hover:border-indigo-300') + ' p-4 text-left transition cursor-pointer shadow-2xs"><div class="flex items-center justify-between gap-2"><span class="text-xs font-extrabold text-indigo-600">' + subj.short + '</span><span class="text-[11px] font-semibold px-2 py-0.5 rounded-full ' + (lockedCount ? 'bg-amber-100 text-amber-800' : (lessons.length ? 'bg-indigo-50 text-indigo-700' : 'bg-slate-100 text-slate-500')) + '">' + (lockedCount ? (lockedCount + ' tạm khoá') : (lessons.length + ' mục')) + '</span></div><div class="text-base font-bold text-slate-900 mt-1.5 wrap-safe">' + escapeHtml(subj.name) + '</div><div class="text-xs ' + (lockedCount ? 'text-amber-700 font-semibold' : 'text-slate-500') + ' mt-0.5 wrap-safe">' + (lockedCount ? 'Có bài kiểm tra đang tạm khoá' : (lessons.length ? 'Bấm để mở mục ôn' : 'Chưa có mục ôn')) + '</div></button>'; }).join('');
         root.innerHTML = '<div class="min-h-[62vh] flex flex-col items-center justify-center text-center px-2 py-8 space-y-6"><div class="w-14 h-14 rounded-full bg-gradient-to-tr from-indigo-600 via-blue-500 to-cyan-400 text-white flex items-center justify-center shadow-md"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm-7 9.18V16c0 2.21 3.13 4 7 4s7-1.79 7-4v-3.82l-7 3.82-7-3.82z" /></svg></div><div class="space-y-2 max-w-xl"><h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-indigo-600 via-blue-600 to-cyan-600 bg-clip-text text-transparent wrap-safe">Bấm mục môn để học</h1><p class="text-sm sm:text-base text-slate-600 wrap-safe">Bấm nút <strong class="text-slate-800">=</strong> ở góc trái trên cùng để mở danh sách môn học. Ôn trắc nghiệm, đúng sai. By Mai Minh Tài</p></div><div class="flex flex-wrap items-center justify-center gap-2 pt-1">' + renderBgmButtonHtml('px-4 py-2 rounded-xl text-xs sm:text-sm font-bold shadow-2xs') + '</div><div class="grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-3xl pt-2">' + cards + '</div></div>';
       }
       function parseMatrixCounts(rawText, fallbackCounts) {
@@ -1039,7 +1127,7 @@
         const visible = getLessonsBySubject(subj.id), sharedBase = ((sharedBaseData.subjects && sharedBaseData.subjects[subj.id] && sharedBaseData.subjects[subj.id].modules) || []);
         const hiddenShared = sharedBase.filter(function (m) { return m && hiddenIds.indexOf(m.id) !== -1; });
         const tabs = SUBJECT_META.map(function (s) { return '<button type="button" data-action="import-subject" data-subject-id="' + s.id + '" class="px-4 py-2 rounded-xl text-sm font-bold border transition cursor-pointer ' + (s.id === importSubjectId ? 'bg-indigo-600 text-white border-indigo-600 shadow-2xs' : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100') + '">' + escapeHtml(s.name) + '</button>'; }).join('');
-        const list = visible.length === 0 ? '<div class="bg-white rounded-2xl border border-dashed border-slate-300 p-6 text-center text-sm text-slate-500 wrap-safe">Chưa có mục nào đang hiển thị cho môn <strong>' + escapeHtml(subj.name) + '</strong>.</div>' : '<div class="space-y-2.5">' + visible.map(function (item) { const badge = item.isCustom ? '<span class="ml-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">Tự nhập</span>' : '<span class="ml-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">Chung</span>'; return '<div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-2xs"><div class="min-w-0"><div class="text-sm sm:text-base font-bold text-slate-900 flex items-center flex-wrap wrap-safe">' + escapeHtml(item.title) + badge + '</div><div class="text-xs text-slate-500 mt-0.5 wrap-safe">' + escapeHtml(item.subtitle || '') + '</div></div><div class="flex items-center gap-2 shrink-0"><button type="button" data-action="edit-module" data-module-id="' + escapeHtml(item.id) + '" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 cursor-pointer">Chỉnh sửa</button><button type="button" data-action="delete-module" data-module-id="' + escapeHtml(item.id) + '" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100 cursor-pointer">Xoá</button></div></div>'; }).join('') + '</div>';
+        const list = visible.length === 0 ? '<div class="bg-white rounded-2xl border border-dashed border-slate-300 p-6 text-center text-sm text-slate-500 wrap-safe">Chưa có mục nào đang hiển thị cho môn <strong>' + escapeHtml(subj.name) + '</strong>.</div>' : '<div class="space-y-2.5">' + visible.map(function (item) { const badge = item.isCustom ? '<span class="ml-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">Tự nhập</span>' : '<span class="ml-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">Chung</span>'; const lockInfo = getExamLockInfo(subj.id, item); const lockBadge = lockInfo ? '<span class="ml-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">Đã tạm khoá</span>' : ''; const lockReason = lockInfo ? '<div class="text-[11px] font-semibold text-amber-700 mt-1 wrap-safe">' + escapeHtml(lockInfo.reason || 'Mục kiểm tra này đã tạm khoá') + '</div>' : ''; const unlockBtn = lockInfo ? '<button type="button" data-action="open-unlock-exam" data-module-id="' + escapeHtml(item.id) + '" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 cursor-pointer">Mở khoá</button>' : ''; return '<div class="bg-white rounded-2xl border ' + (lockInfo ? 'border-amber-300 bg-amber-50/20' : 'border-slate-200') + ' p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-2xs"><div class="min-w-0"><div class="text-sm sm:text-base font-bold text-slate-900 flex items-center flex-wrap wrap-safe">' + escapeHtml(item.title) + badge + lockBadge + '</div><div class="text-xs text-slate-500 mt-0.5 wrap-safe">' + escapeHtml(item.subtitle || '') + '</div>' + lockReason + '</div><div class="flex items-center gap-2 shrink-0">' + unlockBtn + '<button type="button" data-action="edit-module" data-module-id="' + escapeHtml(item.id) + '" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 cursor-pointer">Chỉnh sửa</button><button type="button" data-action="delete-module" data-module-id="' + escapeHtml(item.id) + '" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100 cursor-pointer">Xoá</button></div></div>'; }).join('') + '</div>';
         const hiddenHtml = hiddenShared.length ? '<div class="bg-slate-100/90 rounded-2xl border border-slate-200 p-4 space-y-2"><div class="text-xs font-bold text-slate-600">Mục chung đã ẩn trên máy này:</div>' + hiddenShared.map(function (m) { return '<div class="flex flex-wrap items-center justify-between gap-2 bg-white rounded-xl border border-slate-200 px-3.5 py-2"><span class="text-xs sm:text-sm font-semibold text-slate-700 wrap-safe">' + escapeHtml(m.title) + '</span><button type="button" data-action="restore-module" data-module-id="' + escapeHtml(m.id) + '" class="px-3 py-1 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 cursor-pointer shrink-0">Hiện lại</button></div>'; }).join('') + '</div>' : '';
         const editorHtml = editorState.open ? '<div class="bg-white rounded-3xl border-2 border-indigo-300 shadow-md p-5 sm:p-6 space-y-4"><div class="flex items-center justify-between gap-2"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-600">' + (editorState.mode === 'edit' ? 'Chỉnh sửa mục' : 'Tạo mục mới') + ' • ' + escapeHtml(subj.name) + '</span><h3 class="text-lg font-extrabold text-slate-900">' + (editorState.mode === 'edit' ? 'Sửa tên & mã tài liệu' : 'Nhập tài liệu / đề') + '</h3></div><button type="button" data-action="editor-close" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-300 text-slate-600 hover:bg-slate-50 cursor-pointer">Đóng</button></div><div class="space-y-1.5"><label for="editor-title" class="block text-xs font-bold text-slate-700">Tên mục</label><input id="editor-title" type="text" value="' + escapeHtml(editorState.title) + '" placeholder="Ví dụ: Ôn kiểm tra cuối kì 1" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" /></div><div class="space-y-1.5"><div class="flex flex-wrap items-center justify-between gap-2"><label for="editor-code" class="text-xs font-bold text-slate-700">Mã tài liệu (JSON hoặc mcQuestions / tfGroups / shortAnswers / essays)</label><div class="flex items-center gap-2"><label for="editor-file-input" class="px-3 py-1 rounded-lg text-xs font-semibold border border-emerald-300 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 cursor-pointer">Nhập file</label><input id="editor-file-input" type="file" accept=".json,application/json,.txt" class="hidden" /><button type="button" data-action="editor-copy-sample" class="px-3 py-1 rounded-lg text-xs font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Copy mẫu</button><button type="button" data-action="editor-validate" class="px-3 py-1 rounded-lg text-xs font-semibold border border-indigo-300 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 cursor-pointer">Kiểm tra mã</button></div></div><textarea id="editor-code" rows="10" placeholder="Dán mã tài liệu tại đây..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-mono focus:outline-none focus:ring-2 focus:ring-indigo-500">' + escapeHtml(editorState.code) + '</textarea><p id="editor-status" class="text-xs text-slate-500 wrap-safe"></p></div><div class="flex items-center justify-end gap-2.5 pt-1"><button type="button" data-action="editor-close" class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Huỷ</button><button type="button" data-action="editor-confirm" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 cursor-pointer">Xác nhận</button></div></div>' : '';
         const availModules = visible.filter(function (m) { return m && !m.isExam; });
@@ -1076,6 +1164,22 @@
               '<div class="flex justify-end"><button type="button" data-action="exam-apply-matrix" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Áp dụng mã ma trận</button></div>' +
             '</div>'
           : '';
+
+
+        const unlockModalHtml = unlockModalState.open ? (function () {
+          const examMod = getLessonsBySubject(unlockModalState.subjectId || subj.id).find(function (m) { return m && m.id === unlockModalState.examId; });
+          if (!examMod) return '';
+          const counts = Object.assign({ mc: 0, tf: 0, sa: 0, essay: 0 }, examMod.matrixCounts || {});
+          const avail = getLessonsBySubject(subj.id).filter(function (m) { return m && !m.isExam; });
+          const selSet = new Set(unlockModalState.selectedModuleIds || []);
+          const cbs = avail.map(function (m) {
+            const norm = normalizeModule(m);
+            const mcL = (norm.mcQuestions || []).length, tfL = (norm.tfGroups || []).length, saL = (norm.shortAnswers || []).length, esL = (norm.essays || []).length;
+            const chk = selSet.has(m.id);
+            return '<label class="flex items-start gap-2.5 p-3 rounded-xl border cursor-pointer ' + (chk ? 'border-emerald-500 bg-emerald-50/70' : 'border-slate-200 bg-slate-50/70') + '"><input type="checkbox" data-unlock-mod-id="' + escapeHtml(m.id) + '" class="mt-0.5 h-4 w-4 rounded text-emerald-600" ' + (chk ? 'checked ' : '') + '/><span class="min-w-0 flex-1"><span class="block text-xs sm:text-sm font-bold text-slate-900">' + escapeHtml(m.title) + '</span><span class="block text-[11px] text-slate-500">' + mcL + ' TN • ' + tfL + ' nhóm ĐS • ' + saL + ' TLN • ' + esL + ' TL</span></span></label>';
+          }).join('');
+          return '<div class="bg-white rounded-3xl border-2 border-amber-400 shadow-lg p-5 sm:p-6 space-y-4"><div class="flex items-center justify-between gap-2"><div><span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Mở khoá bài kiểm tra</span><h3 class="text-lg font-extrabold text-slate-900">' + escapeHtml(examMod.title) + '</h3></div><button type="button" data-action="unlock-modal-cancel" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-300 text-slate-600 hover:bg-slate-50 cursor-pointer">Huỷ</button></div><div class="text-xs font-semibold text-slate-700 bg-amber-50 border border-amber-200 rounded-xl p-3">Ma trận yêu cầu: <span class="font-mono font-extrabold text-amber-900">' + escapeHtml(formatMatrixCode(counts)) + '</span>. Hãy chọn lại các mục nguồn phù hợp để mở khoá.</div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + cbs + '</div>' + (unlockModalState.error ? '<p class="text-xs font-bold text-rose-600 wrap-safe">' + escapeHtml(unlockModalState.error) + '</p>' : '') + '<div class="flex items-center justify-end gap-2.5 pt-1"><button type="button" data-action="unlock-modal-cancel" class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Huỷ</button><button type="button" data-action="unlock-modal-confirm" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">Xác nhận mở khoá</button></div></div>';
+        })() : '';
 
         const examBuilderHtml = examBuilderState.open
           ? '<div class="bg-white rounded-3xl border-2 border-emerald-300 shadow-md p-5 sm:p-6 space-y-4">' +
@@ -1348,7 +1452,7 @@
         const rank = scaled >= 90 ? 'Xuất sắc' : scaled >= 80 ? 'Giỏi' : scaled >= 65 ? 'Khá' : scaled >= 50 ? 'Đạt' : 'Cần ôn tập thêm';
         return '<div class="bg-white rounded-3xl border-2 border-indigo-200 shadow-md p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"><div><span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-700">Kết quả</span><h4 class="text-xl font-extrabold text-slate-900 mt-1.5">Xếp loại: ' + rank + '</h4><p class="text-sm text-slate-600 mt-0.5 wrap-safe">Đúng ' + correct + '/' + total + ' mục (điểm thô: ' + earned + '/' + maxObj + ') • Sai/Chưa làm: ' + wrongTargets.length + '.</p></div><div class="bg-slate-900 text-white rounded-2xl px-5 py-3.5 text-center shrink-0"><div class="text-[10px] uppercase tracking-wider text-slate-300">Thang 100</div><div class="text-3xl font-extrabold text-emerald-400">' + scaled + '/100</div></div></div>';
       }
-      function openQuiz(id) { const f = findLessonById(id); if (!f) { showToast('Không tìm thấy mục ôn.'); return; } activeLessonId = f.lesson.id; selectedLessonFilter = 'ALL'; expandedSubjects[f.subjectId] = true; currentView = 'quiz'; mcAnswers = {}; tfAnswers = {}; saAnswers = {}; essayDrafts = {}; essayScores = {}; essayGuideOpen = {}; isSubmitted = false; wrongTargets = []; wrongIndex = 0; wrongDismissed = false; buildActiveQuiz(getScopedLessonData(f.lesson)); closeMobileSidebar(); renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      function openQuiz(id) { const f = findLessonById(id); if (!f) { showToast('Không tìm thấy mục ôn.'); return; } if (getExamLockInfo(f.subjectId, f.lesson)) { showToast('Mục kiểm tra này đã tạm khoá.'); return; } activeLessonId = f.lesson.id; selectedLessonFilter = 'ALL'; expandedSubjects[f.subjectId] = true; currentView = 'quiz'; mcAnswers = {}; tfAnswers = {}; saAnswers = {}; essayDrafts = {}; essayScores = {}; essayGuideOpen = {}; isSubmitted = false; wrongTargets = []; wrongIndex = 0; wrongDismissed = false; buildActiveQuiz(getScopedLessonData(f.lesson)); closeMobileSidebar(); renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
       function goHome() { currentView = 'home'; activeLessonId = null; wrongTargets = []; wrongDismissed = false; closeMobileSidebar(); renderAll(); if (pendingSharedData) applyPendingUpdateIfAny(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
       function renderFallbackError(err) { const root = document.getElementById('view-slot') || document.getElementById('app-root'); if (!root) return; root.innerHTML = '<div class="bg-white rounded-3xl border border-rose-200 p-6 max-w-xl mx-auto my-8 space-y-3 shadow-sm"><h2 class="text-lg font-extrabold text-rose-700 wrap-safe">Đã xảy ra lỗi hiển thị</h2><p class="text-sm text-slate-600 wrap-safe">' + escapeHtml(err && err.message ? err.message : 'Dữ liệu cục bộ có thể bị lệch cấu trúc.') + '</p><button type="button" data-action="reload-page" class="w-full sm:w-auto px-4 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 cursor-pointer">Tải lại trang</button></div>'; }
       function renderApp() { try { renderTopbar(); renderSyncBadge(); const root = document.getElementById('view-slot') || document.getElementById('app-root'); if (!root) return; if (currentView === 'home') renderHomeView(root); else if (currentView === 'import') renderImportView(root); else renderQuizView(root); syncWrongNavBar(); } catch (err) { renderFallbackError(err); } }
@@ -1385,6 +1489,74 @@
             case 'wrong-close': wrongDismissed = true; syncWrongNavBar(); break;
             case 'import-subject': importSubjectId = el.getAttribute('data-subject-id'); editorState.open = false; examBuilderState.open = false; examBuilderState.matrixOpen = false; renderApp(); break;
             case 'lock-import': setImportUnlocked(false); editorState.open = false; currentView = 'home'; renderAll(); showToast('Đã khoá khu quản lý.'); break;
+
+            case 'locked-exam-notice': {
+              showToast('Mục kiểm tra này đã tạm khoá. Vào Nhập thêm đề/tài liệu để mở khoá.');
+              break;
+            }
+            case 'open-unlock-exam': {
+              const id = el.getAttribute('data-module-id');
+              const target = getLessonsBySubject(importSubjectId).find(function (m) { return m && m.id === id; });
+              if (!target) return;
+              const lockInfo = getExamLockInfo(importSubjectId, target);
+              const initIds = (lockInfo && Array.isArray(lockInfo.remainingModuleIds)) ? lockInfo.remainingModuleIds.slice() : [];
+              unlockModalState = {
+                open: true,
+                subjectId: importSubjectId,
+                examId: id,
+                selectedModuleIds: initIds,
+                error: ''
+              };
+              examBuilderState.open = false;
+              editorState.open = false;
+              renderApp();
+              break;
+            }
+            case 'unlock-modal-cancel': {
+              unlockModalState.open = false;
+              unlockModalState.error = '';
+              renderApp();
+              break;
+            }
+            case 'unlock-modal-confirm': {
+              const sid = unlockModalState.subjectId || importSubjectId;
+              const eid = unlockModalState.examId;
+              const examMod = getLessonsBySubject(sid).find(function (m) { return m && m.id === eid; });
+              if (!examMod) { unlockModalState.open = false; renderApp(); break; }
+              const selectedIds = Array.from(document.querySelectorAll('input[type="checkbox"][data-unlock-mod-id]:checked')).map(function (cb) {
+                return cb.getAttribute('data-unlock-mod-id');
+              });
+              unlockModalState.selectedModuleIds = selectedIds;
+              if (!selectedIds.length) {
+                unlockModalState.error = 'Vui lòng chọn ít nhất 1 mục nguồn.';
+                renderApp();
+                break;
+              }
+              const counts = Object.assign({ mc: 0, tf: 0, sa: 0, essay: 0 }, examMod.matrixCounts || {});
+              const pool = computeModulePools(sid, selectedIds, eid);
+              const compat = checkMatrixCompatibility(counts, pool);
+              if (!compat.ok) {
+                unlockModalState.error = 'Không phù hợp với ma trận (' + formatMatrixCode(counts) + '): ' + compat.issues.join('; ') + '.';
+                renderApp();
+                break;
+              }
+              const built = buildExamFromModules(examMod.title, sid, selectedIds, counts);
+              const ov = loadLocalOverrides();
+              const sub = ensureOverrideSubject(ov, sid);
+              const updatedMod = Object.assign({}, built.module, { id: eid, isCustom: true, isExam: true });
+              const idx = sub.modules.findIndex(function (m) { return m && m.id === eid; });
+              if (idx !== -1) sub.modules[idx] = updatedMod;
+              else sub.modules.push(updatedMod);
+              saveLocalOverrides(ov);
+              setSubjectExamLock(sid, eid, null);
+              rebuildActiveHubData();
+              unlockModalState.open = false;
+              unlockModalState.error = '';
+              renderAll();
+              showToast('Đã mở khoá và cập nhật "' + examMod.title + '".');
+              break;
+            }
+
             case 'open-create-exam': {
               const mods = getLessonsBySubject(importSubjectId).filter(function (m) { return m && !m.isExam; });
               examBuilderState = {
@@ -1535,6 +1707,8 @@
                 }
                 saveLocalOverrides(ov);
                 rebuildActiveHubData();
+                const lockedExams = lockExamsReferencingSource(importSubjectId, id);
+                if (lockedExams.length) showToast('Đã tạm khoá ' + lockedExams.length + ' bài kiểm tra liên quan do mục nguồn bị xoá.');
                 const targetPath = typeof window.getRepoPathForSubject === 'function'
                   ? window.getRepoPathForSubject(importSubjectId, '11')
                   : ('data/' + (importSubjectId || 'general') + '-11.json');
