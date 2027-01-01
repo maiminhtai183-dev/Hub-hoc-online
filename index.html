@@ -1007,42 +1007,17 @@
       }
       function renderHomeView(root) {
         const cards = SUBJECT_META.map(function (subj) { const lessons = getLessonsBySubject(subj.id); const lockedCount = lessons.filter(function (m) { return Boolean(getExamLockInfo(subj.id, m)); }).length; return '<button type="button" data-action="quick-subject" data-subject-id="' + subj.id + '" class="bg-white/90 hover:bg-white rounded-2xl border ' + (lockedCount ? 'border-amber-300' : 'border-slate-200/90 hover:border-[#e8b878]') + ' p-4 text-left transition cursor-pointer shadow-2xs"><div class="flex items-center justify-between gap-2"><span class="text-xs font-extrabold text-[#c2410c]">' + subj.short + '</span><span class="text-[11px] font-semibold px-2 py-0.5 rounded-full ' + (lockedCount ? 'bg-amber-100 text-amber-800' : (lessons.length ? 'bg-[#fef3c7] text-[#9a3412]' : 'bg-slate-100 text-slate-500')) + '">' + (lockedCount ? (lockedCount + ' tạm khoá') : (lessons.length + ' mục')) + '</span></div><div class="text-base font-bold text-slate-900 mt-1.5 wrap-safe">' + escapeHtml(subj.name) + '</div><div class="text-xs ' + (lockedCount ? 'text-amber-700 font-semibold' : 'text-slate-500') + ' mt-0.5 wrap-safe">' + (lockedCount ? 'Có bài kiểm tra đang tạm khoá' : (lessons.length ? 'Bấm để mở mục ôn' : 'Chưa có mục ôn')) + '</div></button>'; }).join('');
-        const tetSceneHtml = '<div class="relative w-full max-w-3xl rounded-3xl border border-[#e7d1b1] bg-gradient-to-br from-[#fffdf9] via-[#fff5e4] to-[#fde8c8] px-5 py-5 shadow-sm overflow-hidden">' +
-  '<div class="flex flex-col sm:flex-row items-center justify-between gap-4">' +
-    '<div class="flex items-end gap-3 shrink-0">' +
-      '<svg class="w-24 h-24 sm:w-28 sm:h-28 tet-mai-anim drop-shadow-xs" viewBox="0 0 120 120" fill="none" aria-label="Cây mai vàng ngày Tết">' +
-        '<ellipse cx="60" cy="111" rx="28" ry="6" fill="#d97706" fill-opacity="0.22"/>' +
-        '<path d="M44 96 L76 96 L71 112 L49 112 Z" fill="#b9382f" fill-opacity="0.88"/>' +
-        '<rect x="42" y="92" width="36" height="6" rx="2.5" fill="#eab308"/>' +
-        '<path d="M60 92 Q58 68 46 52 Q36 40 24 38 M60 78 Q72 60 88 48 M60 66 Q64 44 74 28" stroke="#6b4423" stroke-width="4.5" stroke-linecap="round"/>' +
-        '<circle cx="25" cy="37" r="7" fill="#facc15"/><circle cx="25" cy="37" r="2.5" fill="#b9382f"/>' +
-        '<circle cx="44" cy="48" r="6.5" fill="#fde047"/><circle cx="44" cy="48" r="2.2" fill="#ea580c"/>' +
-        '<circle cx="74" cy="28" r="7.5" fill="#facc15"/><circle cx="74" cy="28" r="2.5" fill="#b9382f"/>' +
-        '<circle cx="88" cy="47" r="7" fill="#fde047"/><circle cx="88" cy="47" r="2.3" fill="#ea580c"/>' +
-        '<circle cx="61" cy="46" r="6" fill="#facc15"/><circle cx="61" cy="46" r="2" fill="#b9382f"/>' +
-        '<ellipse cx="36" cy="57" rx="6" ry="3.2" transform="rotate(-22 36 57)" fill="#65a30d"/>' +
-        '<ellipse cx="78" cy="58" rx="6" ry="3.2" transform="rotate(24 78 58)" fill="#65a30d"/>' +
-      '</svg>' +
-      '<div class="text-left space-y-1">' +
-        '<span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#fffdf9] text-[#b9382f] border border-[#e7d1b1]">🌸 Xuân An Khang • Vạn Sự Như Ý</span>' +
-        '<div class="text-sm sm:text-base font-extrabold text-[#3b2618]">Sảnh ôn tập ngày Tết</div>' +
-        '<div class="text-xs text-[#7c5d46]">Nhẹ mắt, ấm áp với sắc cam mơ – kem trắng – vàng mai – đỏ trầm.</div>' +
-      '</div>' +
+        const tetSceneHtml = '<div class="relative w-full max-w-xl rounded-3xl border border-[#e7d1b1] bg-gradient-to-br from-[#fffdf9] via-[#fff5e4] to-[#fde8c8] px-5 py-6 shadow-sm overflow-hidden">' +
+  '<div class="flex flex-col items-center text-center gap-3.5">' +
+    '<span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#fffdf9] text-[#b9382f] border border-[#e7d1b1]">🌸 Xuân An Khang • Vạn Sự Như Ý</span>' +
+    '<div class="space-y-1">' +
+      '<div class="text-lg sm:text-xl font-extrabold text-[#3b2618]">Sảnh ôn tập ngày Tết</div>' +
+      '<div class="text-xs sm:text-sm text-[#7c5d46]">Nhẹ mắt, ấm áp với sắc cam mơ – kem trắng – vàng mai – đỏ trầm.</div>' +
     '</div>' +
-    '<svg class="w-24 h-24 sm:w-28 sm:h-28 tet-goat-anim shrink-0 drop-shadow-xs" viewBox="0 0 120 120" fill="none" aria-label="Con dê vàng ngày Tết">' +
-      '<ellipse cx="62" cy="108" rx="30" ry="6" fill="#d97706" fill-opacity="0.2"/>' +
-      '<rect x="44" y="84" width="6" height="20" rx="3" fill="#7c5d46"/><rect x="74" y="84" width="6" height="20" rx="3" fill="#7c5d46"/>' +
-      '<ellipse cx="62" cy="72" rx="25" ry="18" fill="#fffdf9" stroke="#d6b892" stroke-width="2"/>' +
-      '<circle cx="88" cy="64" r="6" fill="#fffdf9" stroke="#d6b892" stroke-width="1.8"/>' +
-      '<path d="M38 56 Q28 45 34 38 Q42 42 42 54" stroke="#d97706" stroke-width="4" stroke-linecap="round" fill="none"/>' +
-      '<path d="M46 53 Q40 39 48 34 Q54 40 50 53" stroke="#d97706" stroke-width="4" stroke-linecap="round" fill="none"/>' +
-      '<ellipse cx="32" cy="64" rx="8" ry="4" transform="rotate(-18 32 64)" fill="#f3e3cc" stroke="#d6b892" stroke-width="1.5"/>' +
-      '<circle cx="38" cy="63" r="2.2" fill="#3b2618"/>' +
-      '<circle cx="34" cy="68" r="2.5" fill="#e07a5f" fill-opacity="0.55"/>' +
-      '<path d="M30 71 Q33 75 36 71" stroke="#7c5d46" stroke-width="1.8" stroke-linecap="round" fill="none"/>' +
-      '<path d="M44 69 Q62 77 80 69 L77 83 Q62 88 47 83 Z" fill="#f59e0b" fill-opacity="0.28" stroke="#d97706" stroke-width="1.4"/>' +
-      '<circle cx="62" cy="78" r="3.5" fill="#b9382f"/>' +
-    '</svg>' +
+    '<div class="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl bg-[#fffdf9]/80 border border-[#e7d1b1]/70 flex items-center justify-center p-2 shadow-inner">' +
+      '<img src="968b88ec-0a91-4e68-ae7e-dd25fbc11e99.webp" alt="Linh vật dê Tết chibi dễ thương" class="w-full h-full object-contain tet-goat-anim drop-shadow-sm" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\';" />' +
+      '<div class="hidden w-full h-full items-center justify-center text-xs text-[#7c5d46] font-medium px-3">Đặt file <code>de-tet-chibi.png</code> cùng thư mục để hiển thị linh vật dê.</div>' +
+    '</div>' +
   '</div>' +
 '</div>';
 root.innerHTML = '<div class="min-h-[62vh] flex flex-col items-center justify-center text-center px-2 py-6 space-y-5">' + tetSceneHtml + '<div class="space-y-2 max-w-xl"><h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-[#b9382f] via-[#d97706] to-[#eab308] bg-clip-text text-transparent wrap-safe">Bấm mục môn để học</h1><p class="text-sm sm:text-base text-[#7c5d46] wrap-safe">Bấm nút <strong class="text-[#3b2618]">=</strong> ở góc trái trên cùng để mở danh sách môn học. Ôn trắc nghiệm, đúng sai. By Mai Minh Tài</p></div><div class="flex flex-wrap items-center justify-center gap-2 pt-1">' + renderBgmButtonHtml('px-4 py-2 rounded-xl text-xs sm:text-sm font-bold shadow-2xs') + '</div><div class="grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-3xl pt-2">' + cards + '</div></div>';
@@ -1566,11 +1541,11 @@ root.innerHTML = '<div class="min-h-[62vh] flex flex-col items-center justify-ce
         }
         if (layer.childElementCount > 0) return;
         const colors = ['#facc15', '#fde047', '#fb923c', '#fef3c7', '#e07a5f'];
-        for (let i = 0; i < 20; i++) {
+        for (let i = 0; i < 8; i++) {
           const p = document.createElement('span');
           p.className = 'mai-petal';
           const size = 9 + (i % 4) * 3;
-          const left = ((i * 5.2 + (i % 3) * 2.1) % 98);
+          const left = ((i * 12.2 + 3) % 95);
           const dur = 7.5 + (i % 5) * 1.6;
           const delay = -((i * 1.1) % dur);
           const drift = (i % 2 === 0 ? 1 : -1) * (24 + (i % 4) * 14);
