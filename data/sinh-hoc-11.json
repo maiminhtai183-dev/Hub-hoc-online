@@ -1405,6 +1405,455 @@
           "tfGroups": [],
           "shortAnswers": [],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798869876966",
+          "title": "Ôn TN - ĐS - TLM đề 5",
+          "subtitle": "Sinh học 11 — Đề số 5 (Kết nối tri thức): Trắc nghiệm (18 câu) + Đúng/Sai (4 nhóm) + Trả lời ngắn (6 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d5_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Đưa các chất độc, các chất dư thừa, các sản phẩm thải sinh ra trong quá trình chuyển hóa ra khỏi cơ thể là vai trò của quá trình nào?",
+              "images": [],
+              "options": [
+                "Sinh trưởng, phát triển",
+                "Bài tiết",
+                "Sinh kháng thể",
+                "Hô hấp"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Hiệu quả trao đổi khí ở cá xương không nhờ vào đặc điểm nào sau đây?",
+              "images": [],
+              "options": [
+                "Diện tích trao đổi khí của mang rất lớn do số lượng mang, cung mang, sợi mang, phiến mang tăng và nhiều mạch máu.",
+                "Nước chảy qua mang một chiều, liên tục",
+                "Có sự co dãn của các túi khí.",
+                "Có dòng máu chảy trong mao mạch ngược chiều với dòng nước chảy qua mang."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Loài nào sau đây có hình thức trao đổi khí bằng hệ thống ống khí?",
+              "images": [],
+              "options": [
+                "Châu chấu",
+                "Cá",
+                "Tôm",
+                "Gà"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Ví dụ nào sau đây là của hiện tượng hướng động?",
+              "images": [],
+              "options": [
+                "Vận động thức, ngủ của chồi cây theo mùa",
+                "Hiện tượng bắt mồi của cây gọng vó",
+                "Hiện tượng ngọn cây nghiêng về phía có ánh sáng",
+                "Nở hoa"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Những phân tử ngoại lai gây ra đáp ứng miễn dịch đặc hiệu được gọi là:",
+              "images": [],
+              "options": [
+                "Dị nguyên",
+                "Dị ứng",
+                "Kháng nguyên",
+                "Kháng thể"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Nội dung nào sau đây đúng với hướng trọng lực?",
+              "images": [],
+              "options": [
+                "Tác nhân gây ra phản ứng là ánh sáng và nhiệt độ",
+                "Mọi cơ quan thực vật đều có phản ứng với kích thích.",
+                "Rễ và thân có phản ứng khác nhau với lực hút Trái Đất.",
+                "Khi bị nghiêng trên mặt đất thì thân có hướng trọng lực dương."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Các loài động vật ở cạn, loài nào không có khí cặn trong phổi?",
+              "images": [],
+              "options": [
+                "Chim bồ câu",
+                "Rùa",
+                "Người",
+                "Thỏ"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Bác sĩ thông báo huyết áp của một người là 110/70 mmHg. Vậy 110 mmHg là giá trị của loại huyết áp nào?",
+              "images": [],
+              "options": [
+                "Huyết áp ngoại tâm thu",
+                "Huyết áp tâm thu",
+                "Huyết áp tối thiểu",
+                "Huyết áp tâm trương"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Cảm ứng ở thực vật không có đặc điểm nào sau đây?",
+              "images": [],
+              "options": [
+                "Tác nhân gây ra phản ứng là ánh sáng, nhiệt độ, nước…",
+                "Phản ứng khó nhận thấy",
+                "Phản ứng nhanh, chính xác",
+                "Có thể không liên quan đến sự sinh trưởng của tế bào"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Khả năng cơ thể chống lại tác nhân gây bệnh, đảm bảo cho cơ thể khỏe mạnh, không mắc bệnh được gọi là:",
+              "images": [],
+              "options": [
+                "Miễn dịch",
+                "Kháng nguyên",
+                "Kháng thể",
+                "Dị nguyên"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Ô nhiễm không khí, khói thuốc lá là nguyên nhân có thể gây ra bệnh nào sau đây?",
+              "images": [],
+              "options": [
+                "Rối loạn tiêu hóa",
+                "Ung thư phổi",
+                "Trào ngược dạ dày",
+                "Sốt xuất huyết"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Cơ chế gây ra hướng động không liên quan đến quá trình nào sau đây?",
+              "images": [],
+              "options": [
+                "Hoạt hóa bơm ion K+, Cl-…làm thay đổi sức trương nước khi có kích thích đến tế bào",
+                "Tái phân bố lại hàm lượng auxin ở 2 phía đối diện của bộ phận bị kích thích.",
+                "Tốc độ sinh trưởng dãn dài của tế bào không đều giữa các tế bào ở 2 phía của cơ quan nhận kích thích.",
+                "Sinh trưởng dãn dài của tế bào ở cơ quan thực vật bị kích thích."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_13",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Đặc điểm nào của bề mặt trao đổi khí làm giảm hiệu quả trao đổi khí?",
+              "images": [],
+              "options": [
+                "Mỏng, ẩm ướt",
+                "Có sự thông khí",
+                "Diện tích bề mặt nhỏ",
+                "Nhiều mao mạch máu bao quanh"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_14",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Vai trò bài tiết của thận là:",
+              "images": [],
+              "options": [
+                "Điều hòa cân bằng muối",
+                "Điều hòa duy trì pH",
+                "Tạo nước tiểu",
+                "Điều hòa cân bằng nước"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_15",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Cấu trúc có khả năng tự phát xung điện làm cho tim co dãn nhịp nhàng theo chu kỳ là:",
+              "images": [],
+              "options": [
+                "Tâm nhĩ",
+                "Nút xoang nhĩ",
+                "Bó His",
+                "Nút nhĩ thất"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_16",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Người có bề mặt trao đổi khí rất lớn là do:",
+              "images": [],
+              "options": [
+                "Có các túi khí trước và túi khí sau",
+                "Phổi có hàng triệu phế nang với hệ thống mao mạch bao quanh dày đặc.",
+                "Có hệ thống ống khí phân nhánh đến từng tế bào",
+                "Kích thước cơ thể người lớn nên diện tiếp xúc môi trường lớn."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_17",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Đâu là nguyên nhân vật lý có thể gây ra bệnh ở người?",
+              "images": [],
+              "options": [
+                "Vi khuẩn",
+                "Di truyền",
+                "Nhiệt độ cao",
+                "Tetrodotoxin trong cá nóc"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d5_mc_18",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Thành phần nào không thuộc hệ tuần hoàn?",
+              "images": [],
+              "options": [
+                "Gan",
+                "Hệ thống mạch máu",
+                "Tim",
+                "Dịch tuần hoàn"
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [
+            {
+              "id": 1,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Đề 5",
+              "context": "Khi nói về cảm ứng ở thực vật, các phát biểu sau đúng hay sai?",
+              "images": [],
+              "explanation": "",
+              "items": [
+                {
+                  "key": "1a",
+                  "label": "a",
+                  "text": "Cảm ứng ở thực vật có 2 hình thức là hướng động và ứng động.",
+                  "answer": false
+                },
+                {
+                  "key": "1b",
+                  "label": "b",
+                  "text": "Khi có tác nhân kích thích từ một hướng thì cây sẽ luôn sinh trưởng hướng đến tác nhân.",
+                  "answer": false
+                },
+                {
+                  "key": "1c",
+                  "label": "c",
+                  "text": "Dựa vào tính hướng sáng và hướng hóa người ta đã làm giàn cho cây thân leo để thúc đẩy sinh trưởng phát triển.",
+                  "answer": false
+                },
+                {
+                  "key": "1d",
+                  "label": "d",
+                  "text": "Vun gốc, làm rãnh tưới nước kích thích bộ rễ phát triển; che tối kích thích thân mầm vươn dài; phơi khô hạt để ức chế nảy mầm là ứng dụng của ứng động.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Đề 5",
+              "context": "Bạn Minh sau khi đi học về đã ăn 5 bát cơm cùng với thức ăn là rau, cá kho mặn; sau đó bạn ấy ăn tráng miệng bằng trái cây chấm nhiều muối (vì Minh thích ăn mặn). Theo lý thuyết về quá trình cân bằng nội môi thì nội dung nào đúng, nội dung nào sai với bạn Minh tại thời điểm đó?",
+              "images": [],
+              "explanation": "",
+              "items": [
+                {
+                  "key": "2a",
+                  "label": "a",
+                  "text": "Gan tham gia điều hòa nồng độ glucose trong máu.",
+                  "answer": false
+                },
+                {
+                  "key": "2b",
+                  "label": "b",
+                  "text": "Tế bào tuyến tụy tiết glucagon để điều hòa làm giảm lượng đường glucose trong máu.",
+                  "answer": false
+                },
+                {
+                  "key": "2c",
+                  "label": "c",
+                  "text": "Nồng độ Na+ trong máu tăng nên thận tăng cường thải muối dư qua nước tiểu, lượng nước tiểu ít.",
+                  "answer": false
+                },
+                {
+                  "key": "2d",
+                  "label": "d",
+                  "text": "Nghe lời khuyên và để bảo vệ sức khỏe, bạn Minh đã xây dựng khẩu phần ăn hợp lý cho mình, giảm ăn mặn, tăng cường uống đủ nước mỗi ngày.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Đề 5",
+              "context": "Khi nói về đáp ứng miễn dịch đặc hiệu ở người, các nhận định sau đúng hay sai?",
+              "images": [],
+              "explanation": "",
+              "items": [
+                {
+                  "key": "3a",
+                  "label": "a",
+                  "text": "Da, niêm mạc, lông, chất nhầy; dịch của cơ thể như nước mắt, nước tiểu là thành phần của hệ miễn dịch đặc hiệu.",
+                  "answer": false
+                },
+                {
+                  "key": "3b",
+                  "label": "b",
+                  "text": "Khi tiêm vaccine là đưa kháng nguyên vào cơ thể để gây đáp ứng miễn dịch đặc hiệu.",
+                  "answer": false
+                },
+                {
+                  "key": "3c",
+                  "label": "c",
+                  "text": "Khi kháng nguyên vào cơ thể đã kích thích tế bào T hỗ trợ, tế bào T hỗ trợ hoạt hóa tế bào T độc sinh ra tương bào để sinh kháng thể đáp ứng miễn dịch tế bào.",
+                  "answer": false
+                },
+                {
+                  "key": "3d",
+                  "label": "d",
+                  "text": "Chỉ cần tiếp xúc với kháng nguyên một lần là đã tạo được trí nhớ miễn dịch.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Đề 5",
+              "context": "Ở người, khi nói về hoạt động của tim và hệ mạch, các phát biểu sau đúng hay sai?",
+              "images": [],
+              "explanation": "",
+              "items": [
+                {
+                  "key": "4a",
+                  "label": "a",
+                  "text": "Người có hai vòng tuần hoàn, tim có 4 ngăn với hai tâm nhĩ và hai tâm thất.",
+                  "answer": false
+                },
+                {
+                  "key": "4b",
+                  "label": "b",
+                  "text": "Khi tâm thất co, máu đổ vào hệ thống động mạch hoàn toàn là máu giàu oxygen.",
+                  "answer": false
+                },
+                {
+                  "key": "4c",
+                  "label": "c",
+                  "text": "Người bình thường thì huyết áp và vận tốc máu tại mao mạch có giá trị thấp nhất.",
+                  "answer": false
+                },
+                {
+                  "key": "4d",
+                  "label": "d",
+                  "text": "Khi van hai lá, ba lá bị hở sẽ làm cho một phần máu chảy ngược chiều từ tâm thất lên tâm nhĩ gây ra bệnh tim mạch.",
+                  "answer": false
+                }
+              ]
+            }
+          ],
+          "shortAnswers": [
+            {
+              "id": "d5_s_1",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Nội dung nào không phải là chức năng cân bằng nội môi của thận? Hãy ghi số tương ứng thể hiện nội dung trả lời.\n1. Tăng tiết ADH để tăng tái hấp thu nước từ ống thận về máu.\n2. Tăng tái hấp thu Na+ về máu để cân bằng áp suất thẩm thấu.\n3. Tăng chuyển hóa glucose sang glycogen để cân bằng áp suất thẩm thấu.\n4. Tăng tái hấp thu HCO3- từ dịch lọc về máu để cân bằng pH.",
+              "images": [],
+              "answer": ""
+            },
+            {
+              "id": "d5_s_2",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Trong các loài sau: tôm, kỳ nhông, cá voi, cào cào, ngựa, thỏ. Có bao nhiêu loài thực hiện trao đổi khí bằng phổi?",
+              "images": [],
+              "answer": ""
+            },
+            {
+              "id": "d5_s_3",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Trong các ứng dụng sau:\n1. Uốn cây Bonsai\t\t\t2. Trồng cây thủy canh\n3. Trồng cây xen canh\t\t4. Trồng cây gần bờ \t\t5. Trồng cây luân canh\nCó bao nhiêu ứng dụng của tính hướng nước?",
+              "images": [],
+              "answer": ""
+            },
+            {
+              "id": "d5_s_4",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Xét các trường hợp sau đây:\n1. Một em bé mới sinh được tiêm vaccine viêm gan B trong vòng 24 giờ sau khi sinh.\n2. Một người bị chó cắn và có nguy cơ nhiễm virus dại. Sau khi bị cắn, người đó sẽ được tiêm globulin miễn dịch dại (RIG) ngay lập tức.\n3. Một người được tiêm vaccine ngừa cúm hàng năm để bảo vệ khỏi các chủng virus cúm mới.\n4. Một nhân viên y tế được tiêm vaccine ngừa bệnh lao (BCG) trước khi bắt đầu làm việc ở bệnh viện.\nCó bao nhiêu trường hợp thể hiện việc chủ động tạo kháng thể chống lại mầm bệnh?",
+              "images": [],
+              "answer": ""
+            },
+            {
+              "id": "d5_s_5",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Trong các biện pháp sau, người bị cao huyết áp nên thực hiện bao nhiêu biện pháp để hạn chế hậu quả?\n1. Ăn các loại thức ăn có nhiều chất béo, bột đường, protein.\n2. Tập thể dục thường xuyên và điều độ.\t\t3. Hạn chế thức ăn có nồng độ muối cao.\n4. Sử dụng dầu thực vật hoặc dầu cá, hạn chế ăn mỡ động vật.",
+              "images": [],
+              "answer": ""
+            },
+            {
+              "id": "d5_s_6",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Có bao nhiêu nguyên nhân có thể dẫn đến nguy cơ mắc bệnh về thận?\n1. Uống nhiều thuốc chống viêm, thuốc lợi tiểu, kháng sinh.\t2. Dùng bia, rượu thời gian dài\n3. Ăn nhiều muối, nhiều dầu mỡ, nhiều protein\t\t4. Uống không đủ nước mỗi ngày.\n------ HẾT ------",
+              "images": [],
+              "answer": ""
+            }
+          ],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
