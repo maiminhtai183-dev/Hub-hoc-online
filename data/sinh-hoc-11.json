@@ -2953,6 +2953,297 @@
           "tfGroups": [],
           "shortAnswers": [],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798870551678",
+          "title": "Ôn TN - ĐS - TLM đề 9",
+          "subtitle": "Sinh học 11 — Đề số 9 (Kết nối tri thức): Trắc nghiệm (20 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d9_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Nguyên liệu của quá trình quang hợp gồm",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Chất được vận chuyển trong mạch gỗ là",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Phát biểu nào sau đây không đúng khi nói về miễn dịch nguyên phát và miễn dịch thứ phát?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Ý nào sau đây đúng khi nói về hoạt động của tim?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Hệ tuần hoàn gồm",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Phát biểu nào sau đây đúng khi nói về hệ tuần hoàn",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Điểm giống nhau giữa hệ tuần hoàn kín và hệ tuần hoàn mở là",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d9_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Động vật nào sau đây có hệ tuần hoàn hở?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Năng lượng cần dùng cho quá trình quang hợp là",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Phát biếu nào sau đây về hệ dẫn truyền tim là Sai?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Khi nói về quá trình tiêu hóa thức ăn ở động vật có túi tiêu hóa, phát biểu nào sau đây đúng?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d9_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Để tiến hành thí nghiệm xác định cây xanh chủ yếu thải CO 2 trong quá trình hô hấp, điểu kiện nào là cần thiết cho thí nghiệm",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_13",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Nước được vận chuyển ở thân chủ yếu",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_14",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Điều nào sau đây đúng khi nói về cơ chế cảm ứng ở sinh vật?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_15",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Động vật nào sau đây có tim 2 ngăn?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_16",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Trình tự các giai đoạn của cảm ứng ở sinh vật là",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d9_mc_17",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Trong cơ thể thực vật, nguyên tố dinh dưỡng khoáng thiết yếu nào sau đây là thành phần của protein?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_18",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Cảm ứng là khả năng tiếp nhận và...(1) ... các ....(2)... của môi trường bên trong, bên ngoài của của cơ thể đảm bảo cho sinh vật tồn tại và phát triển.",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_19",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Trong chu kì hoạt động của tim người bình thường, khi tim co thì máu từ ngăn nào của tim được đẩy vào động mạch phổi?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d9_mc_20",
+              "points": 0.25,
+              "lessonCode": "Đề 9",
+              "question": "Dạng hấp thụ các nguyên tố Nitrogen ( N ) ở thực vật là II. PHẦN TỰ LUẬN (3 điểm) Câu 1 (1 điểm): Vì sao hút thuốc lá lại có hại đối với sức khoẻ con người chúng ta?\nCâu 2 (1 điểm): Người luyện tập thể dục, thể thao đều đặn vài tháng có nhịp tim lúc nghỉ ngơi giảm đi so với trước đây, điều này được giải thích như thế nào?\nCâu 3 (1 điểm): Tại sao trước khi tiêm một số loại kháng sinh người ta phải thử phản ứng dị ứng của cơ thể với kháng sinh bằng cách tiêm một lượng nhỏ kháng sinh dưới da cẳng tay và theo dõi phản ứng xảy ra tại vị trí tiêm?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
