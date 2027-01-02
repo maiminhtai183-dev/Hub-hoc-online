@@ -2660,6 +2660,299 @@
           "tfGroups": [],
           "shortAnswers": [],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798870158989",
+          "title": "Ôn TN - ĐS - TLM đề 8",
+          "subtitle": "Sinh học 11 — Đề số 8 (Kết nối tri thức): Trắc nghiệm (20 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d8_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Ion khoáng từ môi trường đất có thể được hấp thụ vào rễ cây theo cơ chế nào sau đây?",
+              "images": [],
+              "options": [
+                "Thụ động, không cần năng lượng.",
+                "Thụ động, cần năng lượng.",
+                "Chủ động, không cần năng lượng.",
+                "Biến dạng màng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d8_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Cây trồng hấp thụ nitrogen trong đất dưới dạng nào?",
+              "images": [],
+              "options": [
+                "NO3 và NH4.",
+                "N2 và NH4+.",
+                "NO2 và NH4+.",
+                "NO2 và NO3."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d8_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Quang hợp là gì?",
+              "images": [],
+              "options": [
+                "Quá trình diệp lục hấp thụ ánh sáng mặt trời để tổng hợp chất hữu cơ từ nước và CO2.",
+                "Tổng hợp chất hữu cơ phức tạp từ những chất vô cơ đơn giản, nhờ có ty thể hấp thụ năng lượng ánh sáng mặt trời.",
+                "Tổng hợp chất hữu cơ phức tạp từ những chất hữu cơ đơn giản, nhờ có hấp thụ năng lượng ánh sáng mặt trời.",
+                "Quá trình diệp lục hấp thụ ánh sáng mặt trời để tổng hợp chất hữu cơ phức tạp từ các chất hữu cơ đơn giản."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d8_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Ở thực vật, sắc tố chính trong quang hợp là",
+              "images": [],
+              "options": [
+                "Phicobilin.",
+                "Xantophin.",
+                "Diệp lục.",
+                "Carotene."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d8_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Phương trình tổng quát của quá trình hô hấp ở thực vật là gì?",
+              "images": [],
+              "options": [
+                "C6H12O6 + 6O2 → 6CO2 + 6H2O + Năng lượng ( ATP + nhiệt).",
+                "C6H12O6 + 6O2 → 6CO2 + 6H2O.",
+                "6CO2 + 6H2O → C6H12O6 + 6O2.",
+                "6CO2 + 6H2O → C6H12O6 + 6O2 + Q (năng lượng: ATP + nhiệt)."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d8_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Hệ tuần hoàn của động vật được cấu tạo từ những bộ phận nào?",
+              "images": [],
+              "options": [
+                "Hồng cầu, bạch cầu, tiểu cầu.",
+                "Tim, động mạch, tĩnh mạch, mao mạch.",
+                "Máu và dịch mô.",
+                "Tim, hệ mạch, dịch tuần hoàn."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d8_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Đường đi của máu ở hệ tuần hoàn kín diễn ra như thế nào?",
+              "images": [],
+              "options": [
+                "Tim -> Động Mạch ->Tĩnh mạch -> Mao mạch -> Tim.",
+                "Tim -> Động Mạch -> Mao mạch -> Tĩnh mạch -> Tim.",
+                "Tim -> Mao mạch ->Động Mạch -> Tĩnh mạch -> Tim.",
+                "Tim ->Tĩnh mạch -> Mao mạch -> Động Mạch -> Tim."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d8_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Ý nào sau đây không phải là nguyên nhân bên ngoài gây bệnh ở người và động vật?",
+              "images": [],
+              "options": [
+                "Tác nhân sinh học: vi khuẩn, virus, vi nấm, giun sán,….",
+                "Tác nhân vật lí: cơ học, nhiệt độ, dòng điện, ánh sáng mạnh, âm thanh lớn,….",
+                "Tác nhân hóa học: acid, kiềm, chất cyanide trong nấm, măng, tetrodoxin trong cá nóc,….",
+                "Đột biến gene, đột biến NST."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d8_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Bài tiết là quá trình nào trong cơ thể?",
+              "images": [],
+              "options": [
+                "Quá trình chuyển hoá.",
+                "Quá trình hấp thụ chất dinh dưỡng.",
+                "Quá trình loại bỏ chất thải ra khỏi cơ thể.",
+                "Quá trình tạo năng lượng."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d8_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Cảm ứng là",
+              "images": [],
+              "options": [
+                "sự phản ứng của sinh vật đối với những thay đổi của môi trường trong cơ thể.",
+                "sự tiếp nhận của sinh vật đối với những thay đổi của môi trường, đảm bảo cho sinh vật thích ứng với môi trường sống.",
+                "sự tiếp nhận và phản ứng của sinh vật đối với những thay đổi của môi trường, đảm bảo cho sinh vật thích ứng với môi trường sống.",
+                "sự lan truyền xung thần kinh theo một chiều nhất định, đảm bảo cho sinh vật thích ứng với môi trường sống."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d8_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Phát biểu nào sai khi nói về đặc điểm cảm ứng ở thực vật?",
+              "images": [],
+              "options": [
+                "Các yếu tố môi trường (nhiệt độ, ánh sáng, nước,.) là các tác nhân kích thích gây ra cảm ứng ở thực vật.",
+                "Cảm ứng ở thực vật thường diễn ra chậm và khó nhận biết bằng mắt thường trong thời gian ngắn.",
+                "Cảm ứng ở thực vật luôn gắn liền với sự sinh trưởng của tế bào.",
+                "Cảm ứng ở thực vật có thể liên quan đến sinh trưởng hoặc không liên quan đến sinh trưởng của tế bào."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d8_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Tìm hiểu các giai đoạn chuyển hóa năng lượng trong sinh giới theo sơ đồ (hình), có bao nhiêu phát biểu sau đây đúng? I. [1] là giai đoạn tổng hợp chất hữu cơ từ chất vô cơ. II. [2] là giai đoạn phân giải chất phức tạp thành chất đơn giản để giải phóng năng lượng. III. [3] lấy năng lượng trong ATP cung cấp cho các hoạt động sống. IV. Giai đoạn [2] có thể là sự phân giải glucose thành năng lượng tích lũy trong ATP.",
+              "images": [
+                "./images/9 Đề thi Sinh Học 11 cuối học kì 1 (đã bỏ ma trận & đặc tả)-v2_20270102_2470371602318374521.jpg"
+              ],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d8_mc_13",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Việc bón quá ít phân bón sẽ dẫn đến triệu chứng gì ở cây trồng?",
+              "images": [],
+              "options": [
+                "Tăng năng suất cây trồng.",
+                "Cây còi cọc và chậm lớn.",
+                "Tăng sinh vật có lợi trong đất.",
+                "Ô nhiễm đất và nước ngầm."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d8_mc_14",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Vai trò của nước trong đời sống thực vật, có bao nhiêu phát biểu đúng? I. Nước là thành phần chủ yếu cấu tạo nên tế bào thực vật. II. Nguyên liệu và môi trường diễn ra các phản ứng chuyển hoá. III. Dung môi hoà tan và vận chuyển các chất. IV. Tham gia cấu tạo nên các đại phân tử hữu cơ quan trọng của tế bào thực vật.",
+              "images": [],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d8_mc_15",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Khi nói về vai trò của quang hợp phát biểu nào sau đây là đúng?",
+              "images": [],
+              "options": [
+                "Quang hợp tổng hợp chất hữu cơ cung cấp cho toàn bộ sinh vật sống trên trái đất.",
+                "Quang hợp hấp thu oxygen và thải CO2 nhằm cân bằng lượng khí trong môi trường.",
+                "Biến đổi hợp chất hữu cơ thành nguồn năng lượng cung cấp cho mọi sinh vật trên trái đất.",
+                "Biến đổi hợp chất glucose thành năng lượng dưới dạng ATP cung cấp cho mọi sinh vật trên trái đất."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d8_mc_16",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Nhận định nào sau đây không đúng với vai trò của hô hấp?",
+              "images": [],
+              "options": [
+                "Năng lượng sinh ra từ hô hấp được sử dụng cho hầu hết các hoạt động sống của cây.",
+                "Nhiệt năng được giải phóng ra trong hô hấp giúp duy trì nhiệt độ cơ thể, đảm bảo hoạt động sống của cơ thể thực vật diễn ra bình thường.",
+                "Nhiệt năng được giải phóng ra từ hô hấp có thể làm tăng nhiệt độ lá, dẫn đến lá cây héo dần.",
+                "Hô hấp tạo ra các sản phẩm trung gian là nguyên liệu để tổng hợp nên các hợp chất hữu cơ trong cơ thể."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d8_mc_17",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Sự tiến hóa của các hình thức tiêu hóa ở động vật diễn ra như thế nào?",
+              "images": [],
+              "options": [
+                "Tiêu hóa nội bào → Tiêu hóa ngoại bào → Tiêu hóa nội bào kết hợp với ngoại bào.",
+                "Tiêu hóa nội bào → Tiêu hóa nội bào kết hợp với ngoại bào → Tiêu hóa nội bào.",
+                "Tiêu hóa nội bào → Tiêu hóa nội bào kết hợp với ngoại bào → Tiêu hóa ngoại bào.",
+                "Tiêu hóa nội bào kết hợp với ngoại bào → Tiêu hóa nội bào → Tiêu hóa ngoại bào."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d8_mc_18",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Phát biểu nào đúng khi nói về đặc điểm của mao mạch phù hợp với chức năng trao đổi chất với tế bào?",
+              "images": [],
+              "options": [
+                "Số lượng mao mạch ít, giúp quá trình trao đổi chất diễn ra nhanh hơn.",
+                "Số lượng mao mạch rất lớn, tạo ra diện tích trao đổi chất giữa máu và tế bào lớn.",
+                "Thành mao mạch cấu tạo từ các lớp mô liên kết, lớp tế bào biểu mô dẹt và có các lỗ nhỏ cho phép các chất đi qua.",
+                "Vận tốc máu chảy nhanh, giúp quá trình trao đổi chất diễn ra nhanh hơn."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d8_mc_19",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Tiêm vaccine có thể giúp phòng một số bệnh do virus và vi khuẩn gây ra ở người và vật nuôi vì",
+              "images": [],
+              "options": [
+                "vaccine giúp chủ động tạo ra đáp ứng miễn dịch nguyên phát, sau đó nếu lại tiếp xúc với kháng nguyên đó sẽ tạo ra đáp ứng miễn dịch thứ phát nhờ tế bào nhớ.",
+                "vaccine giúp chủ động tạo ra đáp ứng miễn dịch thứ phát, sau đó nếu lại tiếp xúc với kháng nguyên đó sẽ tạo ra đáp ứng miễn dịch nguyên phát nhờ tế bào nhớ.",
+                "vaccine giúp chủ động tạo ra đáp ứng miễn dịch dịch thể, sau đó nếu lại tiếp xúc với kháng nguyên đó sẽ tạo ra đáp ứng miễn dịch tế bào.",
+                "vaccine giúp chủ động tạo ra đáp ứng miễn dịch tế bào, sau đó nếu lại tiếp xúc với kháng nguyên đó sẽ tạo ra đáp ứng miễn dịch dịch thể."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d8_mc_20",
+              "points": 0.25,
+              "lessonCode": "Đề 8",
+              "question": "Người ta làm thí nghiệm như sau: lấy một bình thủy tinh hay nhựa trắng có đất vườn, ngăn ở giữa bằng một miếng kính (gỗ mỏng, nhựa cứng), một bên bón phân đạm, một bên thì không bón phân. Đặt hạt nảy mầm ở phía trên miệng bình theo dõi sự phân bố của hệ rễ. Theo em rễ mọc nhiều về phía nào?",
+              "images": [],
+              "options": [
+                "Phía có bón phân đạm.",
+                "Phía không được bón phân đạm.",
+                "Phía có nhiều nước.",
+                "Phía được chiếu sáng. II. PHẦN TỰ LUẬN: (3 điểm) Câu 21 (1,0 điểm): Bệnh viêm loét dạ dày ở người: nguyên nhân gây bệnh, biện pháp phòng tránh? Câu 22 (1,0 điểm): Phân tích tác hại của việc hút thuốc lá đối với sức khỏe con người. Câu 23 (1,0 điểm): Phân tích vai trò của luyện tập thể dục, thể thao đối với sức khỏe tim mạch ở người. Hết"
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
