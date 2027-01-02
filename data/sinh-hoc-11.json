@@ -370,6 +370,411 @@
             }
           ],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798869189850",
+          "title": "Ôn TN - ĐS - TLN đề 2",
+          "subtitle": "Sinh học 11 — Đề số 2 (Kết nối tri thức): Trắc nghiệm (28 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d2_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Chất nào sau đây không có trong nước tiểu của người khoẻ mạnh?",
+              "images": [],
+              "options": [
+                "Urea.",
+                "Muối.",
+                "Nước.",
+                "Protein."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d2_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Khi nói về mối quan hệ giữa trao đổi chất và chuyển hoá năng lượng ở cấp tế bào, có các phát biểu sau (1) Dị hóa là quá trình phân giải các chất đồng thời giải phóng năng lượng cho mọi hoạt động sống của tế bào. (2) Trao đổi chất chỉ là mặt biểu hiện bên ngoài của quá trình chuyển hoá bên trong của tế bào. (3) Chuyển hoá nội bào bao gồm hai mặt của một quá trình thống nhất đó là đồng hoá và dị hoá. (4) Đồng hóa là quá trình tổng hợp các chất phức tạp từ các chất đơn giản, đồng thời tích luỹ năng lượng trong các sản phẩm tổng hợp. Tổ hợp phát biểu nào dưới đây là đúng?",
+              "images": [],
+              "options": [
+                "(1), (2), (3).",
+                "(2), (3), (4).",
+                "(1), (2), (4).",
+                "(1), (3), (4)."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d2_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Cây xanh có khả năng tổng hợp chất hữu cơ từ CO2 và H2O dưới tác dụng của năng lượng ánh sáng. Quá trình chuyển hóa năng lượng kèm theo quá trình này là quá trình chuyển hóa từ",
+              "images": [],
+              "options": [
+                "hóa năng sang quang năng.",
+                "quang năng sang hóa năng.",
+                "nhiệt năng sang quang năng.",
+                "hóa năng sang nhiệt năng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d2_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Cảm ứng là khả năng tiếp nhận và…(1) … các ….(2)… của môi trường bên trong, bên ngoài của của cơ thể đảm bảo cho sinh vật tồn tại và phát triển.",
+              "images": [],
+              "options": [
+                "(1) ghi nhớ; (2) kích thích.",
+                "(1) phản ứng; (2) phản xạ.",
+                "(1) phản ứng; (2) kích thích.",
+                "(1) ghi nhớ; (2) phản xạ."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d2_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Tại sao gọi động vật là sinh vật dị dưỡng?",
+              "images": [],
+              "options": [
+                "Vì động vật sử dụng nguồn năng lượng ánh sáng.",
+                "Vì động vật tổng hợp chất hữu cơ từ các chất hữu cơ.",
+                "Vì động vật tổng hợp chất hữu cơ từ chất vô cơ.",
+                "Vì động vật sử dụng nguồn carbon chủ yếu từ CO2."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d2_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Dòng mạch gỗ được vận chuyển nhờ những động lực nào sau đây? (1). Lực đẩy (áp suất rễ) và lực hút do thoát hơi nước ở lá. (2). Lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ. (3). Sự chênh lệch áp suất thẩm thấu giữa cơ quan nguồn (lá) và cơ quan chứa (quả, củ...). (4). Sự chênh lệch áp suất thẩm thấu giữa môi trường rễ và môi trường đất.",
+              "images": [],
+              "options": [
+                "(1), (2).",
+                "(2), (4).",
+                "(1), (3).",
+                "(2); (3)."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Vai trò của gan trong điều hòa cân bằng nội môi là",
+              "images": [],
+              "options": [
+                "điều hòa nồng độ của nhiều chất hòa tan như protein, glucose,… trong huyết tương.",
+                "điều hòa cân bằng muối và nước, qua đó duy trì áp suất thẩm thấu của dịch cơ thể.",
+                "duy trì pH máu qua điều chỉnh tiết H+ vào dịch lọc và tái hấp thụ HCO3- từ dịch lọc trả về máu.",
+                "duy trì pH máu qua điều chỉnh lượng O2 và CO2 trong máu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Sự trao đổi nước trong cây không có quá trình nào sau đây?",
+              "images": [],
+              "options": [
+                "Thoát hơi nước ở lá.",
+                "Hấp thu nước ở rễ.",
+                "Vận chuyển trong mạch gỗ.",
+                "Vận chuyển trong mạch rây."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d2_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Quá trình tạo nước tiểu xảy ra ở cấu trúc nào trong thận?",
+              "images": [],
+              "options": [
+                "Cầu thận.",
+                "Nang Bowman.",
+                "Ống thận.",
+                "Đơn vị thận (nephron)."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d2_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Nitrogen được rễ cây hấp thụ ở dạng",
+              "images": [],
+              "options": [
+                "NH4+ và NO3-",
+                "NO2-, NH4+ và NO3-",
+                "N2, NO2-, NH4+ và NO3-",
+                "NH3, NH4+ và NO3-"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Trong cơ thể thực vật, nguyên tố dinh dưỡng khoáng thiết yếu nào sau đây là thành phần của protein?",
+              "images": [],
+              "options": [
+                "Zn.",
+                "Cl.",
+                "Mg.",
+                "N."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Nghiên cứu vai trò của các nguyên tố dinh dưỡng khoáng đối với sự sinh trưởng của một loài thực vật thân thảo trên cạn. Sau 20 ngày theo dõi thí nghiệm, người ta thu được số liệu trong bảng sau: ",
+              "images": [
+                "./images/Screenshot_2027-01-02-12-42-26-43_6431dcd7adc47d9b8b1ef172f656a796.jpg"
+              ],
+              "options": [
+                "Ion Mg2+ và NO3-.",
+                "Ion Fe3+ và Mg2+.",
+                "Ion K+ và Fe3+.",
+                "Ion K+ và NO3-."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_13",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Các sắc tố quang hợp hấp thu năng lượng ánh sáng và truyền năng lượng đã hấp thu được vào phân tử diệp lục a ở trung tâm phản ứng quang hợp theo sơ đồ",
+              "images": [],
+              "options": [
+                "Diệp lục b → diệp lục a → carotenoid → diệp lục a ở trung tâm phản ứng.",
+                "Carotenoid → diệp lục b → diệp lục a → diệp lục a ở trung tâm phản ứng.",
+                "Diệp lục a → carotenoid → diệp lục a → diệp lục a ở trung tâm phản ứng.",
+                "Carotenoid → diệp lục a → diệp lục b → diệp lục a ở trung tâm phản ứng."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d2_mc_14",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Khi nói về pha sáng của quang hợp ở thực vật, có bao nhiêu phát biểu sau đây đúng? I. Pha sáng là pha chuyển hóa năng lượng ánh sáng thành năng lượng trong ATP và NADPH. II. Pha sáng diễn ra trong chất nền (stroma) của lục lạp. III. Pha sáng sử dụng nước làm nguyên liệu. IV. Pha sáng phụ thuộc vào cường độ ánh sáng và thành phần quang phổ của ánh sáng.",
+              "images": [],
+              "options": [
+                "4.",
+                "2.",
+                "1.",
+                "3."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_15",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Khi nói về vai trò của quang hợp ở thực vật, có bao nhiêu phát biểu sau đây đúng? I. Cung cấp nguồn chất hữu cơ làm thức ăn cho sinh vật dị dưỡng. II. Cung cấp nguyên liệu cho công nghiệp, dược liệu cho y học. III. Cung cấp năng lượng duy trì hoạt động sống của sinh giới. IV. Góp phần điều hòa không khí.",
+              "images": [],
+              "options": [
+                "2.",
+                "3.",
+                "4.",
+                "1."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d2_mc_16",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Hô hấp hiếu khí và Lên men ở thực vật có giai đoạn nào giống nhau?",
+              "images": [],
+              "options": [
+                "Lên men",
+                "Đường phân",
+                "Chuỗi truyền electron",
+                "Chu trình Krebs"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d2_mc_17",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Các giai đoạn của hô hấp tế bào diễn ra theo trật tự nào sau đây?",
+              "images": [],
+              "options": [
+                "Chu trình krebs → Đường phân → Chuỗi truyền electron hô hấp.",
+                "Đường phân → Chuỗi truyền electron hô hấp→ Chu trình krebs.",
+                "Chuỗi truyền electron hô hấp → Chu trình krebs → Đường phân.",
+                "Đường phân → Chu trình krebs→ Chuỗi truyền electron hô hấp."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d2_mc_18",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Cơ quan nào sau đây có chức năng tiêu hoá một phần protein thành các peptide?",
+              "images": [],
+              "options": [
+                "Dạ dày.",
+                "Ruột non.",
+                "Khoang miệng.",
+                "Mật."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_19",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Khi nói về quá trình tiêu hóa thức ăn ở động vật có túi tiêu hóa, phát biểu nào sau đây đúng?",
+              "images": [],
+              "options": [
+                "Trong túi tiêu hóa, thức ăn chỉ được biến đổi về mặt cơ học.",
+                "Thức ăn được tiêu hóa ngoại bào nhờ enzim của lyzosome.",
+                "Trong ngành Ruột khoang, chỉ có thủy tức mới có cơ quan tiêu hóa dạng túi.",
+                "Thức ăn được tiêu hóa ngoại bào và tiêu hóa nội bào."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_20",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Vì sao phổi của thú có hiệu quả trao đổi khí ưu thế hơn ở phổi của bò sát và lưỡng cư?",
+              "images": [],
+              "options": [
+                "Vì phổi thú có cấu trúc phức tạp hơn.",
+                "Vì phổi thú có kích thước lớn hơn.",
+                "Vì phổi thú có độ ẩm lớn hơn.",
+                "Vì phổi thú có nhiều phế nang hơn."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d2_mc_21",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Động vật nào sau đây có hệ tuần hoàn hở?",
+              "images": [],
+              "options": [
+                "Rắn hổ mang.",
+                "Châu chấu.",
+                "Cá chép.",
+                "Chim bồ câu."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d2_mc_22",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Trong chu kì hoạt động của tim người bình thường, khi tim co thì máu từ ngăn nào của tim được đẩy vào động mạch phổi?",
+              "images": [],
+              "options": [
+                "Tâm thất phải.",
+                "Tâm nhĩ trái",
+                "Tâm thất trái",
+                "Tâm nhĩ phải."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_23",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Khi nói về tuần hoàn máu ở người bình thường, có bao nhiêu phát biểu sau đây đúng? I. Huyết áp ở mao mạch lớn hơn huyết áp ở tĩnh mạch. II. Máu trong tĩnh mạch luôn nghèo oxygen hơn máu trong động mạch. III. Trong hệ mạch máu, vận tốc máu trong mao mạch là chậm nhất. IV. Lực co tim, nhịp tim và sự đàn hồi của mạch đều có thể làm thay đổi huyết áp.",
+              "images": [],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d2_mc_24",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Ý nào sau đây không phải là lợi ích của luyện tập thể dục, thể thao đối với hệ tuần hoàn?",
+              "images": [],
+              "options": [
+                "Cơ tim bền, khoẻ hơn.",
+                "Tăng thể tích tâm thu.",
+                "Lưu lượng tim giảm.",
+                "Nhịp tim giảm."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d2_mc_25",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Miễn dịch đặc hiệu thực chất là",
+              "images": [],
+              "options": [
+                "phản ứng viêm khi một vùng nào đó của cơ thể bị thương.",
+                "phản ứng giữa tế bào miễn dịch, kháng thể với kháng nguyên.",
+                "phản ứng giữa bạch cầu với kháng nguyên.",
+                "phản ứng sinh ra các protein ức chế sự sinh sản của mầm bệnh."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d2_mc_26",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Điều nào sau đây đúng khi nói về kháng nguyên?",
+              "images": [],
+              "options": [
+                "Kháng nguyên là những phân tử ngoại lai gây ra đáp ứng miễn dịch không đặc hiệu.",
+                "Kháng nguyên có bản chất là protein.",
+                "Độc tố của vi khuẩn, nọc rắn không phải là kháng nguyên.",
+                "Mỗi kháng nguyên có một số quyết định kháng nguyên giúp tế bào miễn dịch và kháng thể nhận biết được kháng nguyên tương ứng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d2_mc_27",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Dị ứng là",
+              "images": [],
+              "options": [
+                "phản ứng quá mức của cơ thể với kháng nguyên của bản thân.",
+                "phản ứng của cơ thể khi tiếp xúc với các tác nhân của môi trường.",
+                "phản ứng quá mức khi cơ thể đối với kháng nguyên nhất định.",
+                "phản ứng của cơ thể khi mắc bệnh."
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d2_mc_28",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Cân bằng nội môi là duy trì sự ổn định của môi trường",
+              "images": [],
+              "options": [
+                "trong tế bào.",
+                "trong mô.",
+                "trong cơ thể.",
+                "trong cơ quan. II. PHẦN TỰ LUẬN (3 ĐIỂM) Câu 29 (1 điểm). Ứng dụng hiểu biết về vai trò của nước với cây trồng, em hãy đưa ra phương án tưới nước chăm sóc cây hợp lí. Câu 30 (1 điểm). Em hãy chứng minh sự thích nghi của thực vật C4 và CAM trong điều kiện môi trường bất lợi. Câu 31 (0,5 điểm). Hút thuốc lá là một trong những nguyên nhân gây nên các bệnh về đường hô hấp, hãy trình bày quan điểm của bản thân về việc xử phạt người hút thuốc lá ở nơi công cộng và cấm trẻ em dưới 16 tuổi hút thuốc lá. Câu 32 (0,5 điểm). Vận dụng những hiểu biết về bài tiết và cân bằng nội môi, hãy đề xuất các biện pháp bảo vệ thận. ------ HẾT ------"
+              ],
+              "answer": 2
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
