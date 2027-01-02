@@ -1854,6 +1854,409 @@
             }
           ],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798869901163",
+          "title": "Ôn TN - ĐS - TLM đề 6",
+          "subtitle": "Sinh học 11 — Đề số 6 (Kết nối tri thức): Trắc nghiệm (28 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d6_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Có mấy dấu hiệu đặc trưng của quá trình trao đổi chất và chuyển hóa năng lương ở sinh vật?",
+              "images": [],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Năng lượng được giải phóng cuối cùng trong dị hóa là:",
+              "images": [],
+              "options": [
+                "quang năng",
+                "hoá năng",
+                "nhiệt năng",
+                "cơ năng"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Khi nói về dòng mạch gỗ, điều nào sau đây đúng?",
+              "images": [],
+              "options": [
+                "Vận chuyển một chiều từ rễ lên lá.",
+                "Chủ yếu vận chuyển chất hữu cơ.",
+                "Động lực chính là áp suất rễ.",
+                "Giữa các tế bào có vách ngăn."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Khi nói về tính chất của chất diệp lục, phát biểu nào sau đây sai?",
+              "images": [],
+              "options": [
+                "Hấp thụ ánh sáng ở vùng xanh tím và đỏ.",
+                "Diệp lục a tham gia trực tiếp vào chuyển hóa năng lượng.",
+                "Diệp lục hấp thụ ánh sáng màu xanh lục nên lá có màu lục.",
+                "Có thể nhận năng lượng từ các sắc tố khác."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Quá trình dinh dưỡng gồm có các giai đoạn là:",
+              "images": [],
+              "options": [
+                "lấy nước, lấy thức ăn, hấp thụ nước và đồng hóa các chất.",
+                "lấy thức ăn, tiêu hóa thức ăn, hấp thụ chất dinh dưỡng và đồng hóa các chất.",
+                "lấy thức ăn, tiêu hóa thức ăn và bài tiết chất thải.",
+                "tiêu hóa thức ăn, hấp thụ chất dinh dưỡng và đồng hóa các chất."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Quá trình tiêu hóa thức ăn trong hệ tiêu hóa của người diễn ra theo trình tự nào dưới đây?",
+              "images": [],
+              "options": [
+                "Miệng → ruột non→ dạ dày→ hầu → ruột già→ hậu môn.",
+                "Miệng → thực quản → dạ dày → ruột non → ruột già→ hậu môn.",
+                "Miệng → ruột non→ thực quản → dạ dày → ruột già → hậu môn.",
+                "Miệng → dạ dày → ruột non → thực quản → ruột già → hậu môn."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Ở động vật, bộ phận hoặc cơ quan thực hiện trao đổi khí O2 và CO2 với môi trường gọi là",
+              "images": [],
+              "options": [
+                "ống trao đổi khí.",
+                "bề mặt trao đổi khí.",
+                "áp suất trao đổi khí.",
+                "thể tích trao đổi khí."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Hệ tuần hoàn kép có ở những động vật nào dưới đây?",
+              "images": [],
+              "options": [
+                "Chim sẻ, ong, châu chấu.",
+                "Con trai, ốc sên, ếch.",
+                "Cá chép, cá mập, ếch.",
+                "Chim bồ câu, con mèo, con thỏ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Hệ dẫn truyền tim bao gồm những thành phần nào sau đây?",
+              "images": [],
+              "options": [
+                "Nút xoang nhĩ, nút nhĩ thất, bó His và mạng Purkinje .",
+                "Tim, nút xoang nhĩ, nút nhĩ thất, bó His và mạng Purkinje .",
+                "Tâm thất, nút nhĩ thất, bó His và mạng Purkinje .",
+                "Tâm nhĩ, nút xoang nhĩ, nút nhĩ thất, bó His."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Ở người, mỗi chu kỳ hoạt động của tim bao gồm các giai đoạn nào?",
+              "images": [],
+              "options": [
+                "Tâm nhĩ co 0,2 giây, tâm thất co 0,3 giây, thời gian dãn chung là 0,5 giây.",
+                "Tâm nhĩ co 0,1 giây, tâm thất co 0,3 giây, thời gian dãn chung là 0,4 giây.",
+                "Tâm nhĩ co 0,2 giây, tâm thất co 0,4 giây, thời gian dãn chung là 0,6 giây.",
+                "Tâm nhĩ co 0,1 giây, tâm thất co 0,2 giây, thời gian dãn chung là 0,6 giây."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Miễn dịch không đòi hỏi cơ thể phải tiếp xúc trước với kháng nguyên gọi là gì?",
+              "images": [],
+              "options": [
+                "Miễn dịch thể dịch.",
+                "Miễn dịch tế bào.",
+                "Miễn dịch đặc hiệu.",
+                "Miễn dịch không đặc hiệu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Hiện tượng cơ thể phản ứng quá mức của cơ thể đối với kháng nguyên nhất định được gọi là gì?",
+              "images": [],
+              "options": [
+                "Dị ứng.",
+                "Mẫn cảm.",
+                "Sốc.",
+                "Viêm."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_13",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Ý nào sau đây không phải là nguyên nhân bên ngoài gây bệnh ở người và động vật?",
+              "images": [],
+              "options": [
+                "Tác nhân sinh học: vi khuẩn, virus, vi nấm, giun sán,…",
+                "Tác nhân vật lí: cơ học, nhiệt độ, dòng điện, ánh sáng mạnh, âm thanh lớn,…",
+                "Tác nhân hóa học: acid, kiềm, chất cyanide trong nấm, măng, tetrodoxin trong cá nóc,…",
+                "Đột biến gene, đột biến NST."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_14",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Bài tiết là quá trình nào trong cơ thể?",
+              "images": [],
+              "options": [
+                "Quá trình chuyển hoá.",
+                "Quá trình hấp thụ chất dinh dưỡng.",
+                "Quá trình loại bỏ chất thải ra khỏi cơ thể.",
+                "Quá trình tạo năng lượng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_15",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Cảm ứng là:",
+              "images": [],
+              "options": [
+                "sự phản ứng của sinh vật đối với những thay đổi của môi trường trong cơ thể.",
+                "sự tiếp nhận của sinh vật đối với những thay đổi của môi trường, đảm bảo cho sinh vật thích ứng với môi trường sống.",
+                "sự tiếp nhận và phản ứng của sinh vật đối với những thay đổi của môi trường, đảm bảo cho sinh vật thích ứng với môi trường sống.",
+                "sự lan truyền xung thần kinh theo một chiều nhất định, đảm bảo cho sinh vật thích ứng với môi trường sống."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_16",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Khi nói về cảm ứng ở thực vật, phản ứng nào sau đây được gọi là hướng động ?",
+              "images": [],
+              "options": [
+                "Bắt côn trùng của cây nắp ấm.",
+                "Vận động nở hoa của cây hoa hướng dương.",
+                "Ngọn cây hướng về phía có ánh sáng.",
+                "Vận động cụp lá của cây trinh nữ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_17",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Khí được tạo ra trong quá trình quang hợp là:",
+              "images": [],
+              "options": [
+                "khí oxygen.",
+                "khí hydrogen.",
+                "khí cacbon monoxide.",
+                "khí nytrogen."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_18",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Điều nào sau đây không phải là vai trò của hô hấp đối với cơ thể thực vật?",
+              "images": [],
+              "options": [
+                "Sản phẩm là nguồn chất hữu cơ làm thức ăn cho mọi sinh vật.",
+                "Năng lượng ATP được sử dụng cho nhiều hoạt động sống của cây: vận chuyển, sinh trưởng, tổng hợp,...",
+                "Năng lượng nhiệt cần để duy trì hoạt động của cơ thể.",
+                "Tạo ra các sản phẩm trung gian cho các quá trình tổng hợp các chất hữu cơ khác."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_19",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Động vật có ống tiêu hóa là:",
+              "images": [],
+              "options": [
+                "Người, Trâu, Bò, Dê, Cá, Châu chấu, Giun đất.",
+                "Người, Trâu, Bò, Dê, Cá, San hô, Hải quỳ.",
+                "Người, Trâu, Bò, Dê, Cá, San hô, Hải quỳ, Vi khuẩn.",
+                "Người, Trâu, Bò, Dê, Cá, San hô, Hải quỳ, Trùng biến hình, Trùng đế giày."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_20",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Trong mề gà thường có các hạt sạn và sỏi nhỏ. Các hạt này có tác dụng gì?",
+              "images": [],
+              "options": [
+                "Tăng thêm chất dinh dưỡng cho gà.",
+                "Kích thích tuyến tiêu hóa tiết dịch.",
+                "Giúp tiêu hóa cơ học thức ăn.",
+                "Hạn chế sự tiết quá nhiều dịch tiêu hóa."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_21",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Phổi ở người có diện tích bề mặt trao đổi khí rất lớn là do:",
+              "images": [],
+              "options": [
+                "phổi được cấu tạo từ hàng triệu phế nang.",
+                "phổi được cấu tạo từ hàng triệu khí quản.",
+                "phổi có các van đóng, mở phối hợp nhịp nhàng.",
+                "phổi có hệ thống túi khí nhiều và phân nhánh."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_22",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Điều không đúng khi nói về đặc điểm của huyết áp là:",
+              "images": [],
+              "options": [
+                "Huyết áp cực đại ứng với lúc tim co, huyết áp cực tiểu ứng với lúc tim dãn.",
+                "Tim đập nhanh và mạnh làm tăng huyết áp ; tim đập chậm, yếu làm huyết áp hạ.",
+                "Càng xa tim, huyết áp càng giảm.",
+                "Sự tăng dần huyết áp là do sự ma sát của máu với thành mạch và giữa các phần tử máu với nhau khi vận chuyển."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_23",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Một số biện pháp dưới đây giúp hệ tuần hoàn khỏe mạnh, hoạt động hiệu quả. Có bao nhiêu biện pháp đúng? I. Nói không với thuốc lá ... II. Ăn các thực phẩm tốt cho hệ tuần hoàn,  ... III. Giữ trọng lượng cơ thể ... IV. Tập thể dục thường xuyên và điều độ.",
+              "images": [],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_24",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Trong các nhận định dưới đây, có bao nhiêu nhận định đúng? I. Miễn dịch đặc hiệu còn được gọi là miễn dịch thu được. II. Các đáp ứng không đặc hiệu gồm: tế bào trình diện kháng nguyên và tế bào T độc. III. Hàng rào bảo vệ vật lý và hóa học gồm: da, niêm mạc, lông, chất nhầy... IV. Các tế bào tổng hợp peptid và protein có khả năng chống lại tác nhân gây bệnh.",
+              "images": [],
+              "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_25",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Có bao nhiêu phát biểu sau đây đúng về dị ứng trên cơ thể người? I. Dị ứng là phản ứng bình thường của cơ thể đối với kháng nguyên nhất định. II. Dị ứng là cơ thể quá mẫn cảm với kháng nguyên. III. Một kháng nguyên nào đó thì một số người có dị ứng, một số không. IV. Kháng nguyên trong phản ứng dị ứng gọi là dị nguyên.",
+              "images": [],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_26",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Khi nói về vai trò của thận trong duy trì cân bằng nội môi, phát biểu nào sau đây sai?",
+              "images": [],
+              "options": [
+                "Thận tăng tiết renin khi huyết áp giảm hoặc thể tích máu giảm.",
+                "Hormone ADH giảm tái hấp thụ nước ở ống lượn xa và ống góp..",
+                "Thận  có tham gia duy trì cân bằng pH nội môi.",
+                "Thận tham gia điều hòa thể tích máu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_27",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Khi bị gai đâm, thụ thể đau ở tay chuyển thông tin đau về bộ phận:",
+              "images": [],
+              "options": [
+                "tiếp nhận thông tin, thông tin từ đây truyền đến cơ xương, cơ xương co làm tay rụt lại.",
+                "xử lí thông tin, thông tin từ đây truyền đến cơ xương, cơ xương co làm tay rụt lại.",
+                "đáp ứng thông tin, thông tin từ đây truyền đến cơ xương, cơ xương co làm tay rụt lại.",
+                "tiếp nhận và đáp ứng, thông tin từ đây truyền đến cơ xương, cơ xương co làm tay rụt lại."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d6_mc_28",
+              "points": 0.25,
+              "lessonCode": "Đề 6",
+              "question": "Khi được chiếu sáng từ 1 phía đối với cây trồng, nguyên nhân  nào làm cho ngọn cây hướng về phía ánh sáng ?",
+              "images": [],
+              "options": [
+                "Auxin phân bố không đều ở hai phía, phía được chiếu sáng thì nhiều auxin hơn.",
+                "Auxin phân bố nhiều hơn về phía không được chiếu sáng, tế bào sinh trưởng nhanh hơn.",
+                "Auxin phân bố ở phía được chiếu sáng nhiều hơn, tế bào sinh trưởng nhanh hơn.",
+                "Auxin phân bố nhiều hơn về phía không được chiếu sáng, ức chế  tế bào sinh trưởng."
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
