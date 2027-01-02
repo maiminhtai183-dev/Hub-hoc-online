@@ -2257,6 +2257,409 @@
           "tfGroups": [],
           "shortAnswers": [],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798869925988",
+          "title": "Ôn TN - ĐS - TLM đề 7",
+          "subtitle": "Sinh học 11 — Đề số 7 (Kết nối tri thức): Trắc nghiệm (28 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d7_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Sự trao đổi khí với môi trường xung quanh ở động vật đơn bào và động vật đa bào có tổ chức thấp được thực hiện như thế nào? I. Động vật đơn bào trao đổi khí qua màng tế bào, động vật đa bào có tổ chức thấp trao đổi khí qua bề mặt cơ thể. II. Cấu tạo cơ quan hô hấp đơn giản nên sự trao đổi khí diễn ra qua lỗ thở. III. Khí O2 khuếch tán vào và khí CO2 khuếch tán ra khỏi cơ thể do có sự chênh lệch về phân áp O2 và CO2 giữa trong và ngoài cơ thể. IV. Động vật đơn bào trao đổi khí qua không bào, động vật đa bào có tổ chức thấp trao đổi khí qua da.",
+              "images": [],
+              "options": [
+                "I và III.",
+                "II và III.",
+                "I và II.",
+                "II và IV."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Động vật đơn bào và động vật đa bào bậc thấp",
+              "images": [],
+              "options": [
+                "có hệ tuần hoàn hở.",
+                "không có hệ tuần hoàn.",
+                "có hệ tuần hoàn đơn.",
+                "có hệ tuần hoàn kép."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở động vật có ống tiêu hóa, thức ăn được hấp thụ chủ yếu ở",
+              "images": [],
+              "options": [
+                "dạ dày.",
+                "manh tràng.",
+                "ruột non.",
+                "ruột già."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Cá xương có thể lấy được hơn 80% lượng O2 của nước đi qua mang vì dòng nước chảy một chiều qua mang và dòng máu chảy trong mao mạch",
+              "images": [],
+              "options": [
+                "song song, ngược chiều với dòng nước.",
+                "song song, cùng chiều với dòng nước.",
+                "song song với dòng nước.",
+                "xuyên ngang với dòng nước."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở người, cơ quan nào sau đây tham gia vào quá trình bài tiết nước tiểu?",
+              "images": [],
+              "options": [
+                "Thận.",
+                "Gan.",
+                "Da.",
+                "Phổi."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Vai trò của tim trong tuần hoàn máu là gì?",
+              "images": [],
+              "options": [
+                "Tim là nơi chứa và dự trữ máu trước khi đi đến các mô.",
+                "Tim chỉ là trạm trung gian để máu đi qua và đảm bảo cho máu đi nuôi cơ thể giàu O2.",
+                "Tim hoạt động như một cái máy bơm hút và đẩy máu trong mạch máu.",
+                "Tim là nơi máu trao đổi O2  và CO2 để trở thành máu giàu O2."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Tuyến nước bọt tiết ra enzyme amylase có tác dụng tiêu hóa",
+              "images": [],
+              "options": [
+                "glucose.",
+                "maltose.",
+                "tinh bột.",
+                "monosaccarit."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Trong quá trình hô hấp ở chim, dòng khí được vận chuyển theo sơ đồ nào sau dây?",
+              "images": [],
+              "options": [
+                "Môi trường ngoài → khí quản → túi khí trước → phổi → túi khí sau → khí quản → môi trường ngoài.",
+                "Môi trường ngoài → khí quản → túi khí sau → túi khí trước → phổi → khí quản → môi trường ngoài.",
+                "Môi trường ngoài → khí quản → túi khí sau → phổi → túi khí trước → khí quản → môi trường ngoài.",
+                "Môi trường ngoài → khí quản → túi khí trước → túi khí sau → phổi → khí quản → môi trường ngoài."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Động vật nào sau đây có quá trình trao đổi khí giữa cơ thể với môi trường diễn ra ở mang?",
+              "images": [],
+              "options": [
+                "Ếch đồng.",
+                "Mèo rừng.",
+                "Tôm sông.",
+                "Chim sâu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở người, diện tích bề mặt trao đổi khí lớn là nhờ có",
+              "images": [],
+              "options": [
+                "khí quản.",
+                "phế nang.",
+                "phế quản.",
+                "mạng mao mạch."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Bệnh nào sau đây không phải là bệnh về hệ tiết niệu?",
+              "images": [],
+              "options": [
+                "Sỏi thận.",
+                "Thận đào thải đường.",
+                "Viêm thận.",
+                "Suy thận."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở cá, nước chảy một chiều và gần như liên tục từ miệng qua mang nhờ.",
+              "images": [],
+              "options": [
+                "miệng và diềm nắp mang đóng mở nhịp nhàng.",
+                "quá trình thở ra và thở vào diễn ra đều đặn.",
+                "cá bơi ngược dòng nước.",
+                "nắp mang chỉ mở một chiều."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_13",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Động vật nào sau đây có quá trình trao đổi khí giữa cơ thể với môi trường qua hệ thống ống khí?",
+              "images": [],
+              "options": [
+                "Mực ống.",
+                "Châu chấu.",
+                "Trùng roi.",
+                "Cá chép."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_14",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Cho các đặc điểm sau đây: I. Chỉ có ở động vật có xương sống. II. Nhận diện các đặc điểm đặc hiệu của từng tác nhân gây bệnh nhờ nhiều thụ thể. III. Được hình thành trong đời sống của từng cá thể. IV. Có sự hình thành trí nhớ miễn dịch. Trong các đặc điểm trên, số đặc điểm của miễn dịch đặc hiệu là",
+              "images": [],
+              "options": [
+                "4.",
+                "1.",
+                "2.",
+                "3."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_15",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Khi hàm lượng glucose trong máu tăng, cơ chế điều hòa lượng đường diễn ra theo trật tự nào sau đây?",
+              "images": [],
+              "options": [
+                "Gan  Insulin  Tuyến tuỵ và tế bào cơ thể  Glucose trong máu giảm.",
+                "Gan  Tuyến tụy và tế bào cơ thể  Insulin  Glucose trong máu giảm.",
+                "Tuyến tụy  Insulin  Gan và tế bào cơ thể  Glucose trong máu giảm.",
+                "Tuyến tụy  Insulin  Gan  tế bào cơ thể  Glucose trong máu giảm."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_16",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Nhóm động vật nào sau đây khi thở ra và hít vào đều có không khí giàu O2 đi qua phổi?",
+              "images": [],
+              "options": [
+                "Lưỡng cư.",
+                "Chim.",
+                "Thú.",
+                "Bò sát."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_17",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Loại chất dinh dưỡng nào sau đây được tiêu hóa hóa học đầu tiên bởi enzyme amylase?",
+              "images": [],
+              "options": [
+                "Khoáng.",
+                "Protein.",
+                "Carbohydrate.",
+                "Lipid."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_18",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Muốn cơ thể phát triển một cách cân đối và khỏe mạnh, chúng ta cần:",
+              "images": [],
+              "options": [
+                "ăn thật no, ăn nhiều thực phẩm cung cấp chất béo.",
+                "ăn nhiều bữa, ăn đủ chất dinh dưỡng.",
+                "ăn đúng bữa, ăn đúng cách, đảm bảo an toàn thực phẩm.",
+                "ăn nhiều thức ăn giàu chất đạm, ăn đúng giờ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_19",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở người bình thường, huyết áp tâm trương và huyết áp tâm thu lần lượt là",
+              "images": [],
+              "options": [
+                "120-140mmHg và 100-110mmHg.",
+                "70-80mmHg và 110-120mmHg.",
+                "110-120mmHg và 70-80mmHg.",
+                "100-110mmHg và 120-140mmHg."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_20",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Khi nói về tiêu hóa ở động vật, có bao nhiêu nhận định dưới đây là đúng? I. Tiêu hóa nội bào là hình thức tiêu hóa chính của nhóm động vật chưa có hệ tiêu hóa. II. Ở hình thức tiêu hóa nội bào, thức ăn được tiêu hóa hóa học trong không bào tiêu hóa nhờ hệ thống enzyme do lysosome cung cấp. III. Tiêu hóa ngoại bào là tiêu hóa thức ăn ở bên ngoài tế bào, thức ăn có thể được tiêu hóa hóa học hoặc tiêu hóa cơ học. IV. Tiêu hóa ngoại bào chỉ gặp ở những loài động vật có xương sống.",
+              "images": [],
+              "options": [
+                "4.",
+                "3.",
+                "2.",
+                "1."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_21",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Khi nói về hoạt động của hệ tuần hoàn ở thú, phát biểu nào sau đây sai?",
+              "images": [],
+              "options": [
+                "Khi tâm nhĩ co, máu được đẩy từ tâm nhĩ xuống tâm thất.",
+                "Loài có khối lượng cơ thể lớn có số nhịp tim/phút ít hơn loài có khối lượng cơ thể nhỏ.",
+                "Tim co dãn tự động theo chu kì là nhờ hệ dẫn truyền tim.",
+                "Khi tâm thất trái co, máu từ tâm thất trái được đẩy vào động mạch phổi."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_22",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở trùng giày, quá trình tiêu hóa nội bào được thực hiện nhờ enzyme có trong",
+              "images": [],
+              "options": [
+                "lysosome.",
+                "ribosome.",
+                "ti thể.",
+                "nhân tế bào."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_23",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở người, huyết áp giảm dần theo trình tự",
+              "images": [],
+              "options": [
+                "Động mạch → mao mạch → tĩnh mạch.",
+                "Động mạch → tĩnh mạch → mao mạch.",
+                "Tĩnh mạch → động mạch → mao mạch",
+                "Mao mạch → động mạch → tĩnh mạch."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_24",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Hệ tuần hoàn của nhóm loài nào sau đây không có chức năng vận chuyển khí?",
+              "images": [],
+              "options": [
+                "Chim.",
+                "Thú.",
+                "Côn trùng.",
+                "Bò sát."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_25",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở người, vận tốc máu giảm dần theo trình tự nào sau đây?",
+              "images": [],
+              "options": [
+                "Tĩnh mạch → Động mạch → Mao mạch.",
+                "Động mạch → Mao mạch → Tĩnh mạch.",
+                "Động mạch → Tĩnh mạch → Mao mạch.",
+                "Mao mạch → Động mạch → Tĩnh mạch."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_26",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở ngườı, mỗi đơn vị của thận được gọi là",
+              "images": [],
+              "options": [
+                "ống thận.",
+                "cầu thận.",
+                "neuron.",
+                "nephron."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_27",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Có bao nhiêu thành phần sau đây được xem là dị nguyên trong phản ứng dị ứng? I. Phấn hoa; II. Lông động vật; III. Hải sản; IV. Nộc độc.",
+              "images": [],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d7_mc_28",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Ở hệ tuần hoàn kín, máu chảy trong động mạch dưới áp lực",
+              "images": [],
+              "options": [
+                "cao.",
+                "trung bình.",
+                "bằng tĩnh mạch.",
+                "thấp."
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
