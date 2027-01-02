@@ -779,7 +779,7 @@
         {
           "id": "custom-biology-1798869303114",
           "title": "Ôn TN - ĐS - TLN đề 3",
-          "subtitle": "Sinh học 11 — Đề số 3 (Kết nối tri thức): Trắc nghiệm (21 câu)",
+          "subtitle": "Sinh học 11 — Đề số 3 (Kết nối tri thức): Trắc nghiệm (20 câu)",
           "isCustom": true,
           "mcQuestions": [
             {
@@ -789,10 +789,10 @@
               "question": "Thành phần của dịch mạch gỗ bao gồm chủ yếu:",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "nước và ion khoáng.",
+                "Xitokinin và Ancaloit.",
+                "các axit amin và vitamin.",
+                "các axit amin và hoocmon."
               ],
               "answer": 0
             },
@@ -803,24 +803,24 @@
               "question": "Nguồn cung cấp nitrogen cho đất lớn nhất từ đâu?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Các cơn giông có sấm và mưa.",
+                "Quá trình cố định nitrogen khí quyển.",
+                "Quá trình phân giải của vi sinh vật trong đất.",
+                "Nguồn phân bón dưới dạng nitrogen amoni và nitrate"
               ],
-              "answer": 0
+              "answer": 1
             },
             {
               "id": "d3_mc_3",
               "points": 0.25,
               "lessonCode": "Đề 3",
-              "question": "Dòng mạch gỗ được vận chuyển nhờ những động lực nào sau đây?",
+              "question": "Dòng mạch gỗ được vận chuyển nhờ những động lực nào sau đây? (1). Lực đẩy (áp suất rễ) và lực hút do thoát hơi nước ở lá. (2). Lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ. (3). Sự chênh lệch áp suất thẩm thấu giữa cơ quan nguồn (lá) và cơ quan chứa (quả, củ...) (4). Sự chênh lệch áp suất thẩm thấu giữa môi trường rễ và môi trường đất.",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "(1), (2).",
+                "(2), (4).",
+                "(1), (3)",
+                "(2); (3)"
               ],
               "answer": 0
             },
@@ -831,10 +831,10 @@
               "question": "Việc bón quá ít phân bón sẽ dẫn đến triệu chứng gì ở cây trồng?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Tăng năng suất cây trồng.",
+                "Cây còi cọc và chậm lớn.",
+                "Tăng sinh vật có lợi trong đất.",
+                "Ô nhiễm đất và nước ngầm."
               ],
               "answer": 1
             },
@@ -845,10 +845,10 @@
               "question": "Quang hợp là gì?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Quá trình diệp lục hấp thụ ánh sáng mặt trời để tổng hợp chất hữu cơ từ nước và CO2.",
+                "Tổng hợp chất hữu cơ phức tạp từ những chất vô cơ đơn giản, nhờ có ty thể hấp thụ năng lượng ánh sáng mặt trời.",
+                "Tổng hợp vô cơ đơn giản từ những chất hữu cơ phức tạp, nhờ có diệp lục hấp thụ năng lượng ánh sáng mặt trời.",
+                "Quá trình diệp lục hấp thụ ánh sáng mặt trời để tổng hợp chất hữu cơ phức tạp từ các chất hữu cơ đơn giản."
               ],
               "answer": 0
             },
@@ -859,12 +859,12 @@
               "question": "Các sắc tố quang hợp có nhiệm vụ:",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "chuyển hóa năng lượng ở dạng hoá năng thành quang năng",
+                "tổng hợp glucôzơ.",
+                "tiếp nhận và truyền năng lượng",
+                "hấp thụ năng lượng ánh sáng."
               ],
-              "answer": 0
+              "answer": 3
             },
             {
               "id": "d3_mc_7",
@@ -873,10 +873,10 @@
               "question": "Khi nói về vai trò của quang hợp phát biểu nào sau đây là đúng?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Quang hợp tổng hợp chất hữu cơ cung cấp cho toàn bộ sinh vật sống trên trái đất.",
+                "Quang hợp hấp thu oxygen và thải CO2 nhằm cân bằng lượng khí trong môi trường.",
+                "Biến đổi hợp chất hữu cơ thành nguồn năng lượng cung cấp cho mọi sinh vật trên trái đất.",
+                "Biến đổi hợp chất glucose thành năng lượng dưới dạng ATP cung cấp cho mọi sinh vật trên trái đất."
               ],
               "answer": 0
             },
@@ -887,10 +887,10 @@
               "question": "Xét về bản chất hóa học, hô hấp là quá trình:",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "oxygen hóa nguyên liệu hô hấp thành CO2, H2O và giải phóng năng lượng.",
+                "chuyển hóa, thu nhận O2 và thải CO2 xảy ra trong tế bào.",
+                "chuyển các nguyên tử hidro từ chất cho hidro sang chất nhận hidro.",
+                "thu nhận năng lượng của tế bào."
               ],
               "answer": 0
             },
@@ -901,10 +901,10 @@
               "question": "Trong quá trình hô hấp hiếu khí ở tế bào thực vật, diễn ra giai đoạn theo trình tự nào?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Đường phân → chu trình Krebs → chuỗi truyền electron hô hấp.",
+                "Đường phân → chuỗi truyền electron hô hấp → chu trình Krebs.",
+                "Chu trình Krebs → đường phân → chuỗi truyền electron hô hấp.",
+                "Chuỗi truyền electron hô hấp → đường phân → chu trình Krebs."
               ],
               "answer": 0
             },
@@ -915,10 +915,10 @@
               "question": "Khi nói đến quá trình hô hấp ở thực vật, phát biểu nào sau đây sai?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Năng lượng được tích luỹ trong ATP được dùng phân giải các chất hữu cơ tế bào.",
+                "Năng lượng sinh ra từ hô hấp được tích lũy trong ATP được sử dụng cho nhiều hoạt động sống.",
+                "Hô hấp tạo ra chất trung gian cung cấp cho các quá trình tổng hợp các chất hữu cơ khác trong cơ thể.",
+                "Năng lượng thải ra dạng nhiệt là cần thiết để duy trì nhiệt độ thuận lợi cho các hoạt động sống của cơ thể."
               ],
               "answer": 0
             },
@@ -926,15 +926,15 @@
               "id": "d3_mc_11",
               "points": 0.25,
               "lessonCode": "Đề 3",
-              "question": "Cho các quá trình sau: Đồng hoá các chất. 2. Lấy thức ăn. 3. Tiêu hoá thức ăn. 4. Hấp thu chất dinh dưỡng. 5 Phân giải các chất. Quá trình dinh dưỡng ở động vật gồm những giai đoạn nào?",
+              "question": "Cho các quá trình sau: 1. Đồng hoá các chất. 2. Lấy thức ăn. 3. Tiêu hoá thức ăn. 4. Hấp thu chất dinh dưỡng. 5. Phân giải các chất. Quá trình dinh dưỡng ở động vật gồm những giai đoạn nào?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "1, 2, 3, 4",
+                "2, 3, 4, 5",
+                "1, 3, 4, 5",
+                "2, 3, 4, 1"
               ],
-              "answer": 0
+              "answer": 3
             },
             {
               "id": "d3_mc_12",
@@ -943,12 +943,12 @@
               "question": "Động vật nào sau đây có hệ tuần hoàn hở?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Rắn hổ mang.",
+                "Châu chấu.",
+                "Cá chép.",
+                "Chim bồ câu."
               ],
-              "answer": 0
+              "answer": 1
             },
             {
               "id": "d3_mc_13",
@@ -957,12 +957,12 @@
               "question": "Nhận định nào sau đây đúng khi nói về hoạt động điều hòa tim mạch?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Adrenalin gây co mạch toàn thân do đó làm tăng huyết áp.",
+                "Adrenalin gây co mạch máu nội tạng, giãn mạch máu cơ xương.",
+                "Kích thích dây thần kinh phó giao cảm làm tim đập nhanh, mạnh.",
+                "Khi máu dồn nhiều về tâm nhĩ sẽ làm tim đập nhanh và mạnh lên."
               ],
-              "answer": 0
+              "answer": 3
             },
             {
               "id": "d3_mc_14",
@@ -971,12 +971,12 @@
               "question": "Ở lớp thú tim có mấy ngăn?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "1 ngăn.",
+                "2 ngăn.",
+                "3 ngăn.",
+                "4 ngăn."
               ],
-              "answer": 0
+              "answer": 3
             },
             {
               "id": "d3_mc_15",
@@ -985,10 +985,10 @@
               "question": "Trong chu kì hoạt động của tim người bình thường, khi tim co thì máu từ ngăn nào của tim được đẩy vào động mạch phổi?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Tâm thất phải.",
+                "Tâm nhĩ trái",
+                "Tâm thất trái",
+                "Tâm nhĩ phải."
               ],
               "answer": 0
             },
@@ -996,7 +996,7 @@
               "id": "d3_mc_16",
               "points": 0.25,
               "lessonCode": "Đề 3",
-              "question": "Dựa trên hình mô tả hệ tuần hòan và kiến thức đã học, có bao nhiêu nhận định đúng?",
+              "question": "Dựa trên hình mô tả hệ tuần hoàn và kiến thức đã học, có bao nhiêu nhận định đúng?\nI. Hình 1 là hệ tuần hoàn kín gồm: Tim, động mạch, tĩnh mạch\nII. Hình 1 là hệ tuần hoàn hở gồm: Tim, động mạch, tĩnh mạch\nIII. Hình 2 là hệ tuần hoàn hở gồm: Tim, động mạch, mao mạch, tĩnh mạch\nIV. Hình 2 là hệ tuần hoàn kín gồm: Tim, động mạch, mao mạch, tĩnh mạch",
               "images": [
                 "./images/Screenshot_2027-01-02-13-20-56-54_6431dcd7adc47d9b8b1ef172f656a796.jpg"
               ],
@@ -1006,21 +1006,21 @@
                 "3",
                 "4"
               ],
-              "answer": 0
+              "answer": 1
             },
             {
               "id": "d3_mc_17",
               "points": 0.25,
               "lessonCode": "Đề 3",
-              "question": "Khi được tiêm phòng vacxin thuỷ đậu, chúng ta sẽ không bị mắc căn bệnh này trong tươnglai. Đây là dạng miễn dịch nào?",
+              "question": "Khi được tiêm phòng vacxin thuỷ đậu, chúng ta sẽ không bị mắc căn bệnh này trong tương lai. Đây là dạng miễn dịch nào?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Miễn dịch tự nhiên.",
+                "Miễn dịch nhân tạo.",
+                "Miễn dịch tập nhiễm.",
+                "Miễn dịch bẩm sinh."
               ],
-              "answer": 0
+              "answer": 2
             },
             {
               "id": "d3_mc_18",
@@ -1029,12 +1029,12 @@
               "question": "Bài tiết có vai trò gì trong cơ thể?",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "Tạo ra chất dinh dưỡng cho cơ thể",
+                "Loại bỏ các chất độc hại ra khỏi cơ thể.",
+                "Tăng cường quá trình chuyển hoá.",
+                "Làm tăng cân bằng nội môi trong cơ thể."
               ],
-              "answer": 0
+              "answer": 1
             },
             {
               "id": "d3_mc_19",
@@ -1043,10 +1043,10 @@
               "question": "Cảm ứng ở thực vật là phản ứng.",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "vận động của các cơ quan thực vật đối với kích thích",
+                "sinh trưởng của các cơ quan thực vật đối với kích thích.",
+                "vươn tới của các cơ quan thực vật đối với kích thích.",
+                "tránh xa của các cơ quan thực vật đối với kích thích."
               ],
               "answer": 0
             },
@@ -1054,27 +1054,13 @@
               "id": "d3_mc_20",
               "points": 0.25,
               "lessonCode": "Đề 3",
-              "question": "Trình tự các giai đoạn của cảm ứng ở sinh vật là II. PHẦN TỰ LUẬN (3 điểm)",
+              "question": "Trình tự các giai đoạn của cảm ứng ở sinh vật là",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
-              ],
-              "answer": 0
-            },
-            {
-              "id": "d3_mc_21",
-              "points": 0.25,
-              "lessonCode": "Đề 3",
-              "question": "Tại sao tim vẫn có thể co bóp nhịp nhàng ngay cả khi tách rời khỏi cơ thể?",
-              "images": [],
-              "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "thu nhận kích thích → dẫn truyền kích thích → phân tích và tổng hợp → trả lời kích thích.",
+                "dẫn truyền kích thích → thu nhận kích thích → phân tích và tổng hợp → trả lời kích thích.",
+                "phân tích và tổng hợp → thu nhận kích thích → dẫn truyền kích thích → trả lời kích thích.",
+                "phân tích và tổng hợp → thu nhận kích thích → trả lời kích thích → dẫn truyền kích thích."
               ],
               "answer": 0
             }
@@ -3566,63 +3552,77 @@
           ],
           "mcQuestions": [
             {
-              "id": "exam-mc-custom-biology-1798870551678-d9_mc_4-qh1g",
-              "points": 0.25,
-              "lessonCode": "Đề 9",
-              "question": "Ý nào sau đây đúng khi nói về hoạt động của tim?",
+              "id": "exam-mc-custom-biology-1798870609110-d10_mc_12-x2eu",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Khác với mạch rây, mạch gỗ có cấu tạo",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "gồm các tế bào sống và các tế bào chết xen kẽ nhau",
+                "gồm các tế bào chết",
+                "gồm nhiều lớp tế bào có vách dày",
+                "gồm các tế bào sống nối thông với nhau"
               ],
               "answer": 0
             },
             {
-              "id": "exam-mc-custom-biology-1798870158989-d8_mc_6-zqsa",
+              "id": "exam-mc-custom-biology-1798869901163-d6_mc_24-x60p",
               "points": 0.25,
-              "lessonCode": "Đề 8",
-              "question": "Hệ tuần hoàn của động vật được cấu tạo từ những bộ phận nào?",
+              "lessonCode": "Đề 6",
+              "question": "Trong các nhận định dưới đây, có bao nhiêu nhận định đúng? I. Miễn dịch đặc hiệu còn được gọi là miễn dịch thu được. II. Các đáp ứng không đặc hiệu gồm: tế bào trình diện kháng nguyên và tế bào T độc. III. Hàng rào bảo vệ vật lý và hóa học gồm: da, niêm mạc, lông, chất nhầy... IV. Các tế bào tổng hợp peptid và protein có khả năng chống lại tác nhân gây bệnh.",
               "images": [],
               "options": [
-                "Hồng cầu, bạch cầu, tiểu cầu.",
-                "Tim, động mạch, tĩnh mạch, mao mạch.",
-                "Máu và dịch mô.",
-                "Tim, hệ mạch, dịch tuần hoàn."
-              ],
-              "answer": 3
-            },
-            {
-              "id": "exam-mc-custom-biology-1798870551678-d9_mc_8-hiip",
-              "points": 0.25,
-              "lessonCode": "Đề 9",
-              "question": "Động vật nào sau đây có hệ tuần hoàn hở?",
-              "images": [],
-              "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "1",
+                "2",
+                "3",
+                "4"
               ],
               "answer": 0
             },
             {
-              "id": "exam-mc-custom-biology-1798869189850-d2_mc_6-fwbl",
+              "id": "exam-mc-custom-biology-1798869901163-d6_mc_1-dris",
               "points": 0.25,
-              "lessonCode": "Đề 2",
-              "question": "Dòng mạch gỗ được vận chuyển nhờ những động lực nào sau đây? (1). Lực đẩy (áp suất rễ) và lực hút do thoát hơi nước ở lá. (2). Lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ. (3). Sự chênh lệch áp suất thẩm thấu giữa cơ quan nguồn (lá) và cơ quan chứa (quả, củ...). (4). Sự chênh lệch áp suất thẩm thấu giữa môi trường rễ và môi trường đất.",
+              "lessonCode": "Đề 6",
+              "question": "Có mấy dấu hiệu đặc trưng của quá trình trao đổi chất và chuyển hóa năng lương ở sinh vật?",
               "images": [],
               "options": [
-                "(1), (2).",
-                "(2), (4).",
-                "(1), (3).",
-                "(2); (3)."
+                "1.",
+                "2.",
+                "3.",
+                "4"
               ],
               "answer": 0
             },
             {
-              "id": "exam-mc-custom-biology-1798869303114-d3_mc_15-v176",
+              "id": "exam-mc-custom-biology-1798869925988-d7_mc_1-7tjm",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Sự trao đổi khí với môi trường xung quanh ở động vật đơn bào và động vật đa bào có tổ chức thấp được thực hiện như thế nào? I. Động vật đơn bào trao đổi khí qua màng tế bào, động vật đa bào có tổ chức thấp trao đổi khí qua bề mặt cơ thể. II. Cấu tạo cơ quan hô hấp đơn giản nên sự trao đổi khí diễn ra qua lỗ thở. III. Khí O2 khuếch tán vào và khí CO2 khuếch tán ra khỏi cơ thể do có sự chênh lệch về phân áp O2 và CO2 giữa trong và ngoài cơ thể. IV. Động vật đơn bào trao đổi khí qua không bào, động vật đa bào có tổ chức thấp trao đổi khí qua da.",
+              "images": [],
+              "options": [
+                "I và III.",
+                "II và III.",
+                "I và II.",
+                "II và IV."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "exam-mc-custom-biology-1798869925988-d7_mc_21-y956",
+              "points": 0.25,
+              "lessonCode": "Đề 7",
+              "question": "Khi nói về hoạt động của hệ tuần hoàn ở thú, phát biểu nào sau đây sai?",
+              "images": [],
+              "options": [
+                "Khi tâm nhĩ co, máu được đẩy từ tâm nhĩ xuống tâm thất.",
+                "Loài có khối lượng cơ thể lớn có số nhịp tim/phút ít hơn loài có khối lượng cơ thể nhỏ.",
+                "Tim co dãn tự động theo chu kì là nhờ hệ dẫn truyền tim.",
+                "Khi tâm thất trái co, máu từ tâm thất trái được đẩy vào động mạch phổi."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "exam-mc-custom-biology-1798869303114-d3_mc_15-ii17",
               "points": 0.25,
               "lessonCode": "Đề 3",
               "question": "Trong chu kì hoạt động của tim người bình thường, khi tim co thì máu từ ngăn nào của tim được đẩy vào động mạch phổi?",
@@ -3636,171 +3636,155 @@
               "answer": 0
             },
             {
-              "id": "exam-mc-custom-biology-1798869303114-d3_mc_3-wz7e",
-              "points": 0.25,
-              "lessonCode": "Đề 3",
-              "question": "Dòng mạch gỗ được vận chuyển nhờ những động lực nào sau đây?",
-              "images": [],
-              "options": [
-                "A",
-                "B",
-                "C",
-                "D"
-              ],
-              "answer": 0
-            },
-            {
-              "id": "exam-mc-custom-biology-1798869596786-d4_mc_1-1s63",
+              "id": "exam-mc-custom-biology-1798869596786-d4_mc_15-kp4d",
               "points": 0.25,
               "lessonCode": "Đề 4",
-              "question": "Động vật nào sau đây có hệ tuần hoàn hở?",
+              "question": "Khi nói về vai trò của quang hợp ở thực vật, có bao nhiêu phát biểu sau đây đúng? I. Cung cấp nguồn chất hữu cơ làm thức ăn cho sinh vật dị dưỡng. II. Cung cấp nguyên liệu cho công nghiệp, dược liệu cho y học. III. Cung cấp năng lượng duy trì hoạt động sống của sinh giới. IV. Góp phần điều hòa không khí.",
               "images": [],
               "options": [
-                "Rắn hổ mang.",
-                "Châu chấu.",
-                "Cá chép.",
-                "Chim bồ câu."
+                "2.",
+                "3.",
+                "4.",
+                "1."
               ],
               "answer": 0
             },
             {
-              "id": "exam-mc-custom-biology-1798869901163-d6_mc_27-k2km",
+              "id": "exam-mc-custom-biology-1798869189850-d2_mc_18-xkeb",
               "points": 0.25,
-              "lessonCode": "Đề 6",
-              "question": "Khi bị gai đâm, thụ thể đau ở tay chuyển thông tin đau về bộ phận:",
+              "lessonCode": "Đề 2",
+              "question": "Cơ quan nào sau đây có chức năng tiêu hoá một phần protein thành các peptide?",
               "images": [],
               "options": [
-                "tiếp nhận thông tin, thông tin từ đây truyền đến cơ xương, cơ xương co làm tay rụt lại.",
-                "xử lí thông tin, thông tin từ đây truyền đến cơ xương, cơ xương co làm tay rụt lại.",
-                "đáp ứng thông tin, thông tin từ đây truyền đến cơ xương, cơ xương co làm tay rụt lại.",
-                "tiếp nhận và đáp ứng, thông tin từ đây truyền đến cơ xương, cơ xương co làm tay rụt lại."
+                "Dạ dày.",
+                "Ruột non.",
+                "Khoang miệng.",
+                "Mật."
               ],
               "answer": 0
             },
             {
-              "id": "exam-mc-custom-biology-1798869876966-d5_mc_7-tyat",
+              "id": "exam-mc-custom-biology-1798869189850-d2_mc_2-6d74",
               "points": 0.25,
-              "lessonCode": "Đề 5",
-              "question": "Các loài động vật ở cạn, loài nào không có khí cặn trong phổi?",
+              "lessonCode": "Đề 2",
+              "question": "Khi nói về mối quan hệ giữa trao đổi chất và chuyển hoá năng lượng ở cấp tế bào, có các phát biểu sau (1) Dị hóa là quá trình phân giải các chất đồng thời giải phóng năng lượng cho mọi hoạt động sống của tế bào. (2) Trao đổi chất chỉ là mặt biểu hiện bên ngoài của quá trình chuyển hoá bên trong của tế bào. (3) Chuyển hoá nội bào bao gồm hai mặt của một quá trình thống nhất đó là đồng hoá và dị hoá. (4) Đồng hóa là quá trình tổng hợp các chất phức tạp từ các chất đơn giản, đồng thời tích luỹ năng lượng trong các sản phẩm tổng hợp. Tổ hợp phát biểu nào dưới đây là đúng?",
               "images": [],
               "options": [
-                "Chim bồ câu",
-                "Rùa",
-                "Người",
-                "Thỏ"
-              ],
-              "answer": 0
-            },
-            {
-              "id": "exam-mc-custom-biology-1798869925988-d7_mc_16-ldmb",
-              "points": 0.25,
-              "lessonCode": "Đề 7",
-              "question": "Nhóm động vật nào sau đây khi thở ra và hít vào đều có không khí giàu O2 đi qua phổi?",
-              "images": [],
-              "options": [
-                "Lưỡng cư.",
-                "Chim.",
-                "Thú.",
-                "Bò sát."
-              ],
-              "answer": 0
-            },
-            {
-              "id": "exam-mc-custom-biology-1798868331265-d1_mc_6-02yv",
-              "points": 0.25,
-              "lessonCode": "Đề 1",
-              "question": "Khi nồng độ auxin ở phía tối cao hơn phía sáng, thân cây sẽ:",
-              "images": [],
-              "options": [
-                "Uốn cong về phía tối.",
-                "Mọc thẳng đứng lên trên.",
-                "Ngừng sinh trưởng hoàn toàn.",
-                "Uốn cong về phía ánh sáng."
+                "(1), (2), (3).",
+                "(2), (3), (4).",
+                "(1), (2), (4).",
+                "(1), (3), (4)."
               ],
               "answer": 3
             },
             {
-              "id": "exam-mc-custom-biology-1798869303114-d3_mc_19-opdq",
+              "id": "exam-mc-custom-biology-1798868331265-d1_mc_9-rjk9",
               "points": 0.25,
-              "lessonCode": "Đề 3",
-              "question": "Cảm ứng ở thực vật là phản ứng.",
+              "lessonCode": "Đề 1",
+              "question": "Miễn dịch không đặc hiệu bao gồm những loại nào?\n(I). Da và niêm mạc.\n(II). Hệ thống nhung mao trong đường hô hấp.\n(III). Dịch axit của dạ dày\n(IV). Kháng thể.\n(V). Nước mắt, nước tiểu.",
               "images": [],
               "options": [
-                "A",
-                "B",
-                "C",
-                "D"
+                "I, II, III, V.",
+                "I, IV, V.",
+                "I, II, III, IV.",
+                "I, II, III, IV, V."
               ],
               "answer": 0
+            },
+            {
+              "id": "exam-mc-custom-biology-1798869876966-d5_mc_1-44hb",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Đưa các chất độc, các chất dư thừa, các sản phẩm thải sinh ra trong quá trình chuyển hóa ra khỏi cơ thể là vai trò của quá trình nào?",
+              "images": [],
+              "options": [
+                "Sinh trưởng, phát triển",
+                "Bài tiết",
+                "Sinh kháng thể",
+                "Hô hấp"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "exam-mc-custom-biology-1798869189850-d2_mc_25-eqgf",
+              "points": 0.25,
+              "lessonCode": "Đề 2",
+              "question": "Miễn dịch đặc hiệu thực chất là",
+              "images": [],
+              "options": [
+                "phản ứng viêm khi một vùng nào đó của cơ thể bị thương.",
+                "phản ứng giữa tế bào miễn dịch, kháng thể với kháng nguyên.",
+                "phản ứng giữa bạch cầu với kháng nguyên.",
+                "phản ứng sinh ra các protein ức chế sự sinh sản của mầm bệnh."
+              ],
+              "answer": 1
             }
           ],
           "tfGroups": [
             {
-              "id": "exam-tf-custom-biology-1798868331265-2-06uo",
+              "id": "exam-tf-custom-biology-1798869876966-2-536g",
               "pointsPerItem": 0.25,
-              "lessonCode": "Đề 1",
-              "context": "Khi nói đến tiêu hóa động vật, hãy cho biết nhận định sau đây đúng hay sai?",
-              "images": [
-                "./images/9 Đề thi Sinh Học 11 cuối học kì 1 (đã bỏ ma trận & đặc tả)-v2_20270102_7777149814516849188.jpg"
-              ],
-              "explanation": "a) Đúng. b) Đúng. c) Sai. d) Đúng.",
+              "lessonCode": "Đề 5",
+              "context": "Bạn Minh sau khi đi học về đã ăn 5 bát cơm cùng với thức ăn là rau, cá kho mặn; sau đó bạn ấy ăn tráng miệng bằng trái cây chấm nhiều muối (vì Minh thích ăn mặn). Theo lý thuyết về quá trình cân bằng nội môi thì nội dung nào đúng, nội dung nào sai với bạn Minh tại thời điểm đó?",
+              "images": [],
+              "explanation": "",
               "items": [
                 {
                   "key": "2a",
                   "label": "a",
-                  "text": "[4] ruột già, là nơi diễn ra quá trình tái hấp thụ nước, hình thành phân và thải ra ngoài",
-                  "answer": true
+                  "text": "Gan tham gia điều hòa nồng độ glucose trong máu.",
+                  "answer": false
                 },
                 {
                   "key": "2b",
                   "label": "b",
-                  "text": "[3] ruột non, là nơi diễn ra hầu hết quá trình biến đổi hóa học để tạo ra các chất đơn giản hấp thu được vào máu",
-                  "answer": true
+                  "text": "Tế bào tuyến tụy tiết glucagon để điều hòa làm giảm lượng đường glucose trong máu.",
+                  "answer": false
                 },
                 {
                   "key": "2c",
                   "label": "c",
-                  "text": "[1] miệng, là nơi diễn ra tiêu hóa cơ học và tiêu hóa hóa học chủ yếu là tiêu hóa protein nhờ enzyme lipase.",
+                  "text": "Nồng độ Na+ trong máu tăng nên thận tăng cường thải muối dư qua nước tiểu, lượng nước tiểu ít.",
                   "answer": false
                 },
                 {
                   "key": "2d",
                   "label": "d",
-                  "text": "[2] dạ dày, là nơi diễn ra tiêu hóa cơ học (co bóp) lẫn tiêu hóa hóa học nhờ HCl và pepsin để biến đổi protein thành peptide.",
-                  "answer": true
+                  "text": "Nghe lời khuyên và để bảo vệ sức khỏe, bạn Minh đã xây dựng khẩu phần ăn hợp lý cho mình, giảm ăn mặn, tăng cường uống đủ nước mỗi ngày.",
+                  "answer": false
                 }
               ]
             },
             {
-              "id": "exam-tf-custom-biology-1798869876966-4-i3jb",
+              "id": "exam-tf-custom-biology-1798869876966-3-5dpw",
               "pointsPerItem": 0.25,
               "lessonCode": "Đề 5",
-              "context": "Ở người, khi nói về hoạt động của tim và hệ mạch, các phát biểu sau đúng hay sai?",
+              "context": "Khi nói về đáp ứng miễn dịch đặc hiệu ở người, các nhận định sau đúng hay sai?",
               "images": [],
               "explanation": "",
               "items": [
                 {
-                  "key": "4a",
+                  "key": "3a",
                   "label": "a",
-                  "text": "Người có hai vòng tuần hoàn, tim có 4 ngăn với hai tâm nhĩ và hai tâm thất.",
+                  "text": "Da, niêm mạc, lông, chất nhầy; dịch của cơ thể như nước mắt, nước tiểu là thành phần của hệ miễn dịch đặc hiệu.",
                   "answer": false
                 },
                 {
-                  "key": "4b",
+                  "key": "3b",
                   "label": "b",
-                  "text": "Khi tâm thất co, máu đổ vào hệ thống động mạch hoàn toàn là máu giàu oxygen.",
+                  "text": "Khi tiêm vaccine là đưa kháng nguyên vào cơ thể để gây đáp ứng miễn dịch đặc hiệu.",
                   "answer": false
                 },
                 {
-                  "key": "4c",
+                  "key": "3c",
                   "label": "c",
-                  "text": "Người bình thường thì huyết áp và vận tốc máu tại mao mạch có giá trị thấp nhất.",
+                  "text": "Khi kháng nguyên vào cơ thể đã kích thích tế bào T hỗ trợ, tế bào T hỗ trợ hoạt hóa tế bào T độc sinh ra tương bào để sinh kháng thể đáp ứng miễn dịch tế bào.",
                   "answer": false
                 },
                 {
-                  "key": "4d",
+                  "key": "3d",
                   "label": "d",
-                  "text": "Khi van hai lá, ba lá bị hở sẽ làm cho một phần máu chảy ngược chiều từ tâm thất lên tâm nhĩ gây ra bệnh tim mạch.",
+                  "text": "Chỉ cần tiếp xúc với kháng nguyên một lần là đã tạo được trí nhớ miễn dịch.",
                   "answer": false
                 }
               ]
@@ -3808,7 +3792,15 @@
           ],
           "shortAnswers": [
             {
-              "id": "exam-sa-custom-biology-1798869876966-d5_s_1-9gug",
+              "id": "exam-sa-custom-biology-1798869876966-d5_s_2-c9zp",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Trong các loài sau: tôm, kỳ nhông, cá voi, cào cào, ngựa, thỏ. Có bao nhiêu loài thực hiện trao đổi khí bằng phổi?",
+              "images": [],
+              "answer": ""
+            },
+            {
+              "id": "exam-sa-custom-biology-1798869876966-d5_s_1-o21o",
               "points": 0.25,
               "lessonCode": "Đề 5",
               "question": "Nội dung nào không phải là chức năng cân bằng nội môi của thận? Hãy ghi số tương ứng thể hiện nội dung trả lời.\n1. Tăng tiết ADH để tăng tái hấp thu nước từ ống thận về máu.\n2. Tăng tái hấp thu Na+ về máu để cân bằng áp suất thẩm thấu.\n3. Tăng chuyển hóa glucose sang glycogen để cân bằng áp suất thẩm thấu.\n4. Tăng tái hấp thu HCO3- từ dịch lọc về máu để cân bằng pH.",
@@ -3816,47 +3808,7 @@
               "answer": ""
             },
             {
-              "id": "exam-sa-custom-biology-1798869876966-d5_s_5-jh1i",
-              "points": 0.25,
-              "lessonCode": "Đề 5",
-              "question": "Trong các biện pháp sau, người bị cao huyết áp nên thực hiện bao nhiêu biện pháp để hạn chế hậu quả?\n1. Ăn các loại thức ăn có nhiều chất béo, bột đường, protein.\n2. Tập thể dục thường xuyên và điều độ.\t\t3. Hạn chế thức ăn có nồng độ muối cao.\n4. Sử dụng dầu thực vật hoặc dầu cá, hạn chế ăn mỡ động vật.",
-              "images": [],
-              "answer": ""
-            },
-            {
-              "id": "exam-sa-custom-biology-1798868331265-d1_2-bpf8",
-              "points": 0.25,
-              "lessonCode": "Đề 1",
-              "question": "Khi nói về đặc điểm của miễn dịch không đặc hiệu, trong số các phát biểu dưới đây, có mấy phát biểu đúng?\n(1) Yếu tố có sẵn, mang tính bẩm sinh, được di truyền.\n(2) Không có tính đặc hiệu với từng tác nhân gây bệnh.\n(3) Chỉ được kích hoạt khi tiếp xúc trước với kháng nguyên.\n(4) Phạm vi bảo vệ rộng, tốc độ đáp ứng nhanh, hiệu quả còn hạn chế.",
-              "images": [],
-              "answer": "3"
-            },
-            {
-              "id": "exam-sa-custom-biology-1798868331265-d1_1-odr8",
-              "points": 0.25,
-              "lessonCode": "Đề 1",
-              "question": "Cho các đáp ứng: sốt, viêm, dị ứng, thực bào và tiết interferon. Có bao nhiêu đáp ứng là đáp ứng của miễn dịch không đặc hiệu?",
-              "images": [],
-              "answer": "4"
-            },
-            {
-              "id": "exam-sa-custom-biology-1798868331265-d1_4-e47c",
-              "points": 0.25,
-              "lessonCode": "Đề 1",
-              "question": "Một vận động viên bơi lội chuyên nghiệp có chu kỳ tim là 1,2 giây. Vậy nhịp tim lúc nghỉ ngơi của vận động viên này là bao nhiêu?",
-              "images": [],
-              "answer": "50"
-            },
-            {
-              "id": "exam-sa-custom-biology-1798869876966-d5_s_4-0htp",
-              "points": 0.25,
-              "lessonCode": "Đề 5",
-              "question": "Xét các trường hợp sau đây:\n1. Một em bé mới sinh được tiêm vaccine viêm gan B trong vòng 24 giờ sau khi sinh.\n2. Một người bị chó cắn và có nguy cơ nhiễm virus dại. Sau khi bị cắn, người đó sẽ được tiêm globulin miễn dịch dại (RIG) ngay lập tức.\n3. Một người được tiêm vaccine ngừa cúm hàng năm để bảo vệ khỏi các chủng virus cúm mới.\n4. Một nhân viên y tế được tiêm vaccine ngừa bệnh lao (BCG) trước khi bắt đầu làm việc ở bệnh viện.\nCó bao nhiêu trường hợp thể hiện việc chủ động tạo kháng thể chống lại mầm bệnh?",
-              "images": [],
-              "answer": ""
-            },
-            {
-              "id": "exam-sa-custom-biology-1798869876966-d5_s_3-4bon",
+              "id": "exam-sa-custom-biology-1798869876966-d5_s_3-5aiv",
               "points": 0.25,
               "lessonCode": "Đề 5",
               "question": "Trong các ứng dụng sau:\n1. Uốn cây Bonsai\t\t\t2. Trồng cây thủy canh\n3. Trồng cây xen canh\t\t4. Trồng cây gần bờ \t\t5. Trồng cây luân canh\nCó bao nhiêu ứng dụng của tính hướng nước?",
@@ -3864,12 +3816,44 @@
               "answer": ""
             },
             {
-              "id": "exam-sa-custom-biology-1798868331265-d1_3-y9tt",
+              "id": "exam-sa-custom-biology-1798869876966-d5_s_5-8nst",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Trong các biện pháp sau, người bị cao huyết áp nên thực hiện bao nhiêu biện pháp để hạn chế hậu quả?\n1. Ăn các loại thức ăn có nhiều chất béo, bột đường, protein.\n2. Tập thể dục thường xuyên và điều độ.\t\t3. Hạn chế thức ăn có nồng độ muối cao.\n4. Sử dụng dầu thực vật hoặc dầu cá, hạn chế ăn mỡ động vật.",
+              "images": [],
+              "answer": ""
+            },
+            {
+              "id": "exam-sa-custom-biology-1798868331265-d1_2-aent",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Khi nói về đặc điểm của miễn dịch không đặc hiệu, trong số các phát biểu dưới đây, có mấy phát biểu đúng?\n(1) Yếu tố có sẵn, mang tính bẩm sinh, được di truyền.\n(2) Không có tính đặc hiệu với từng tác nhân gây bệnh.\n(3) Chỉ được kích hoạt khi tiếp xúc trước với kháng nguyên.\n(4) Phạm vi bảo vệ rộng, tốc độ đáp ứng nhanh, hiệu quả còn hạn chế.",
+              "images": [],
+              "answer": "3"
+            },
+            {
+              "id": "exam-sa-custom-biology-1798868331265-d1_3-huji",
               "points": 0.25,
               "lessonCode": "Đề 1",
               "question": "Bạn An khi thực hiện thí nghiệm đo huyết áp và nhịp tim ở các thời điểm khác nhau thì cho kết quả như sau:\nBảng 1. Kết quả đo chỉ số huyết áp và nhịp tim\n- Trước khi chạy nhanh tại chỗ: Nhịp tim 75 nhịp/phút | Huyết áp tối đa 118 mmHg | Huyết áp tối thiểu 78 mmHg\n- Ngay sau khi chạy nhanh: Nhịp tim 90 nhịp/phút | Huyết áp tối đa 125 mmHg | Huyết áp tối thiểu 83 mmHg\n- Sau khi nghỉ chạy 5 phút: Nhịp tim 80 nhịp/phút | Huyết áp tối đa 119 mmHg | Huyết áp tối thiểu 79 mmHg\nTừ kết quả đo chỉ số huyết áp và nhịp tim ở trên, bạn An rút ra được các nhận xét như sau:\n(1) Huyết áp tâm trương ở trạng thái bình thường là 78 mmHg\n(2) Ngay sau khi chạy nhanh, nhịp tim và huyết áp đều tăng cao.\n(3) Sau khi nghỉ 5 phút, huyết áp tâm thu về 125 mmHg.\n(4) Khi chạy nhanh, tim phải đập chậm hơn để đáp ứng nhu cầu năng lượng cho các tế bào.\nTrong số các nhận xét trên, có bao nhiêu nhận xét của bạn An đúng?",
               "images": [],
               "answer": "2"
+            },
+            {
+              "id": "exam-sa-custom-biology-1798869876966-d5_s_4-5jbz",
+              "points": 0.25,
+              "lessonCode": "Đề 5",
+              "question": "Xét các trường hợp sau đây:\n1. Một em bé mới sinh được tiêm vaccine viêm gan B trong vòng 24 giờ sau khi sinh.\n2. Một người bị chó cắn và có nguy cơ nhiễm virus dại. Sau khi bị cắn, người đó sẽ được tiêm globulin miễn dịch dại (RIG) ngay lập tức.\n3. Một người được tiêm vaccine ngừa cúm hàng năm để bảo vệ khỏi các chủng virus cúm mới.\n4. Một nhân viên y tế được tiêm vaccine ngừa bệnh lao (BCG) trước khi bắt đầu làm việc ở bệnh viện.\nCó bao nhiêu trường hợp thể hiện việc chủ động tạo kháng thể chống lại mầm bệnh?",
+              "images": [],
+              "answer": ""
+            },
+            {
+              "id": "exam-sa-custom-biology-1798868331265-d1_4-a4gd",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Một vận động viên bơi lội chuyên nghiệp có chu kỳ tim là 1,2 giây. Vậy nhịp tim lúc nghỉ ngơi của vận động viên này là bao nhiêu?",
+              "images": [],
+              "answer": "50"
             }
           ],
           "essays": []
