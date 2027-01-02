@@ -1264,9 +1264,7 @@
               "points": 0.25,
               "lessonCode": "Đề 4",
               "question": "Khi được tiêm phòng vacxin thuỷ đậu, chúng ta sẽ không bị mắc căn bệnh này trong tương lai. Đây là dạng miễn dịch nào?",
-              "images": [
-                "./images/"
-              ],
+              "images": [],
               "options": [
                 "Miễn dịch tự nhiên.",
                 "Miễn dịch nhân tạo.",
