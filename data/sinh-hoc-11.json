@@ -1364,7 +1364,9 @@
               "points": 0.25,
               "lessonCode": "Đề 4",
               "question": "Nghiên cứu vai trò của các nguyên tố dinh dưỡng khoáng đối với sự sinh trưởng của một loài thực vật thân thảo trên cạn. Sau 20 ngày theo dõi thí nghiệm, người ta thu được số liệu trong bảng sau: Sự hấp thụ các ion nào sau đây bị ảnh hưởng mạnh khi lượng ATP do tế bào lông hút tạo ra giảm dưới tác động điều kiện môi trường?",
-              "images": [],
+              "images": [
+                "./images/Screenshot_2027-01-02-12-56-55-25_6431dcd7adc47d9b8b1ef172f656a796.jpg"
+              ],
               "options": [
                 "Ion Mg2+ và NO3-.",
                 "Ion Fe3+ và Mg2+.",
