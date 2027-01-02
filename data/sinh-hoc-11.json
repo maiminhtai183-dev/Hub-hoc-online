@@ -775,6 +775,313 @@
           "tfGroups": [],
           "shortAnswers": [],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798869303114",
+          "title": "Ôn TN - ĐS - TLN đề 3",
+          "subtitle": "Sinh học 11 — Đề số 3 (Kết nối tri thức): Trắc nghiệm (21 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d3_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Thành phần của dịch mạch gỗ bao gồm chủ yếu:",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Nguồn cung cấp nitrogen cho đất lớn nhất từ đâu?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Dòng mạch gỗ được vận chuyển nhờ những động lực nào sau đây?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Việc bón quá ít phân bón sẽ dẫn đến triệu chứng gì ở cây trồng?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d3_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Quang hợp là gì?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Các sắc tố quang hợp có nhiệm vụ:",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Khi nói về vai trò của quang hợp phát biểu nào sau đây là đúng?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Xét về bản chất hóa học, hô hấp là quá trình:",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Trong quá trình hô hấp hiếu khí ở tế bào thực vật, diễn ra giai đoạn theo trình tự nào?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Khi nói đến quá trình hô hấp ở thực vật, phát biểu nào sau đây sai?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Cho các quá trình sau: Đồng hoá các chất. 2. Lấy thức ăn. 3. Tiêu hoá thức ăn. 4. Hấp thu chất dinh dưỡng. 5 Phân giải các chất. Quá trình dinh dưỡng ở động vật gồm những giai đoạn nào?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Động vật nào sau đây có hệ tuần hoàn hở?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_13",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Nhận định nào sau đây đúng khi nói về hoạt động điều hòa tim mạch?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_14",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Ở lớp thú tim có mấy ngăn?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_15",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Trong chu kì hoạt động của tim người bình thường, khi tim co thì máu từ ngăn nào của tim được đẩy vào động mạch phổi?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_16",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Dựa trên hình mô tả hệ tuần hòan và kiến thức đã học, có bao nhiêu nhận định đúng? I. Hình 1 là hệ tuần hòa kín gồm : Tim, động mạch,tĩnh mạch\nII. Hình 1 là hệ tuần hòa hở gồm : Tim, động mạch,tĩnh mạch\nIII. Hình 2 là hệ tuần hòan hở gồm : Tim, động mạch,mao mạch,tĩnh mạch\nIV. Hình 2 là hệ tuần hòan kín gồm : Tim, động mạch,mao mạch,tĩnh mạch",
+              "images": [
+                "./images/9 Đề thi Sinh Học 11 cuối học kì 1 (đã bỏ ma trận & đặc tả)-v2_20270102_236053545535256819.jpg"
+              ],
+              "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_17",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Khi được tiêm phòng vacxin thuỷ đậu, chúng ta sẽ không bị mắc căn bệnh này trong tươnglai. Đây là dạng miễn dịch nào?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_18",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Bài tiết có vai trò gì trong cơ thể?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_19",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Cảm ứng ở thực vật là phản ứng.",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_20",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Trình tự các giai đoạn của cảm ứng ở sinh vật là II. PHẦN TỰ LUẬN (3 điểm)",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d3_mc_21",
+              "points": 0.25,
+              "lessonCode": "Đề 3",
+              "question": "Tại sao tim vẫn có thể co bóp nhịp nhàng ngay cả khi tách rời khỏi cơ thể?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
