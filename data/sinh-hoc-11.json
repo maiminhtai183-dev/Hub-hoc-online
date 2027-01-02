@@ -3,13 +3,23 @@
     "biology": {
       "modules": [
         {
-          "id": "custom-biology-1798206742212",
-          "title": "Test file ảnh",
-          "subtitle": "Test file ảnh (Vật lí 11)",
+          "id": "exam-biology-1798644751872",
+          "title": "test ktra",
+          "subtitle": "Kiểm tra (TN:1 ĐS:0 TLN:1 TL:0) • Lấy 1/1 TN, 0/0 nhóm ĐS (0 ý), 1/1 TLN, 0/0 TL",
           "isCustom": true,
+          "isExam": true,
+          "matrixCounts": {
+            "mc": 1,
+            "tf": 0,
+            "sa": 1,
+            "essay": 0
+          },
+          "sourceModuleIds": [
+            "custom-biology-1798206742212"
+          ],
           "mcQuestions": [
             {
-              "id": "test_img_2",
+              "id": "exam-mc-custom-biology-1798206742212-test_img_2-q0wv",
               "points": 1,
               "lessonCode": "Test",
               "question": "Bối cảnh xung quanh nhân vật trong ảnh là gì?",
@@ -28,7 +38,7 @@
           "tfGroups": [],
           "shortAnswers": [
             {
-              "id": "test_img_1",
+              "id": "exam-sa-custom-biology-1798206742212-test_img_1-nso5",
               "points": 5,
               "lessonCode": "Test",
               "question": "Quan sát hình ảnh nhân vật màu xanh nằm trên bãi cỏ và cho biết hình ảnh có dạng hình gì?",
@@ -43,7 +53,8 @@
       ],
       "hiddenModuleIds": [
         "exam-biology-1798644366265",
-        "exam-biology-1798644751872"
+        "exam-biology-1798644751872",
+        "custom-biology-1798206742212"
       ],
       "editedModules": {}
     }
