@@ -3244,6 +3244,301 @@
           "tfGroups": [],
           "shortAnswers": [],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798870609110",
+          "title": "Ôn TN - ĐS - TLM đề 10",
+          "subtitle": "Sinh học 11 — Đề số 10 (Kết nối tri thức): Trắc nghiệm (20 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d10_mc_1",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Khả năng co giãn tự động theo chu kì của tim là do thành phần nào sau đây?",
+              "images": [],
+              "options": [
+                "Do tim.",
+                "Do hệ dẫn truyền tim.",
+                "Do mạch máu.",
+                "Do huyết áp."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_2",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Khi nói về vai trò của quang hợp phát biểu nào sau đây là đúng?",
+              "images": [],
+              "options": [
+                "Biến đổi hợp chất glucose thành năng lượng dưới dạng ATP cung cấp cho mọi sinh vật trên trái đất.",
+                "Quang hợp hấp thu oxygen và thải CO2  nhằm cân bằng lượng khí trong môi trường.",
+                "Quang hợp tổng hợp chất hữu cơ cung cấp cho toàn bộ sinh vật sống trên trái đất.",
+                "Biến đổi hợp chất hữu cơ thành nguồn năng lượng cung cấp cho mọi sinh vật trên trái đất."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_3",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Phát biểu nào sau đây đúng về cảm ứng ở sinh vật?",
+              "images": [],
+              "options": [
+                "Cảm ứng là sự tiếp nhận và phản ứng của sinh vật đối với những thay đổi của môi trường.",
+                "Đảm bảo trước điều kiện với môi trường sống.",
+                "Cảm ứng là phản ứng của sinh vật đối với những thay đổi của môi trường.",
+                "Cảm ứng là sự tiếp nhận kích thích của sinh vật đối với những thay đổi của môi trường."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_4",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Dựa trên hình mô tả hệ tuần hòan và kiến thức đã học, có bao nhiêu nhận định đúng? ",
+              "images": [
+                "./images/Screenshot_2027-01-02-13-12-14-43_6431dcd7adc47d9b8b1ef172f656a796.jpg"
+              ],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_5",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Dựa vào hình cấu tạo tim của người. Có bao nhiêu phát biểu sau đây đúng? I. Thành cơ tim của tâm thất trái dày nhất. II. Khi van ba lá mở, máu chảy từ tâm nhĩ trái xuống tâm thất trái. III. Khi van ba lá mở, máu chảy từ tâm nhĩ phải xuống tâm thất phải. IV. Van động mạch phổi cho phép máu từ tâm thất phải vào động mạch phổi.",
+              "images": [
+                "./images/"
+              ],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_6",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Bài tiết có vai trò gì trong cơ thể?",
+              "images": [],
+              "options": [
+                "Tạo ra chất dinh dưỡng cho cơ thể",
+                "Tăng cường quá trình chuyển hoá",
+                "Loại bỏ các chất độc hại ra khỏi cơ thể",
+                "Làm tăng cân bằng nội môi trong cơ thể"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_7",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Bộ phận nào sau đây sai về một trong số các bộ phận thực hiện cảm ứng ở sinh vật?",
+              "images": [],
+              "options": [
+                "Bộ phận tiếp nhận kích thích.",
+                "Bộ phận dẫn truyền thông tin.",
+                "Bộ phận xử lí thông tin",
+                "Bộ phận ức chế trả lời."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_8",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Thứ tự các giai đoạn của quá trình chuyển hóa năng lượng trong sinh giới là:",
+              "images": [],
+              "options": [
+                "Tổng hợp  →  Phân giải  →  Huy động năng lượng.",
+                "Huy động năng lượng  →  Phân giải  →  Tổng hợp.",
+                "Phân giải  →  Tổng hợp  →  Huy động năng lượng.",
+                "Tổng hợp  →  Huy động năng lượng →  Phân giải ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_9",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Con đường nào sau đây không cung cấp nitrogen cho đất?",
+              "images": [],
+              "options": [
+                "Bón phân đạm hoá học.",
+                "Cố định nitrogen nhờ vi sinh vật.",
+                "Phân giải xác hữu cơ nhờ vi sinh vật.",
+                "Chuyển hoá nitrate thành nitrogen tự do."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_10",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Quá trình hô hấp ở thực vật có ý nghĩa gì?",
+              "images": [],
+              "options": [
+                "Tạo năng lượng cung cấp cho các hoạt động sống của tế bào và cơ thể.",
+                "Làm sạch không khí.",
+                "Chuyển hóa carbohydrate thành CO2 và H2O.",
+                "Đảm bảo cân bằng O2 và CO2 trong khí quyển."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_11",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Hệ tuần hoàn của động vật được cấu tạo từ những bộ phận nào?",
+              "images": [],
+              "options": [
+                "Hồng cầu, bạch cầu, tiểu cầu.",
+                "Tim, động mạch, tĩnh mạch, mao mạch.",
+                "Máu và dịch mô.",
+                "Tim, hệ mạch, dịch tuần hoàn."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_12",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Khác với mạch rây, mạch gỗ có cấu tạo",
+              "images": [],
+              "options": [
+                "gồm các tế bào sống và các tế bào chết xen kẽ nhau",
+                "gồm các tế bào chết",
+                "gồm nhiều lớp tế bào có vách dày",
+                "gồm các tế bào sống nối thông với nhau"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_13",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Trao đổi nước ở thực vật bao gồm quá trình",
+              "images": [],
+              "options": [
+                "vận chuyển và dự trữ nước.",
+                "vận chuyển và thoát hơi nước.",
+                "hút, vận chuyển và thoát hơi nước.",
+                "hấp thụ và sử dụng nước."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_14",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Quang hợp là gì?",
+              "images": [],
+              "options": [
+                "Quá trình diệp lục hấp thụ ánh sáng mặt trời để tổng hợp chất hữu cơ từ nước và CO2.",
+                "Tổng hợp chất hữu cơ phức tạp từ những chất hữu cơ đơn giản, nhờ có diệp lục hấp thụ năng lượng ánh sáng mặt trời.",
+                "Quá trình diệp lục hấp thụ ánh sáng mặt trời để tổng hợp chất hữu cơ phức tạp từ các chất hữu cơ đơn giản.",
+                "Tổng hợp chất hữu cơ phức tạp từ những chất vô cơ đơn giản, nhờ có ty thể hấp thụ năng lượng ánh sáng mặt trời."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_15",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Điều nào không phải là hậu quả của việc bón phân cho cây quá nhiều?",
+              "images": [],
+              "options": [
+                "Giảm năng suất và chất lượng nông sản.",
+                "Gây ô nhiễm môi trường và làm xấu tính chất lí hoá của đất.",
+                "Cây phát triển không cân đối, chưa kịp lớn đã ra hoa.",
+                "Cây ra cành lá sum suê, xanh tốt nhưng chậm ra hoa."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_16",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Loại miễn dịch sinh ra đã có gọi là gì?",
+              "images": [],
+              "options": [
+                "Miễn dịch thể dịch.",
+                "Miễn dịch tế bào.",
+                "Miễn dịch đặc hiệu.",
+                "Miễn dịch không đặc hiệu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_17",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Quá trình tiêu hoá thức ăn diễn ra bên trong tế bào gọi là",
+              "images": [],
+              "options": [
+                "tiêu hoá dạng ống.",
+                "tiêu hoá nội bào.",
+                "tiêu hoá dạng túi",
+                "tiêu hoá ngoại bào."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_18",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Phương trình tổng quát của quá trình quang hợp là",
+              "images": [],
+              "options": [
+                "C6H12O6 \t+ \t6O2      →\t6 CO2\t+  \t6 H2O",
+                "C6H12O6  \t→ \t     \t2C3H6O3",
+                "C6H12O6 \t →\t\t2 CO2\t\t+  \t2C2H5OH",
+                "6 CO2\t+  \t6 H2O\t  →\t C6H12O6 \t+ \t6O2"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_19",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Ở người, mỗi chu kỳ hoạt động của tim bao gồm các giai đoạn nào?",
+              "images": [],
+              "options": [
+                "Tâm nhĩ co 0,1 giây, tâm thất co 0,3 giây, thời gian dãn chung là 0,4 giây.",
+                "Tâm nhĩ co 0,2 giây, tâm thất co 0,3 giây, thời gian dãn chung là 0,5 giây.",
+                "Tâm nhĩ co 0,2 giây, tâm thất co 0,4 giây, thời gian dãn chung là 0,6 giây.",
+                "Tâm nhĩ co 0,1 giây, tâm thất co 0,2 giây, thời gian dãn chung là 0,6 giây."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d10_mc_20",
+              "points": 0.35,
+              "lessonCode": "Đề 10",
+              "question": "Xét về bản chất hóa học, hô hấp là quá trình",
+              "images": [],
+              "options": [
+                "thu nhận năng lượng của tế bào.",
+                "oxygen hóa nguyên liệu hô hấp thành CO2, H2O và giải phóng năng lượng.",
+                "chuyển hóa, thu nhận O2 và thải CO2 xảy ra trong tế bào.",
+                "chuyển các nguyên tử hidro từ chất cho hidro sang chất nhận hidro."
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
