@@ -49,6 +49,327 @@
             }
           ],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798868331265",
+          "title": "Ôn TN - ĐS - TLN đề 1",
+          "subtitle": "Sinh học 11 — Đề số 1 (Kết nối tri thức): Trắc nghiệm (12 câu) + Đúng/Sai (3 nhóm) + Trả lời ngắn (4 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d1_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Khi nói đến hệ tuần hoàn kín phát biểu nào sau đây đúng?",
+              "images": [],
+              "options": [
+                "Máu ở động vật này vận chuyển trong một hệ thống hở gồm tim và hệ mạch.",
+                "Các mạch xuất phát từ tim (động mạch) được nối với các mạch đưa máu trở về tim (tĩnh mạch) bằng các mao mạch.",
+                "Máu chảy trong động mạch dưới áp lực thấp, tốc độ máu chảy chậm.",
+                "Máu trao đổi chất trực tiếp với các tế bào tại khoang cơ thể."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d1_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Hệ dẫn truyền tim hoạt động theo trật tự:",
+              "images": [],
+              "options": [
+                "Nút nhĩ thất → nút xoang nhĩ → bó His → mạng Purkinje.",
+                "Nút xoang nhĩ → nút nhĩ thất → bó His → mạng Purkinje.",
+                "Nút xoang nhĩ → bó His → nút nhĩ thất → mạng Purkinje.",
+                "Nút xoang nhĩ → nút nhĩ thất → mạng Purkinje → bó His."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d1_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Bộ phận tiếp nhận kích thích trong cơ chế duy trì cân bằng nội môi là:",
+              "images": [],
+              "options": [
+                "Thụ thể hoặc cơ quan thụ cảm.",
+                "Các cơ quan như thận, gan, phổi, tim, mạch máu…",
+                "Trung ương thần kinh hoặc tuyến nội tiết.",
+                "Cơ quan sinh sản"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d1_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Quan sát hình say đây và cho biết đây là ứng dụng của kiểu hướng động nào ở thực vật?",
+              "images": [
+                "./images/9 Đề thi Sinh Học 11 cuối học kì 1 (đã bỏ ma trận & đặc tả)-v2_20270102_1330694826269035401.jpg"
+              ],
+              "options": [
+                "Tính hướng sáng",
+                "Tính hướng trọng lực",
+                "Tính hướng tiếp xúc",
+                "Tính hướng hóa"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d1_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Hình biểu thị chu kì hoạt động của tim người trưởng thành và bình thường. Có bao nhiêu phát biểu sau đây đúng?\n(I). Mỗi chu kì tim là 0,8 giây.\n(II). Tâm thất có thời gian nghỉ lâu hơn tâm nhĩ.\n(III). Tổng thời gian cả tâm nhĩ và tâm thất làm việc là 0,4 giây.\n(IV). Cả hai tâm nhĩ và thất có thời gian nghỉ đồng thời là 0,5 giây.",
+              "images": [
+                "./images/9 Đề thi Sinh Học 11 cuối học kì 1 (đã bỏ ma trận & đặc tả)-v2_20270102_6478937015254020474.jpeg"
+              ],
+              "options": [
+                "4.",
+                "2.",
+                "1.",
+                "3."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "d1_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Khi nồng độ auxin ở phía tối cao hơn phía sáng, thân cây sẽ:",
+              "images": [],
+              "options": [
+                "Uốn cong về phía tối.",
+                "Mọc thẳng đứng lên trên.",
+                "Ngừng sinh trưởng hoàn toàn.",
+                "Uốn cong về phía ánh sáng."
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d1_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Trong các nguyên nhân dưới đây, có bao nhiêu nguyên nhân gây ra bệnh sỏi thận?\n(1) Ăn quá mặn, uống ít nước.\n(2) Thường xuyên nhịn đi tiểu.\n(3) Lười vận động.\n(4) Ăn thức ăn chế biến sẵn chứa nhiều muối",
+              "images": [],
+              "options": [
+                "3",
+                "1",
+                "4",
+                "2"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d1_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Quá trình hô hấp ở côn trùng, không khí được lấy vào qua bộ phận nào đầu tiên?",
+              "images": [],
+              "options": [
+                "Ống khí nhỏ",
+                "Ống khí lớn",
+                "Lỗ thở",
+                "Ống khí tận"
+              ],
+              "answer": 2
+            },
+            {
+              "id": "d1_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Miễn dịch không đặc hiệu bao gồm những loại nào?\n(I). Da và niêm mạc.\n(II). Hệ thống nhung mao trong đường hô hấp.\n(III). Dịch axit của dạ dày\n(IV). Kháng thể.\n(V). Nước mắt, nước tiểu.",
+              "images": [],
+              "options": [
+                "I, II, III, V.",
+                "I, IV, V.",
+                "I, II, III, IV.",
+                "I, II, III, IV, V."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d1_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Trong quá trình dinh dưỡng ở động vật không có giai đoạn nào sau đây?",
+              "images": [],
+              "options": [
+                "Đồng hóa các chất",
+                "Hấp thụ dinh dưỡng",
+                "Lấy thức ăn",
+                "Bài tiết"
+              ],
+              "answer": 3
+            },
+            {
+              "id": "d1_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Khi nói về miễn dịch phát biểu nào sau đây đúng?",
+              "images": [],
+              "options": [
+                "Là khả năng của cơ thể chống lại các tác nhân gây bệnh.",
+                "Là khả năng cơ thể mắc bệnh sau khi tiêm vác xin đầy đủ.",
+                "Là khả năng cơ thể không truyền bệnh cho các cá thể khác.",
+                "Là khả năng cơ thể khỏi bệnh sau khi bị nhiễm bệnh."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d1_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Khi gieo trồng nhiều nhà nông bố trí trồng cây theo hàng, hướng bắc nam để cây nhận được ánh sáng đồng đều hơn trong ngày. Cách bố trí này dựa trên tính hướng sáng của thực vật. Lợi ích của cách làm này là:",
+              "images": [],
+              "options": [
+                "Giúp cây quấn vào nhau để phát triển cao hơn.",
+                "Giúp cây hạn chế quang hợp giảm mất nước.",
+                "Làm auxin phân bố đều giữa mặt sáng và mặt tối, rễ cây phát triển dài hơn.",
+                "Giúp ánh sáng phân bố đều hai bên tán cây, cây quang hợp tối ưu hơn."
+              ],
+              "answer": 3
+            }
+          ],
+          "tfGroups": [
+            {
+              "id": 1,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Đề 1",
+              "context": "Trong các nhận định sau đây, nhận định nào đúng, nhận định nào sai?",
+              "images": [],
+              "explanation": "a) Đúng. b) Đúng. c) Đúng. d) Sai.",
+              "items": [
+                {
+                  "key": "1a",
+                  "label": "a",
+                  "text": "Nước tiểu đầu (dịch lọc) có thành phần gần giống huyết tương nhưng không có các tế bào máu và protein kích thước lớn.",
+                  "answer": true
+                },
+                {
+                  "key": "1b",
+                  "label": "b",
+                  "text": "Sau bữa ăn, gan chuyển hóa Glucose thành Glycogen dự trữ dưới tác dụng của Insulin.",
+                  "answer": true
+                },
+                {
+                  "key": "1c",
+                  "label": "c",
+                  "text": "Uống ít nước, nín tiểu là một trong các nguyên nhân gây bệnh sỏi thận ở người.",
+                  "answer": true
+                },
+                {
+                  "key": "1d",
+                  "label": "d",
+                  "text": "Gan có vai trò chủ yếu là điều chỉnh nồng độ pH trong máu.",
+                  "answer": false
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Đề 1",
+              "context": "Khi nói đến tiêu hóa động vật, hãy cho biết nhận định sau đây đúng hay sai?",
+              "images": [
+                "./images/9 Đề thi Sinh Học 11 cuối học kì 1 (đã bỏ ma trận & đặc tả)-v2_20270102_7777149814516849188.jpg"
+              ],
+              "explanation": "a) Đúng. b) Đúng. c) Sai. d) Đúng.",
+              "items": [
+                {
+                  "key": "2a",
+                  "label": "a",
+                  "text": "[4] ruột già, là nơi diễn ra quá trình tái hấp thụ nước, hình thành phân và thải ra ngoài",
+                  "answer": true
+                },
+                {
+                  "key": "2b",
+                  "label": "b",
+                  "text": "[3] ruột non, là nơi diễn ra hầu hết quá trình biến đổi hóa học để tạo ra các chất đơn giản hấp thu được vào máu",
+                  "answer": true
+                },
+                {
+                  "key": "2c",
+                  "label": "c",
+                  "text": "[1] miệng, là nơi diễn ra tiêu hóa cơ học và tiêu hóa hóa học chủ yếu là tiêu hóa protein nhờ enzyme lipase.",
+                  "answer": false
+                },
+                {
+                  "key": "2d",
+                  "label": "d",
+                  "text": "[2] dạ dày, là nơi diễn ra tiêu hóa cơ học (co bóp) lẫn tiêu hóa hóa học nhờ HCl và pepsin để biến đổi protein thành peptide.",
+                  "answer": true
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "pointsPerItem": 0.25,
+              "lessonCode": "Đề 1",
+              "context": "Mỗi nhận định sau là đúng hay sai khi nói về biện pháp giúp phòng tránh các bệnh về hô hấp?",
+              "images": [],
+              "explanation": "a) Sai. b) Sai. c) Đúng. d) Đúng.",
+              "items": [
+                {
+                  "key": "3a",
+                  "label": "a",
+                  "text": "Đeo khẩu trang liên tục cả ngày lẫn đêm để bảo vệ hệ hô hấp liên tục.",
+                  "answer": false
+                },
+                {
+                  "key": "3b",
+                  "label": "b",
+                  "text": "Nên trồng nhiều cây xanh vì cây xanh thải ra khí CO2, không tốt cho hoạt động hô hấp của động vật và con người.",
+                  "answer": false
+                },
+                {
+                  "key": "3c",
+                  "label": "c",
+                  "text": "Tăng sức đề kháng bằng cách tập thể dục, tiêm vaccine, an uống hợp lý",
+                  "answer": true
+                },
+                {
+                  "key": "3d",
+                  "label": "d",
+                  "text": "Vệ sinh và bảo vệ môi trường, vệ sinh cá nhân thường xuyên.",
+                  "answer": true
+                }
+              ]
+            }
+          ],
+          "shortAnswers": [
+            {
+              "id": "d1_1",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Cho các đáp ứng: sốt, viêm, dị ứng, thực bào và tiết interferon. Có bao nhiêu đáp ứng là đáp ứng của miễn dịch không đặc hiệu?",
+              "images": [],
+              "answer": "4"
+            },
+            {
+              "id": "d1_2",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Khi nói về đặc điểm của miễn dịch không đặc hiệu, trong số các phát biểu dưới đây, có mấy phát biểu đúng?\n(1) Yếu tố có sẵn, mang tính bẩm sinh, được di truyền.\n(2) Không có tính đặc hiệu với từng tác nhân gây bệnh.\n(3) Chỉ được kích hoạt khi tiếp xúc trước với kháng nguyên.\n(4) Phạm vi bảo vệ rộng, tốc độ đáp ứng nhanh, hiệu quả còn hạn chế.",
+              "images": [],
+              "answer": "3"
+            },
+            {
+              "id": "d1_3",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Bạn An khi thực hiện thí nghiệm đo huyết áp và nhịp tim ở các thời điểm khác nhau thì cho kết quả như sau:\nBảng 1. Kết quả đo chỉ số huyết áp và nhịp tim\n- Trước khi chạy nhanh tại chỗ: Nhịp tim 75 nhịp/phút | Huyết áp tối đa 118 mmHg | Huyết áp tối thiểu 78 mmHg\n- Ngay sau khi chạy nhanh: Nhịp tim 90 nhịp/phút | Huyết áp tối đa 125 mmHg | Huyết áp tối thiểu 83 mmHg\n- Sau khi nghỉ chạy 5 phút: Nhịp tim 80 nhịp/phút | Huyết áp tối đa 119 mmHg | Huyết áp tối thiểu 79 mmHg\nTừ kết quả đo chỉ số huyết áp và nhịp tim ở trên, bạn An rút ra được các nhận xét như sau:\n(1) Huyết áp tâm trương ở trạng thái bình thường là 78 mmHg\n(2) Ngay sau khi chạy nhanh, nhịp tim và huyết áp đều tăng cao.\n(3) Sau khi nghỉ 5 phút, huyết áp tâm thu về 125 mmHg.\n(4) Khi chạy nhanh, tim phải đập chậm hơn để đáp ứng nhu cầu năng lượng cho các tế bào.\nTrong số các nhận xét trên, có bao nhiêu nhận xét của bạn An đúng?",
+              "images": [],
+              "answer": "2"
+            },
+            {
+              "id": "d1_4",
+              "points": 0.25,
+              "lessonCode": "Đề 1",
+              "question": "Một vận động viên bơi lội chuyên nghiệp có chu kỳ tim là 1,2 giây. Vậy nhịp tim lúc nghỉ ngơi của vận động viên này là bao nhiêu?",
+              "images": [],
+              "answer": "50"
+            }
+          ],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
@@ -56,7 +377,22 @@
         "exam-biology-1798644751872",
         "custom-biology-1798206742212"
       ],
-      "editedModules": {}
+      "editedModules": {},
+      "lockedExams": {
+        "exam-biology-1798644751872": {
+          "locked": true,
+          "reason": "Mục nguồn đã bị xoá • TN cần 1 (chỉ có 0), TLN cần 1 (chỉ có 0)",
+          "missingSourceId": "custom-biology-1798206742212",
+          "remainingModuleIds": [],
+          "matrixCounts": {
+            "mc": 1,
+            "tf": 0,
+            "sa": 1,
+            "essay": 0
+          },
+          "updatedAt": 1798868056083
+        }
+      }
     }
   }
 }
