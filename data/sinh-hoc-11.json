@@ -1082,6 +1082,329 @@
           "tfGroups": [],
           "shortAnswers": [],
           "essays": []
+        },
+        {
+          "id": "custom-biology-1798869596786",
+          "title": "Ôn TN - ĐS - TLN đề 4",
+          "subtitle": "Sinh học 11 — Đề số 4 (Kết nối tri thức): Trắc nghiệm (22 câu)",
+          "isCustom": true,
+          "mcQuestions": [
+            {
+              "id": "d4_mc_1",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Động vật nào sau đây có hệ tuần hoàn hở?",
+              "images": [],
+              "options": [
+                "Rắn hổ mang.",
+                "Châu chấu.",
+                "Cá chép.",
+                "Chim bồ câu."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_2",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Động vật nào sau đây có tim 2 ngăn?",
+              "images": [],
+              "options": [
+                "Ếch đồng.",
+                "Cá chép.",
+                "Mèo.",
+                "Thỏ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_3",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Các sắc tố quang hợp hấp thu năng lượng ánh sáng và truyền năng lượng đã hấp thu được vào phân tử diệp lục a ở trung tâm phản ứng quang hợp theo sơ đồ",
+              "images": [],
+              "options": [
+                "Diệp lục b → diệp lục a → carotenoit → diệp lục a ở trung tâm phản ứng.",
+                "Carotenoit → diệp lục b → diệp lục a → diệp lục a ở trung tâm phản ứng.",
+                "Diệp lục a → carotenoit → diệp lục a → diệp lục a ở trung tâm phản ứng.",
+                "Carotenoit → diệp lục a → diệp lục b → diệp lục a ở trung tâm phản ứng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_4",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Cảm ứng là khả năng tiếp nhận và…(1) … các ….(2)… của môi trường bên trong, bên ngoài của của cơ thể đảm bảo cho sinh vật tồn tại và phát triển.",
+              "images": [],
+              "options": [
+                "(1) ghi nhớ; (2) kích thích.",
+                "(1) phản ứng; (2) phản xạ.",
+                "(1) phản ứng; (2) kích thích.",
+                "(1) ghi nhớ; (2) phản xạ."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_5",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Cây xanh có khả năng tổng hợp chất hữu cơ từ CO2 và H2O dưới tác dụng của năng lượng ánh sáng. Quá trình chuyển hóa năng lượng kèm theo quá trình này là quá trình chuyển hóa từ",
+              "images": [],
+              "options": [
+                "hóa năng sang quang năng.",
+                "quang năng sang hóa năng.",
+                "nhiệt năng sang quang năng.",
+                "hóa năng sang nhiệt năng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_6",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Chất được vận chuyển trong mạch gỗ là",
+              "images": [],
+              "options": [
+                "nước và muối khoáng.",
+                "nước và saccarôzơ.",
+                "protein và muối khoáng.",
+                "lipid và muối khoáng."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_7",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Trong cơ thể thực vật, nguyên tố dinh dưỡng khoáng thiết yếu nào sau đây là thành phần của protein?",
+              "images": [],
+              "options": [
+                "Zn.",
+                "Cl.",
+                "Mg.",
+                "N."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_8",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Trong chu kì hoạt động của tim người bình thường, khi tim co thì máu từ ngăn nào của tim được đẩy vào động mạch phổi?",
+              "images": [],
+              "options": [
+                "Tâm thất phải.",
+                "Tâm nhĩ trái",
+                "Tâm thất trái",
+                "Tâm nhĩ phải."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_9",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Nhận định nào sau đây đúng khi nói về hoạt động điều hòa tim mạch?",
+              "images": [],
+              "options": [
+                "Adrenalin gây co mạch toàn thân do đó làm tăng huyết áp.",
+                "Adrenalin gây co mạch máu nội tạng, giãn mạch máu cơ xương.",
+                "Kích thích dây thần kinh phó giao cảm làm tim đập nhanh, mạnh.",
+                "Khi máu dồn nhiều về tâm nhĩ sẽ làm tim đập nhanh và mạnh lên."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_10",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Cân bằng nội môi là duy trì sự ổn định của môi trường trong",
+              "images": [],
+              "options": [
+                "tế bào.",
+                "mô",
+                "cơ thể",
+                "cơ quan"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_11",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Khi nói về pha sáng của quang hợp ở thực vật, có bao nhiêu phát biểu sau đây đúng? I. Pha sáng là pha chuyển hóa năng lượng ánh sáng thành năng lượng trong ATP và NADPH. II. Pha sáng diễn ra trong chất nền (strôma) của lục lạp. III. Pha sáng sử dụng nước làm nguyên liệu. IV. Pha sáng phụ thuộc vào cường độ ánh sáng và thành phần quang phổ của ánh sáng.",
+              "images": [],
+              "options": [
+                "4.",
+                "2.",
+                "1.",
+                "3."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_12",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Để tìm hiểu quy trình hô hấp ở thực vật, 1 nhóm học sinh đã bố trí thí nghiệm như hình bên. Sau thời gian thí nghiệm, nước vôi ở trong ống nghiệm bị vẩn đục. Hiện tượng nước vôi bị vẩn đục chứng tỏ hô hấp ở thực vật",
+              "images": [
+                "./images/9 Đề thi Sinh Học 11 cuối học kì 1 (đã bỏ ma trận & đặc tả)-v2_20270102_2815806235477243849.jpg"
+              ],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_13",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Khi được tiêm phòng vacxin thuỷ đậu, chúng ta sẽ không bị mắc căn bệnh này trong tương lai. Đây là dạng miễn dịch nào?",
+              "images": [
+                "./images/"
+              ],
+              "options": [
+                "Miễn dịch tự nhiên.",
+                "Miễn dịch nhân tạo.",
+                "Miễn dịch tập nhiễm.",
+                "Miễn dịch bẩm sinh."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_14",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Trình tự các giai đoạn của cảm ứng ở sinh vật là",
+              "images": [],
+              "options": [
+                "thu nhận kích thích → dẫn truyền kích thích → phân tích và tổng hợp → trả lời kích thích.",
+                "dẫn truyền kích thích → thu nhận kích thích → phân tích và tổng hợp → trả lời kích thích.",
+                "phân tích và tổng hợp → thu nhận kích thích → dẫn truyền kích thích → trả lời kích thích.",
+                "phân tích và tổng hợp → thu nhận kích thích → trả lời kích thích →  dẫn truyền kích thích."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_15",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Khi nói về vai trò của quang hợp ở thực vật, có bao nhiêu phát biểu sau đây đúng? I. Cung cấp nguồn chất hữu cơ làm thức ăn cho sinh vật dị dưỡng. II. Cung cấp nguyên liệu cho công nghiệp, dược liệu cho y học. III. Cung cấp năng lượng duy trì hoạt động sống của sinh giới. IV. Góp phần điều hòa không khí.",
+              "images": [],
+              "options": [
+                "2.",
+                "3.",
+                "4.",
+                "1."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_16",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Các giai đoạn của hô hấp tế bào diễn ra theo trật tự nào sau đây?",
+              "images": [],
+              "options": [
+                "Chu trình krebs → Đường phân → Chuỗi truyền electron hô hấp.",
+                "Đường phân → Chuỗi truyền electron hô hấp→ Chu trình krebs.",
+                "Chuỗi truyền electron hô hấp → Chu trình krebs → Đường phân.",
+                "Đường phân → Chu trình krebs→ Chuỗi truyền electron hô hấp."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_17",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Khi nói về quá trình tiêu hóa thức ăn ở động vật có túi tiêu hóa, phát biểu nào sau đây đúng?",
+              "images": [],
+              "options": [
+                "Trong túi tiêu hóa, thức ăn chỉ được biến đổi về mặt cơ học.",
+                "Thức ăn được tiêu hóa ngoại bào nhờ enzim của lyzosome.",
+                "Trong ngành Ruột khoang, chỉ có thủy tức mới có cơ quan tiêu hóa dạng túi.",
+                "Thức ăn được tiêu hóa ngoại bào và tiêu hóa nội bào."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_18",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Khi nói về tuần hoàn máu ở người bình thường, có bao nhiêu phát biểu sau đây đúng? I. Huyết áp ở mao mạch lớn hơn huyết áp ở tĩnh mạch. II. Máu trong tĩnh mạch luôn nghèo oxygen hơn máu trong động mạch. III. Trong hệ mạch máu, vận tốc máu trong mao mạch là chậm nhất. IV. Lực co tim, nhịp tim và sự đàn hồi của mạch đều có thể làm thay đổi huyết áp",
+              "images": [],
+              "options": [
+                "1.",
+                "2.",
+                "3.",
+                "4."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_19",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Dòng mạch gỗ được vận chuyển nhờ những động lực nào sau đây? (1). Lực đẩy (áp suất rễ) và lực hút do thoát hơi nước ở lá (2). Lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ (3). Sự chênh lệch áp suất thẩm thấu giữa cơ quan nguồn (lá) và cơ quan chứa (quả, củ...) (4). Sự chênh lệch áp suất thẩm thấu giữa môi trường rễ và môi trường đất",
+              "images": [],
+              "options": [
+                "(1), (2).",
+                "(2), (4).",
+                "(1), (3)",
+                "(2); (3)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_20",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "Nghiên cứu vai trò của các nguyên tố dinh dưỡng khoáng đối với sự sinh trưởng của một loài thực vật thân thảo trên cạn. Sau 20 ngày theo dõi thí nghiệm, người ta thu được số liệu trong bảng sau: Sự hấp thụ các ion nào sau đây bị ảnh hưởng mạnh khi lượng ATP do tế bào lông hút tạo ra giảm dưới tác động điều kiện môi trường?",
+              "images": [],
+              "options": [
+                "Ion Mg2+ và NO3-.",
+                "Ion Fe3+ và Mg2+.",
+                "Ion K+ và Fe3+.",
+                "Ion K+ và NO3-. PHẦN TỰ LUẬN: (3 điểm)"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_21",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "(1 điểm) Người luyện tập thể dục, thể thao đều đặn vài tháng có nhịp tim lúc nghỉ ngơi giảm đi so với trước đây, điều này được giải thích như thế nào?",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "d4_mc_22",
+              "points": 0.25,
+              "lessonCode": "Đề 4",
+              "question": "(1 điểm) Tại sao những người luyện tập thể dục thường xuyên thì khi lao động nặng nhịp thở lại chậm hơn so với người ít luyện tập. Câu 23 (1,0 điểm): a) Vì sao việc sử dụng thực phẩm hữu cơ là an toàn cho sức khỏe người tiêu dùng? b) Tại sao khi mua thực phẩm, chúng ta cần phải quan tâm đến hạn sử dụng? ……………………….HẾT…………………………",
+              "images": [],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": 0
+            }
+          ],
+          "tfGroups": [],
+          "shortAnswers": [],
+          "essays": []
         }
       ],
       "hiddenModuleIds": [
